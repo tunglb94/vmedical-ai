@@ -18,13 +18,13 @@ export const efC1Metadata: CalculateMetadataFunction<Record<string, unknown>> = 
   return { durationInFrames: f(starts(p.beats).total), fps: FPS, width: 1920, height: 1080 };
 };
 
-const A = ({ s, c = '#fff', w = 400 }: { s: number; c?: string; w?: number }): React.CSSProperties => ({ fontFamily: 'Anton', fontSize: s, color: c, lineHeight: 1.02, textTransform: 'uppercase', letterSpacing: 1, fontWeight: w });
-const stroke: React.CSSProperties = { WebkitTextStroke: '9px #000', paintOrder: 'stroke' };
-const Chip = ({ t, bg = C.red, c = '#fff', s = 40 }: { t: string; bg?: string; c?: string; s?: number }) => (
+export const A = ({ s, c = '#fff', w = 400 }: { s: number; c?: string; w?: number }): React.CSSProperties => ({ fontFamily: 'Anton', fontSize: s, color: c, lineHeight: 1.02, textTransform: 'uppercase', letterSpacing: 1, fontWeight: w });
+export const stroke: React.CSSProperties = { WebkitTextStroke: '9px #000', paintOrder: 'stroke' };
+export const Chip = ({ t, bg = C.red, c = '#fff', s = 40 }: { t: string; bg?: string; c?: string; s?: number }) => (
   <div style={{ display: 'inline-block', background: bg, color: c, padding: '8px 20px', borderRadius: 10, fontFamily: 'Arial', fontWeight: 900, fontSize: s, letterSpacing: 1, boxShadow: '0 6px 0 rgba(0,0,0,0.35)', whiteSpace: 'nowrap' }}>{t}</div>
 );
 
-function Student({ fr, walking }: { fr: number; walking: boolean }) {
+export function Student({ fr, walking }: { fr: number; walking: boolean }) {
   const sw = walking ? Math.sin(fr * 0.45) * 26 : 0, bob = walking ? Math.abs(Math.sin(fr * 0.45)) * -6 : 0;
   const leg = (d: number, c: string) => <g transform={`rotate(${d} 0 -96)`}><rect x={-11} y={-96} width={22} height={90} rx={9} fill={c} /><rect x={-12} y={-12} width={34} height={13} rx={6} fill="#1b1b1b" /></g>;
   return (
@@ -40,7 +40,7 @@ function Student({ fr, walking }: { fr: number; walking: boolean }) {
   );
 }
 
-function Bag({ x, label, drop, fr, up = 0 }: { x: number; label: string; drop: number; fr: number; up?: number }) {
+export function Bag({ x, label, drop, fr, up = 0 }: { x: number; label: string; drop: number; fr: number; up?: number }) {
   const y = interpolate(fr, [drop, drop + 10], [-700, 0], { ...clamp, easing: (t) => t * t });
   const sq = fr > drop + 10 && fr < drop + 16 ? 1 - Math.sin(((fr - drop - 10) / 6) * Math.PI) * 0.15 : 1;
   if (fr < drop) return null;

@@ -56,7 +56,7 @@ check('Đổi hình trong 15 giây đầu', first15 >= 5, first15, '≥ 5')
 check('Biên lai trong 5 giây đầu', bool(beats[0].get('receipt')), beats[0].get('receipt', False), 'đoạn đầu có receipt: true')
 
 # 4. chữ trên màn
-bare = [i for i, b in enumerate(beats) if not spec.get('captions') and b['scene']['type'] not in TEXT_SCENES and not b['scene'].get('label')]
+bare = [i for i, b in enumerate(beats) if not spec.get('captions') and b.get('scene', {}).get('type') not in TEXT_SCENES and not b.get('scene', {}).get('label')]
 check('Đoạn nào cũng có chữ/biểu đồ', not bare, f'đoạn trơn: {bare[:8]}', 'không có ảnh trơn không chữ')
 
 # 5. con số và nguồn

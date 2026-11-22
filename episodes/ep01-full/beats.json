@@ -1,0 +1,2126 @@
+{
+ "title": "eFishery Was Worth $1 Billion. Most of It Was Fake.",
+ "voice": "kokoro:bm_lewis",
+ "speed": 1.05,
+ "captions": true,
+ "gap": 0.1,
+ "script": "docs/scripts/papertigers-01-efishery.md",
+ "world": {
+  "bags": 2,
+  "feederOn": 1,
+  "student": 8,
+  "studentOff": 14,
+  "books": 5,
+  "night": 47,
+  "feederOff": 52
+ },
+ "beats": [
+  {
+   "text": "Almost three million people watched this Bloomberg film about an Indonesian startup called eFishery.",
+   "speed": 1.38,
+   "station": "farm",
+   "mood": "point",
+   "point": -45,
+   "receipt": true,
+   "shots": [
+    {
+     "type": "card",
+     "kind": "video",
+     "source": "BLOOMBERG ORIGINALS · OCT 2022",
+     "title": "The Indonesian App That Can Grow More Fish",
+     "views": 2929086,
+     "at": 0.0
+    },
+    {
+     "type": "name",
+     "name": "eFISHERY",
+     "role": "Founded 2013 · Bandung, Indonesia",
+     "at": 0.6
+    }
+   ],
+   "changes": 2,
+   "ch": "Hook"
+  },
+  {
+   "text": "It made eFishery look like the future of fish farming.",
+   "station": "farm",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "THE FUTURE OF FISH FARMING?",
+     "at": 0.0
+    },
+    {
+     "type": "big",
+     "sub": "FEEDERS · FEED · FISH · LOANS",
+     "s": 120,
+     "t": "AQUACULTURE TECH",
+     "at": 0.55
+    }
+   ],
+   "changes": 2
+  },
+  {
+   "text": "SoftBank, Temasek and Sequoia put money in. By 2023 it was worth more than a billion dollars.",
+   "speed": 1.25,
+   "station": "farm",
+   "mood": "point",
+   "point": -5,
+   "shots": [
+    {
+     "type": "chips",
+     "title": "BACKERS",
+     "items": [
+      "SOFTBANK",
+      "TEMASEK",
+      "SEQUOIA"
+     ],
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.3,
+     "focus": 2
+    },
+    {
+     "type": "big",
+     "over": "VALUATION, 2023",
+     "sub": "UNICORN",
+     "bg": "#8e44ad",
+     "t": "$1.3B+",
+     "at": 0.6
+    }
+   ],
+   "changes": 3
+  },
+  {
+   "text": "So how did it go from this, to this?",
+   "station": "farm",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "split",
+     "left": {
+      "top": "2023",
+      "big": "$1.3B",
+      "chip": "UNICORN"
+     },
+     "right": {
+      "top": "2026",
+      "big": "PRISON"
+     },
+     "at": 0.0
+    }
+   ],
+   "changes": 1,
+   "speed": 0.9
+  },
+  {
+   "text": "A court in Bandung sentenced its founder to nine years in prison. On appeal, that became six.",
+   "station": "court",
+   "shots": [
+    {
+     "type": "verdict",
+     "t": "9 YEARS",
+     "sub": "BANDUNG DISTRICT COURT · APR 2026",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.3,
+     "focus": 2
+    },
+    {
+     "type": "verdict",
+     "strike": "9 YEARS",
+     "t": "6 YEARS",
+     "c": "#e7b54a",
+     "sub": "ON APPEAL · HIGH COURT · JUL 2026",
+     "at": 0.6
+    }
+   ],
+   "changes": 3
+  },
+  {
+   "text": "Because for six years, eFishery kept two sets of books. One for the team. One for investors.",
+   "station": "office",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "big",
+     "sub": "TWO SETS OF BOOKS",
+     "bg": "#e3261c",
+     "s": 130,
+     "t": "2018 → 2024",
+     "at": 0.0
+    },
+    {
+     "type": "chips",
+     "items": [
+      "FOR THE TEAM",
+      "FOR INVESTORS"
+     ],
+     "at": 0.45
+    },
+    {
+     "type": "chip",
+     "t": "SIX YEARS",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.8
+    }
+   ],
+   "changes": 3
+  },
+  {
+   "text": "In the first nine months of 2024, it told investors it made seven hundred and fifty-two million dollars in sales. The real number was about a hundred and fifty-seven million.",
+   "station": "office",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "SALES, JAN TO SEP 2024",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.0
+    },
+    {
+     "type": "bars",
+     "a": 752,
+     "b": 157,
+     "la": "TOLD INVESTORS",
+     "lb": "REAL (DRAFT PROBE)",
+     "title": "SALES, JAN TO SEP 2024",
+     "delay": 60,
+     "at": 0.2
+    },
+    {
+     "type": "zoom",
+     "at": 0.51,
+     "focus": 3
+    },
+    {
+     "type": "big",
+     "c": "#e3261c",
+     "s": 150,
+     "t": "$595M GAP",
+     "at": 0.82
+    }
+   ],
+   "changes": 4,
+   "speed": 1.19
+  },
+  {
+   "text": "So where did the other six hundred million come from? And how did some of the smartest investors in Asia miss it?",
+   "station": "office",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "question",
+     "t": "$600M ?",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "chips",
+     "title": "HOW DID THEY MISS IT?",
+     "items": [
+      "SOFTBANK",
+      "TEMASEK",
+      "SEQUOIA"
+     ],
+     "at": 0.5
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4,
+   "speed": 0.9
+  },
+  {
+   "text": "To answer that, we have to go back to a catfish pond in West Java, and a student who was losing money on fish food.",
+   "station": "farm",
+   "mood": "point",
+   "point": -20,
+   "shots": [
+    {
+     "type": "chip",
+     "t": "WEST JAVA, INDONESIA",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "A STUDENT. A CATFISH POND.",
+     "at": 0.5
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4,
+   "speed": 0.9
+  },
+  {
+   "text": "Gibran Huzaifah started farming catfish while he was a student at the Bandung Institute of Technology.",
+   "ch": "1. The catfish student",
+   "station": "farm",
+   "shots": [
+    {
+     "type": "name",
+     "name": "GIBRAN HUZAIFAH",
+     "role": "Co-founder and former CEO, eFishery",
+     "at": 0.0
+    },
+    {
+     "type": "chip",
+     "t": "BANDUNG INSTITUTE OF TECHNOLOGY",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.55
+    }
+   ],
+   "changes": 2,
+   "speed": 1.25
+  },
+  {
+   "text": "He learned quickly where the money went. By one account, feed made up seventy to ninety percent of a fish farmer's costs.",
+   "station": "farm",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "WHERE DOES THE MONEY GO?",
+     "at": 0.0
+    },
+    {
+     "type": "big",
+     "over": "FEED, AS A SHARE OF COSTS",
+     "sub": "BY ONE ACCOUNT",
+     "t": "70 TO 90%",
+     "at": 0.35
+    },
+    {
+     "type": "zoom",
+     "at": 0.675,
+     "focus": 2
+    }
+   ],
+   "changes": 3
+  },
+  {
+   "text": "Farmers fed their fish by hand and by guesswork, and a lot of that feed simply sank to the bottom of the pond.",
+   "station": "farm",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "FED BY HAND. BY GUESSWORK.",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.275,
+     "focus": 2
+    },
+    {
+     "type": "big",
+     "c": "#e3261c",
+     "sub": "FEED SINKS TO THE BOTTOM",
+     "t": "WASTED",
+     "at": 0.55
+    },
+    {
+     "type": "zoom",
+     "at": 0.775,
+     "focus": 3
+    }
+   ],
+   "changes": 4,
+   "speed": 0.9
+  },
+  {
+   "text": "So in 2012 he built a prototype: a feeder that released food on a schedule and could be controlled from a phone. In 2013, he and his co-founder Chrisna Aditya turned it into a company called eFishery.",
+   "station": "farm",
+   "mood": "point",
+   "point": -30,
+   "shots": [
+    {
+     "type": "big",
+     "over": "2012",
+     "sub": "SCHEDULED FEEDER, PHONE-CONTROLLED",
+     "s": 150,
+     "t": "PROTOTYPE",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.138,
+     "focus": 5
+    },
+    {
+     "type": "zoom",
+     "at": 0.275,
+     "focus": 3
+    },
+    {
+     "type": "zoom",
+     "at": 0.413,
+     "focus": 4
+    },
+    {
+     "type": "name",
+     "name": "CHRISNA ADITYA",
+     "role": "Co-founder",
+     "at": 0.55
+    },
+    {
+     "type": "big",
+     "over": "2013",
+     "sub": "COMPANY FOUNDED",
+     "t": "eFISHERY",
+     "at": 0.8
+    }
+   ],
+   "changes": 6,
+   "speed": 1.15
+  },
+  {
+   "text": "That part matters for the rest of this story. eFishery was a real company, selling a real product, to real farmers.",
+   "station": "farm",
+   "shots": [
+    {
+     "type": "chips",
+     "items": [
+      "REAL COMPANY",
+      "REAL PRODUCT",
+      "REAL FARMERS"
+     ],
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.3,
+     "focus": 2
+    },
+    {
+     "type": "chip",
+     "t": "REMEMBER THIS",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.6
+    }
+   ],
+   "changes": 3
+  },
+  {
+   "text": "Over the next decade the feeder turned into a platform. eFishery sold the machines, then the feed itself. It bought fish from farmers and sold them on, and it lent farmers money.",
+   "ch": "2. The money arrives",
+   "station": "bank",
+   "shots": [
+    {
+     "type": "flow",
+     "center": "eFishery",
+     "nodes": [
+      "Feeders",
+      "Feed",
+      "Fish trading",
+      "Loans"
+     ],
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.175,
+     "focus": 4
+    },
+    {
+     "type": "zoom",
+     "at": 0.35,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.525,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "FROM GADGET TO PLATFORM",
+     "at": 0.7
+    },
+    {
+     "type": "zoom",
+     "at": 0.85,
+     "focus": 5
+    }
+   ],
+   "changes": 6
+  },
+  {
+   "text": "In November 2018 it announced a four million dollar Series A.",
+   "station": "bank",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "big",
+     "over": "NOV 2018 · SERIES A",
+     "t": "$4M",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    }
+   ],
+   "changes": 2,
+   "speed": 1.17
+  },
+  {
+   "text": "In 2020 came twenty million dollars more.",
+   "station": "bank",
+   "shots": [
+    {
+     "type": "big",
+     "over": "2020 · SERIES B",
+     "t": "$20M",
+     "at": 0.0
+    }
+   ],
+   "changes": 1,
+   "speed": 1.26
+  },
+  {
+   "text": "In January 2022, ninety million, co-led by Temasek, Singapore's state investor, SoftBank's Vision Fund 2, and Sequoia Capital India.",
+   "station": "bank",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "big",
+     "over": "JAN 2022 · SERIES C",
+     "t": "$90M",
+     "at": 0.0
+    },
+    {
+     "type": "chips",
+     "items": [
+      "TEMASEK",
+      "SOFTBANK VISION FUND 2",
+      "SEQUOIA CAPITAL INDIA"
+     ],
+     "at": 0.4
+    },
+    {
+     "type": "zoom",
+     "at": 0.7,
+     "focus": 2
+    }
+   ],
+   "changes": 3,
+   "speed": 1.45
+  },
+  {
+   "text": "Banks lent to it as well. In October 2022 it took a short-term loan of five hundred billion rupiah, about thirty-three million dollars, from DBS Bank Indonesia.",
+   "station": "bank",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "BANKS LENT TOO",
+     "at": 0.0
+    },
+    {
+     "type": "big",
+     "over": "OCT 2022 · DBS BANK INDONESIA",
+     "sub": "ABOUT $33M, SHORT-TERM LOAN",
+     "t": "Rp500B",
+     "at": 0.3
+    },
+    {
+     "type": "zoom",
+     "at": 0.475,
+     "focus": 3
+    },
+    {
+     "type": "zoom",
+     "at": 0.65,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.825,
+     "focus": 4
+    }
+   ],
+   "changes": 5,
+   "speed": 1.31
+  },
+  {
+   "text": "And in July 2023, two hundred million dollars, led by 42XFund from Abu Dhabi. Malaysia's public pension fund, KWAP, was in the round too.",
+   "station": "bank",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "big",
+     "over": "JUL 2023 · SERIES D",
+     "t": "$200M",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.225,
+     "focus": 3
+    },
+    {
+     "type": "chips",
+     "items": [
+      "42XFUND (ABU DHABI)",
+      "KWAP (MALAYSIA PENSION FUND)"
+     ],
+     "at": 0.45
+    },
+    {
+     "type": "zoom",
+     "at": 0.725,
+     "focus": 2
+    }
+   ],
+   "changes": 4,
+   "speed": 1.45
+  },
+  {
+   "text": "That round valued eFishery at around one point three billion dollars. A fish feeding company from West Java was now a unicorn.",
+   "station": "bank",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "big",
+     "over": "VALUATION",
+     "t": "~$1.33B",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.3,
+     "focus": 2
+    },
+    {
+     "type": "chip",
+     "t": "UNICORN",
+     "bg": "#8e44ad",
+     "c": "#fff",
+     "at": 0.6
+    }
+   ],
+   "changes": 3,
+   "speed": 1.2
+  },
+  {
+   "text": "It's worth pausing on what that number means. Nobody paid one point three billion dollars for eFishery. Investors bought a slice of the company, and the price of that slice implied what the whole thing was worth.",
+   "station": "bank",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "WHAT DOES $1.3B MEAN?",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.225,
+     "focus": 3
+    },
+    {
+     "type": "big",
+     "sub": "SETS THE PRICE OF THE WHOLE COMPANY",
+     "t": "1 SLICE",
+     "at": 0.45
+    },
+    {
+     "type": "zoom",
+     "at": 0.588,
+     "focus": 5
+    },
+    {
+     "type": "zoom",
+     "at": 0.725,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.863,
+     "focus": 4
+    }
+   ],
+   "changes": 6
+  },
+  {
+   "text": "And the price of a fast-growing startup depends, more than anything, on two numbers: how fast its sales are growing, and whether it can make money. If either of those numbers is wrong, the valuation is wrong too.",
+   "station": "bank",
+   "shots": [
+    {
+     "type": "list",
+     "items": [
+      "HOW FAST ARE SALES GROWING?",
+      "CAN IT MAKE MONEY?"
+     ],
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.175,
+     "focus": 4
+    },
+    {
+     "type": "zoom",
+     "at": 0.35,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.525,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "WRONG NUMBERS = WRONG VALUATION",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.7
+    },
+    {
+     "type": "zoom",
+     "at": 0.85,
+     "focus": 5
+    }
+   ],
+   "changes": 6
+  },
+  {
+   "text": "Keep that in mind, because those are exactly the two numbers that were wrong.",
+   "station": "bank",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "big",
+     "c": "#e3261c",
+     "s": 140,
+     "t": "BOTH WERE WRONG",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    }
+   ],
+   "changes": 2,
+   "speed": 0.9
+  },
+  {
+   "text": "The coverage was glowing. In October 2022, Bloomberg Originals released a short film called The Indonesian App That Can Grow More Fish. It has been watched almost three million times.",
+   "ch": "3. The praise",
+   "station": "farm",
+   "mood": "point",
+   "point": -40,
+   "shots": [
+    {
+     "type": "chip",
+     "t": "GLOWING COVERAGE",
+     "at": 0.0
+    },
+    {
+     "type": "card",
+     "kind": "video",
+     "source": "BLOOMBERG ORIGINALS · OCT 2022",
+     "title": "The Indonesian App That Can Grow More Fish",
+     "views": 2929086,
+     "at": 0.25
+    },
+    {
+     "type": "zoom",
+     "at": 0.438,
+     "focus": 4
+    },
+    {
+     "type": "zoom",
+     "at": 0.625,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.812,
+     "focus": 3
+    }
+   ],
+   "changes": 5,
+   "speed": 1.27
+  },
+  {
+   "text": "In March 2023, CNBC published Gibran's tips on running a profitable start-up.",
+   "station": "farm",
+   "mood": "point",
+   "point": -40,
+   "shots": [
+    {
+     "type": "card",
+     "kind": "article",
+     "source": "CNBC · MARCH 2023",
+     "title": "Tips from eFishery founder on running a profitable start-up",
+     "hl": "profitable",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    }
+   ],
+   "changes": 2,
+   "speed": 1.45
+  },
+  {
+   "text": "Remember that word. Profitable. We'll come back to it.",
+   "station": "farm",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "big",
+     "c": "#2fbf6a",
+     "t": "PROFITABLE",
+     "at": 0.0
+    },
+    {
+     "type": "chip",
+     "t": "REMEMBER THIS WORD",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.55
+    }
+   ],
+   "changes": 2
+  },
+  {
+   "text": "To understand what went wrong, go back to before any of the praise. Late 2018. eFishery is five years old, it is trying to raise money, and according to Gibran himself, it is running out of cash.",
+   "ch": "4. Late 2018",
+   "station": "office",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "eFISHERY IS 5 YEARS OLD",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "big",
+     "over": "LATE 2018",
+     "c": "#e3261c",
+     "s": 120,
+     "t": "CASH RUNNING OUT",
+     "at": 0.5
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "Years later he told Bloomberg what he did next. He prepared two versions of the company's financial report.",
+   "station": "office",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "HE TOLD BLOOMBERG",
+     "at": 0.0
+    },
+    {
+     "type": "big",
+     "sub": "ONE COMPANY",
+     "t": "2 REPORTS",
+     "at": 0.5
+    }
+   ],
+   "changes": 2
+  },
+  {
+   "text": "One was for the internal team. The other, with bigger numbers, was for investors.",
+   "station": "office",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "chips",
+     "items": [
+      "FOR THE TEAM",
+      "FOR INVESTORS (BIGGER NUMBERS)"
+     ],
+     "at": 0.0
+    },
+    {
+     "type": "chip",
+     "t": "TWO SETS OF BOOKS",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.6
+    }
+   ],
+   "changes": 2
+  },
+  {
+   "text": "According to the investigation, the fraud started as the company was raising that first Series A, and shell companies were used to make its income look larger than it was.",
+   "station": "office",
+   "shots": [
+    {
+     "type": "big",
+     "over": "ACCORDING TO THE INVESTIGATION",
+     "s": 120,
+     "t": "SINCE SERIES A",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "flow",
+     "center": "eFishery",
+     "nodes": [
+      "Shell co.",
+      "Shell co.",
+      "Shell co.",
+      "Shell co."
+     ],
+     "grey": true,
+     "at": 0.5
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "Reports on the investigation describe how it was propped up. Shell companies issued invoices that were not real, and eFishery paid them. On paper, money was moving and business was happening.",
+   "station": "office",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "flow",
+     "center": "eFishery",
+     "nodes": [
+      "Fake invoice",
+      "Real payment",
+      "Shell company",
+      "Revenue on paper"
+     ],
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.175,
+     "focus": 4
+    },
+    {
+     "type": "zoom",
+     "at": 0.35,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.525,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "ON PAPER: BUSINESS AS USUAL",
+     "at": 0.7
+    }
+   ],
+   "changes": 5,
+   "speed": 1.19
+  },
+  {
+   "text": "A fake sale on its own is easy to spot, because no cash ever arrives. Money moving through a chain of companies is harder. It leaves a trail that looks like trade.",
+   "station": "office",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "A FAKE SALE ALONE: NO CASH ARRIVES",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "A CHAIN OF COMPANIES: LOOKS LIKE TRADE",
+     "at": 0.5
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "His explanation, in a 2025 interview, was short.",
+   "station": "office",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "HIS EXPLANATION, 2025",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.0
+    }
+   ],
+   "changes": 1,
+   "speed": 1.38
+  },
+  {
+   "text": "I did it to survive.",
+   "station": "office",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "quote",
+     "t": "I did it to survive.",
+     "src": "GIBRAN HUZAIFAH, 2025",
+     "at": 0.0
+    }
+   ],
+   "changes": 1
+  },
+  {
+   "text": "The problem with a second set of books is that you can't stop. Every new funding round needs the numbers to keep growing, so the fake numbers have to keep growing too.",
+   "station": "office",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "YOU CAN'T STOP",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.2,
+     "focus": 3
+    },
+    {
+     "type": "big",
+     "s": 90,
+     "t": "EVERY ROUND NEEDS BIGGER NUMBERS",
+     "at": 0.4
+    },
+    {
+     "type": "zoom",
+     "at": 0.7,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "So let's answer the question from the start. In January 2025, Bloomberg reported on a draft of the internal investigation. Here is what that draft found for the first nine months of 2024.",
+   "ch": "5. Six hundred million",
+   "station": "office",
+   "mood": "point",
+   "point": -40,
+   "shots": [
+    {
+     "type": "card",
+     "kind": "article",
+     "source": "REPORTED BY BLOOMBERG · JAN 2025",
+     "title": "What the draft internal investigation found",
+     "hl": "draft",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.175,
+     "focus": 4
+    },
+    {
+     "type": "zoom",
+     "at": 0.35,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.525,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "JAN TO SEP 2024",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.7
+    },
+    {
+     "type": "zoom",
+     "at": 0.85,
+     "focus": 5
+    }
+   ],
+   "changes": 6,
+   "speed": 1.23
+  },
+  {
+   "text": "The company had reported about seven hundred and fifty-two million dollars in revenue. The real figure was about a hundred and fifty-seven million.",
+   "station": "office",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "bars",
+     "a": 752,
+     "b": 157,
+     "la": "REPORTED",
+     "lb": "ACTUAL (DRAFT)",
+     "title": "REVENUE, JAN TO SEP 2024",
+     "delay": 55,
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4,
+   "speed": 1.24
+  },
+  {
+   "text": "Roughly four out of every five dollars of sales did not exist.",
+   "station": "office",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "big",
+     "c": "#e3261c",
+     "sub": "SALES DOLLARS DID NOT EXIST",
+     "t": "4 OUT OF 5",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    }
+   ],
+   "changes": 2
+  },
+  {
+   "text": "Remember profitable? For the same period, eFishery reported a profit of about sixteen million dollars. The investigation estimated an actual loss of about thirty-five million.",
+   "station": "office",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "big",
+     "c": "#2fbf6a",
+     "sub": "REPORTED PROFIT",
+     "t": "+$16M",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "verdict",
+     "strike": "+$16M",
+     "t": "-$35M",
+     "sub": "ESTIMATED ACTUAL LOSS",
+     "at": 0.5
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4,
+   "speed": 1.42
+  },
+  {
+   "text": "Then there were the machines. eFishery said more than four hundred thousand of its feeders were in use. The first estimates from the investigation put the real number at about twenty-four thousand.",
+   "station": "office",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "grid",
+     "total": 400,
+     "real": 24,
+     "title": "FEEDERS IN USE",
+     "la": "CLAIMED 400,000+",
+     "lb": "ESTIMATE ~24,000",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "Different outlets report slightly different figures, because they come from a draft. But the founder has admitted the basic picture. The books investors saw were not the real books.",
+   "station": "office",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "FIGURES COME FROM A DRAFT",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "THE FOUNDER ADMITS THE BASIC PICTURE",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.5
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "This is the part that should worry anyone who puts money into startups. eFishery raised money from some of the most experienced investors in Asia, over several rounds, across six years.",
+   "ch": "6. Why nobody saw it",
+   "station": "bank",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "THIS SHOULD WORRY INVESTORS",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.225,
+     "focus": 3
+    },
+    {
+     "type": "chips",
+     "title": "6 YEARS · SEVERAL ROUNDS",
+     "items": [
+      "SOFTBANK",
+      "TEMASEK",
+      "SEQUOIA",
+      "42XFUND",
+      "KWAP"
+     ],
+     "at": 0.45
+    },
+    {
+     "type": "zoom",
+     "at": 0.725,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "Its results had also been audited, by PwC and by Grant Thornton. None of that stopped it.",
+   "station": "bank",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "list",
+     "items": [
+      "PwC AUDIT",
+      "GRANT THORNTON AUDIT"
+     ],
+     "marks": [
+      "✓",
+      "✓"
+     ],
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.3,
+     "focus": 2
+    },
+    {
+     "type": "big",
+     "c": "#e3261c",
+     "t": "MISSED",
+     "at": 0.6
+    }
+   ],
+   "changes": 3,
+   "speed": 1.16
+  },
+  {
+   "text": "An investor mostly sees what a company chooses to show. If the company keeps a separate set of numbers for investors, and moves money through companies that look independent, the paperwork can line up.",
+   "station": "bank",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "AN INVESTOR SEES WHAT THE COMPANY SHOWS",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.225,
+     "focus": 3
+    },
+    {
+     "type": "flow",
+     "center": "eFishery",
+     "nodes": [
+      "Investor numbers",
+      "Separate books",
+      "Shell companies",
+      "Paperwork lines up"
+     ],
+     "at": 0.45
+    },
+    {
+     "type": "zoom",
+     "at": 0.588,
+     "focus": 5
+    },
+    {
+     "type": "zoom",
+     "at": 0.725,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.863,
+     "focus": 4
+    }
+   ],
+   "changes": 6
+  },
+  {
+   "text": "There was also a simpler reason. The story was easy to believe. A young founder who had farmed catfish himself, a real product, a huge market, and glowing coverage. Nobody wanted to be the investor who missed Indonesia's next big thing.",
+   "station": "bank",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "THE STORY WAS EASY TO BELIEVE",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.175,
+     "focus": 4
+    },
+    {
+     "type": "chips",
+     "items": [
+      "FOUNDER WHO FARMED FISH",
+      "REAL PRODUCT",
+      "HUGE MARKET",
+      "GLOWING PRESS"
+     ],
+     "at": 0.35
+    },
+    {
+     "type": "zoom",
+     "at": 0.575,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "NOBODY WANTED TO MISS IT",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.8
+    }
+   ],
+   "changes": 5,
+   "speed": 1.16
+  },
+  {
+   "text": "So if the investors and the auditors didn't catch it, who did?",
+   "station": "bank",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "question",
+     "t": "WHO CAUGHT IT?",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    }
+   ],
+   "changes": 2,
+   "speed": 0.9
+  },
+  {
+   "text": "Someone inside the company. In late 2024, a whistleblower took evidence of accounting irregularities to a member of eFishery's board.",
+   "ch": "7. The whistleblower",
+   "station": "office",
+   "mood": "point",
+   "point": -30,
+   "shots": [
+    {
+     "type": "big",
+     "over": "LATE 2024",
+     "s": 120,
+     "t": "A WHISTLEBLOWER",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.275,
+     "focus": 2
+    },
+    {
+     "type": "chip",
+     "t": "EVIDENCE TO A BOARD MEMBER",
+     "at": 0.55
+    }
+   ],
+   "changes": 3,
+   "speed": 1.43
+  },
+  {
+   "text": "The board brought in FTI Consulting to investigate. On the fifteenth of December 2024, it suspended two of the co-founders, including Gibran as chief executive. FTI was later put in charge of running the company.",
+   "station": "office",
+   "shots": [
+    {
+     "type": "timeline",
+     "points": [
+      "DEC 2024",
+      "15 DEC 2024",
+      "LATER"
+     ],
+     "labels": [
+      "FTI HIRED",
+      "FOUNDERS SUSPENDED",
+      "FTI RUNS COMPANY"
+     ],
+     "hot": 1,
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.163,
+     "focus": 5
+    },
+    {
+     "type": "zoom",
+     "at": 0.325,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.488,
+     "focus": 4
+    },
+    {
+     "type": "name",
+     "name": "FTI CONSULTING",
+     "role": "Forensic investigators",
+     "at": 0.65
+    },
+    {
+     "type": "zoom",
+     "at": 0.825,
+     "focus": 3
+    }
+   ],
+   "changes": 6,
+   "speed": 1.32
+  },
+  {
+   "text": "Within weeks, the first numbers leaked to the press, and the unicorn started to come apart.",
+   "station": "office",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "big",
+     "c": "#e3261c",
+     "sub": "FIRST NUMBERS IN THE PRESS",
+     "t": "LEAKED",
+     "at": 0.0
+    },
+    {
+     "type": "chip",
+     "t": "THE UNICORN COMES APART",
+     "at": 0.6
+    }
+   ],
+   "changes": 2
+  },
+  {
+   "text": "In 2025, eFishery cut more than a thousand jobs, about ninety percent of its workforce, while its backers weighed whether to shut it down.",
+   "ch": "8. The fallout",
+   "station": "office",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "people",
+     "cut": 90,
+     "t": "ABOUT 90% OF STAFF CUT · 1,000+ JOBS",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.35,
+     "focus": 2
+    },
+    {
+     "type": "chip",
+     "t": "BACKERS WEIGH SHUTTING IT DOWN",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.7
+    }
+   ],
+   "changes": 3,
+   "speed": 1.15
+  },
+  {
+   "text": "Before the cuts it had around eighteen hundred employees. A staff union pushed back, and a deputy minister urged the company to stop the layoffs, saying workers should not pay for management's alleged misconduct.",
+   "station": "office",
+   "shots": [
+    {
+     "type": "big",
+     "over": "BEFORE THE CUTS",
+     "count": 1800,
+     "suf": " STAFF",
+     "s": 130,
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.225,
+     "focus": 3
+    },
+    {
+     "type": "chips",
+     "items": [
+      "UNION PUSHED BACK",
+      "DEPUTY MINISTER: STOP THE LAYOFFS"
+     ],
+     "at": 0.45
+    },
+    {
+     "type": "zoom",
+     "at": 0.725,
+     "focus": 2
+    }
+   ],
+   "changes": 4,
+   "speed": 1.16
+  },
+  {
+   "text": "The farmers were hit too. Many depended on eFishery for feed, for buyers and for loans. Reports describe farmers struggling to get feed and losing the market the company used to give them.",
+   "station": "farm",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "FARMERS HIT TOO",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.175,
+     "focus": 3
+    },
+    {
+     "type": "list",
+     "items": [
+      "FEED",
+      "BUYERS",
+      "LOANS"
+     ],
+     "at": 0.35
+    },
+    {
+     "type": "zoom",
+     "at": 0.512,
+     "focus": 4
+    },
+    {
+     "type": "zoom",
+     "at": 0.675,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.838,
+     "focus": 5
+    }
+   ],
+   "changes": 6
+  },
+  {
+   "text": "For investors, the losses have been reported at around three hundred million dollars. Some of that money came from a public pension fund.",
+   "station": "bank",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "big",
+     "over": "REPORTED INVESTOR LOSSES",
+     "c": "#e3261c",
+     "t": "~$300M",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.3,
+     "focus": 2
+    },
+    {
+     "type": "chip",
+     "t": "INCLUDING A PUBLIC PENSION FUND",
+     "at": 0.6
+    }
+   ],
+   "changes": 3
+  },
+  {
+   "text": "In 2025 Gibran gave his side of the story to Bloomberg. He admitted manipulating the financial statements. He said it began in late 2018, when the company was in crisis. He denied stealing money.",
+   "ch": "9. His side",
+   "station": "office",
+   "shots": [
+    {
+     "type": "name",
+     "name": "GIBRAN HUZAIFAH",
+     "role": "Interview with Bloomberg, 2025",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.15,
+     "focus": 5
+    },
+    {
+     "type": "list",
+     "items": [
+      "ADMITTED MANIPULATING THE ACCOUNTS",
+      "SAID IT BEGAN IN LATE 2018",
+      "DENIED STEALING MONEY"
+     ],
+     "at": 0.3
+    },
+    {
+     "type": "zoom",
+     "at": 0.475,
+     "focus": 3
+    },
+    {
+     "type": "zoom",
+     "at": 0.65,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.825,
+     "focus": 4
+    }
+   ],
+   "changes": 6,
+   "speed": 1.25
+  },
+  {
+   "text": "He also suggested that he was not the only founder in Indonesia doing this. That claim caused an uproar, and he offered no proof of it.",
+   "station": "office",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "HE SUGGESTED OTHERS DID IT TOO",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.3,
+     "focus": 2
+    },
+    {
+     "type": "chip",
+     "t": "NO PROOF OFFERED",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.6
+    }
+   ],
+   "changes": 3
+  },
+  {
+   "text": "In August 2025, Indonesian police detained Gibran and two other former executives.",
+   "ch": "10. Bandung",
+   "station": "court",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "big",
+     "over": "AUGUST 2025",
+     "c": "#e3261c",
+     "t": "DETAINED",
+     "at": 0.0
+    },
+    {
+     "type": "chip",
+     "t": "WITH 2 OTHER FORMER EXECUTIVES",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.55
+    }
+   ],
+   "changes": 2,
+   "speed": 1.45
+  },
+  {
+   "text": "On the fifteenth of April 2026, prosecutors asked the Bandung District Court for a ten-year sentence.",
+   "station": "court",
+   "shots": [
+    {
+     "type": "big",
+     "over": "15 APR 2026 · PROSECUTORS ASK FOR",
+     "t": "10 YEARS",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    }
+   ],
+   "changes": 2,
+   "speed": 1.25
+  },
+  {
+   "text": "There's a detail in the case that surprises people. The six hundred million dollars of inflated sales is not what the court punished. The charges were embezzlement and money laundering, and prosecutors put the company's losses in this case at sixty-nine billion rupiah, roughly four million dollars.",
+   "station": "court",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "A DETAIL THAT SURPRISES PEOPLE",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.15,
+     "focus": 4
+    },
+    {
+     "type": "bars",
+     "a": 600,
+     "b": 4,
+     "la": "INFLATED SALES",
+     "lb": "LOSSES IN THE CHARGES",
+     "title": "WHAT THE COURT PUNISHED",
+     "delay": 30,
+     "at": 0.3
+    },
+    {
+     "type": "zoom",
+     "at": 0.438,
+     "focus": 6
+    },
+    {
+     "type": "zoom",
+     "at": 0.575,
+     "focus": 3
+    },
+    {
+     "type": "zoom",
+     "at": 0.712,
+     "focus": 5
+    },
+    {
+     "type": "chip",
+     "t": "Rp69B ≈ $4M · EMBEZZLEMENT, MONEY LAUNDERING",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.85
+    }
+   ],
+   "changes": 7,
+   "speed": 1.17
+  },
+  {
+   "text": "That's how these cases often go. Proving to a court that someone took money for themselves is more straightforward than putting a price on a lie told to investors.",
+   "station": "court",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "TAKING MONEY: EASIER TO PROVE",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "PRICING A LIE: HARDER",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.5
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "On the twenty-ninth of April, the court found him guilty of embezzlement and money laundering, together with two other former managers. It sentenced him to nine years in prison.",
+   "station": "court",
+   "shots": [
+    {
+     "type": "verdict",
+     "t": "9 YEARS",
+     "sub": "BANDUNG DISTRICT COURT · 29 APR 2026",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.163,
+     "focus": 5
+    },
+    {
+     "type": "zoom",
+     "at": 0.325,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.488,
+     "focus": 4
+    },
+    {
+     "type": "chip",
+     "t": "+ 2 FORMER MANAGERS CONVICTED",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.65
+    },
+    {
+     "type": "zoom",
+     "at": 0.825,
+     "focus": 3
+    }
+   ],
+   "changes": 6
+  },
+  {
+   "text": "He appealed. On the seventh of July 2026, the Bandung High Court cut his sentence to six years, and raised the fines on him and the two former managers to two billion rupiah each.",
+   "station": "court",
+   "mood": "surprised",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "HE APPEALED",
+     "at": 0.0
+    },
+    {
+     "type": "verdict",
+     "strike": "9 YEARS",
+     "t": "6 YEARS",
+     "c": "#e7b54a",
+     "sub": "BANDUNG HIGH COURT · 7 JUL 2026",
+     "at": 0.25
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "FINES RAISED TO Rp2B EACH",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.75
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "The man who once gave tips on running a profitable start-up had been running one that lost money, while showing investors a profit.",
+   "station": "court",
+   "mood": "sly",
+   "shots": [
+    {
+     "type": "split",
+     "left": {
+      "top": "IN PUBLIC",
+      "big": "PROFITABLE",
+      "chip": "TIPS, CNBC 2023"
+     },
+     "right": {
+      "top": "IN REALITY",
+      "big": "LOSS"
+     },
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "There's a phrase for something that looks powerful and turns out to be hollow. A paper tiger.",
+   "ch": "11. Paper tiger",
+   "station": "farm",
+   "mood": "point",
+   "point": -30,
+   "shots": [
+    {
+     "type": "big",
+     "s": 170,
+     "t": "A PAPER TIGER",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    }
+   ],
+   "changes": 2,
+   "speed": 0.93
+  },
+  {
+   "text": "The real eFishery existed. Real farmers used real feeders. A company with a hundred and fifty-seven million dollars of sales in nine months would still have been a serious business. The tragedy is how much of the tiger was paper.",
+   "station": "farm",
+   "shots": [
+    {
+     "type": "bars",
+     "a": 752,
+     "b": 157,
+     "la": "THE TIGER",
+     "lb": "THE REAL BUSINESS",
+     "title": "SALES, JAN TO SEP 2024",
+     "delay": 30,
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.175,
+     "focus": 4
+    },
+    {
+     "type": "zoom",
+     "at": 0.35,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.525,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "HOW MUCH OF THE TIGER WAS PAPER?",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.7
+    },
+    {
+     "type": "zoom",
+     "at": 0.85,
+     "focus": 5
+    }
+   ],
+   "changes": 6
+  },
+  {
+   "text": "The lesson for investors is old and boring. Count the machines. Visit the ponds. Read the documents nobody wants to read.",
+   "station": "farm",
+   "mood": "point",
+   "point": -30,
+   "shots": [
+    {
+     "type": "list",
+     "items": [
+      "COUNT THE MACHINES",
+      "VISIT THE PONDS",
+      "READ THE BORING DOCUMENTS"
+     ],
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4,
+   "speed": 1.15
+  },
+  {
+   "text": "eFishery was one founder and two sets of books. Some of the stories on this channel are much bigger: whole banks, whole property empires, money that crossed half the world before it disappeared.",
+   "ch": "Next",
+   "station": "bank",
+   "shots": [
+    {
+     "type": "chips",
+     "title": "COMING UP ON PAPER TIGERS",
+     "items": [
+      "WHOLE BANKS",
+      "PROPERTY EMPIRES",
+      "MONEY ACROSS THE WORLD"
+     ],
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.25,
+     "focus": 3
+    },
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "focus": 1
+    },
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "focus": 2
+    }
+   ],
+   "changes": 4
+  },
+  {
+   "text": "The next one starts in Manila, with almost two billion euros that were supposed to be sitting in Philippine banks. Subscribe if you want to see it. This has been Paper Tigers.",
+   "station": "bank",
+   "mood": "point",
+   "point": -30,
+   "shots": [
+    {
+     "type": "big",
+     "over": "NEXT",
+     "sub": "ABOUT €1.9 BILLION THAT WAS NEVER THERE",
+     "t": "MANILA",
+     "at": 0.0
+    },
+    {
+     "type": "zoom",
+     "at": 0.175,
+     "focus": 4
+    },
+    {
+     "type": "zoom",
+     "at": 0.35,
+     "focus": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.525,
+     "focus": 3
+    },
+    {
+     "type": "chip",
+     "t": "SUBSCRIBE",
+     "s": 80,
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.7
+    }
+   ],
+   "changes": 5
+  }
+ ]
+}

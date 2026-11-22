@@ -19,7 +19,7 @@ for (const [i, b] of spec.beats.entries()) {
   if (!existsSync(vo) && !String(spec.voice).startsWith('kokoro:')) await speak(b.text, spec.voice as EnVoice, `${dir}/vo`, `b${i}`);
   const dur = await audioDuration(vo);
   let img: string | undefined;
-  if (b.scene.type === 'image') {
+  if (b.scene?.type === 'image') {
     img = `${ep}/img/b${i}.png`;
     if (!existsSync(`assets/${img}`) && !process.argv.includes('--no-images')) {
       execFileSync('python', ['scripts/gen-qwen.py', `${spec.style}, ${b.scene.prompt}`, String(100 + i), `assets/${img}`], { stdio: 'inherit' });
@@ -36,5 +36,5 @@ for (const [i, b] of spec.beats.entries()) {
   beats.push({ ...b, vo: `${ep}/vo/b${i}.mp3`, dur, img, broll });
   process.stdout.write(`b${i} ${dur.toFixed(1)}s\n`);
 }
-writeFileSync(`${dir}/plan.json`, JSON.stringify({ title: spec.title, beats }, null, 1));
+writeFileSync(`${dir}/plan.json`, JSON.stringify({ title: spec.title, world: spec.world, beats }, null, 1));
 console.log('tổng', beats.reduce((n, b) => n + b.dur, 0).toFixed(0), 'giây lời đọc');

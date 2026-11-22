@@ -236,7 +236,7 @@ If you want to see that one, subscribe. This has been Paper Tigers.
 | Mẹo vận hành startup có lãi (3/2023) | [CNBC](https://www.cnbc.com/2023/03/09/tips-from-efishery-founder-gibran-huzaifah-on-running-a-profitable-start-up.html) |
 | Kỳ lân năm 2023, kỳ lân nuôi trồng thuỷ sản đầu tiên | [Forbes Australia](https://www.forbes.com.au/news/innovation/indonesian-entrepreneur-fish-breeder-startup-into-unicorn/) |
 | Video Bloomberg Originals 18/10/2022, 2.929.086 view | đo trực tiếp bằng `yt-dlp` ngày 22/11/2026 |
-| Wirecard: khoảng 1,9 tỷ euro được cho là nằm ở hai ngân hàng Philippines (cầu nối sang video sau) | hiểu biết chung, **cần kiểm nguồn trước khi làm video Wirecard** |
+| Wirecard: 1,9 tỷ euro được cho là nằm ở tài khoản ủy thác tại hai ngân hàng Philippines (BDO, BPI); hai ngân hàng nói giấy tờ là giả | [Al Jazeera](https://www.aljazeera.com/economy/2020/6/22/what-2-1bn-wirecard-says-missing-funds-most-likely-do-not-exist), [Inquirer](https://business.inquirer.net/300457/bpi-bdo-wirecard-claims-based-on-falsified-docs) |
 
 ## Chỗ phải kiểm lại trước khi thu giọng
 
