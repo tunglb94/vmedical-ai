@@ -1,17 +1,17 @@
 # Graph Report - youtube  (2026-11-22)
 
 ## Corpus Check
-- 52 files · ~100,727 words
+- 53 files · ~101,559 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 6 file(s) not represented in the graph (top: (none) 2, .woff2 2, .example 1)
 
 ## Summary
-- 333 nodes · 726 edges · 9 communities (8 shown, 1 thin omitted)
+- 337 nodes · 732 edges · 9 communities (8 shown, 1 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `396a6a00`
+- Built from commit: `9564507c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -56,7 +56,7 @@
 ## Communities (9 total, 1 thin omitted)
 
 ### Community 0 - "comfyui.ts"
-Cohesion: 0.06
+Cohesion: 0.07
 Nodes (36): beats, spec, shots, LINES, [prompt, out, prefix], jobs, buildWorkflow(), clampDimension() (+28 more)
 
 ### Community 1 - "Episode.tsx"
@@ -94,16 +94,16 @@ Nodes (12): Arrow(), Caption(), clamp, Cube(), Explainer(), EXPLAINER, Fish(), L
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `remotion` connect `Root.tsx` to `Episode.tsx`, `package.json`, `EfisheryC1.tsx`, `Crossing.tsx`, `Explainer.tsx`?**
-  _High betweenness centrality (0.269) - this node is a cross-community bridge._
+  _High betweenness centrality (0.263) - this node is a cross-community bridge._
 - **Should `comfyui.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.0649895178197065 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06676342525399129 - nodes in this community are weakly interconnected._
 - **Why does `dotenv` connect `package.json` to `comfyui.ts`?**
-  _High betweenness centrality (0.125) - this node is a cross-community bridge._
+  _High betweenness centrality (0.122) - this node is a cross-community bridge._
 - **Should `Root.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.08295625942684766 - nodes in this community are weakly interconnected._
 - **Should `package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.05314009661835749 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05180388529139685 - nodes in this community are weakly interconnected._
 - **Should `bench-render.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.06161616161616162 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05697278911564626 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._

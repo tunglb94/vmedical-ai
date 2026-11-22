@@ -60,3 +60,47 @@ Cổng kiểm: `scripts/qa-episode.py` đọc `"profile": "horror"` trong `beats
 5. Twist có manh mối gài từ 5 phút đầu và làm đọc lại ít nhất một luật?
 6. Kết là chữa lành hoặc nỗi sợ còn treo?
 7. Có ít nhất 3 hình ảnh đáng nhớ dùng làm thumbnail hoặc Shorts?
+
+## 6. Mở rộng: 5 kênh truyện hư cấu khác (đo 22/11/2026)
+
+Tải phụ đề bị YouTube chặn (lỗi 429), nên tải âm thanh rồi tự nhận dạng bằng Whisper trên GPU (`scripts/transcribe.py`, 69 phút
+nhận dạng trong 95 giây). Cách này không đi qua cổng phụ đề nên không bị chặn.
+
+**Video vượt trội theo kênh** (60 video gần nhất mỗi kênh):
+
+| Kênh | Trung vị view | Dài trung vị | Vượt trội nhất |
+|---|---|---|---|
+| Whispered Diaries | 114.000 | 27 phút | **3+ Hours, TRUE Dead of Night Horror Stories to Fall Asleep to (8,8x)** |
+| The Dark Somnium | 329.000 | 91 phút | 4 video tổng hợp gần 4 tiếng, đều khoảng 2x |
+| Lets Read! | 238.500 | 55 phút | 2 HOURS of Paranormal Stories (2,3x) |
+| Chilling Tales for Dark Nights | 5.650 | 42 phút | tổng hợp cả mùa 10 tiếng (5,7x) |
+| Mr. Creeps | 63.000 | 49 phút | The Day The Sun Went Dark (3,3x), **I'm a Fire Lookout. These Are My Reports From Tower 8. (2,7x)**, I Catalog Objects That Shouldn't Exist (2,0x) |
+
+**Phát hiện 1: video tổng hợp dài 2 tới 4 tiếng "nghe để ngủ" là loại vượt trội mạnh nhất ở hầu hết kênh.** Khán giả kinh dị nghe
+trước khi ngủ, nên tổng thời gian xem rất lớn. Chiến lược: làm truyện đơn 30 tới 50 phút, sau 4 tới 6 truyện thì ghép thành một video
+tổng hợp 2 tới 3 tiếng, gần như không tốn công dựng thêm.
+
+**Phát hiện 2: tốc độ đọc** 4 truyện nhận dạng được là 153, 153, 134, 151 từ/phút. Khớp với Lighthouse (135 tới 150).
+
+## 7. Bốn kiểu mở đầu đã thắng (nguyên văn từ lời thoại)
+
+| Kiểu | Ví dụ | Tác dụng |
+|---|---|---|
+| **Niềm vui trước tai hoạ** | Tower 8: "This is so freaking cool." Tả tháp canh, chiếc Subaru cũ nhỏ như đồ chơi, Idaho không sóng điện thoại | Người nghe biết điều tốt đẹp này sắp vỡ |
+| **Lời cảnh báo của người không ai tin** | Sun Went Dark: "It's going to happen again… no one believes me." Người thầy vừa chết | Mở vòng hỏi ngay câu đầu, có mất mát |
+| **Tài liệu và lời khai** | Catalog Objects: "This is an account from Dr. Steve Whitaker, who was found attempting to steal artifacts at 2:45 am." Người kể thú nhận từng biển thủ hàng triệu | Cảm giác hồ sơ thật, người kể có vết đen nên khó đoán |
+| **Đời thường trong nhà** | Darkness Shall Reign: vợ gọi xem tin tức trong lúc chồng cố nhét đĩa thịt vào tủ lạnh | Cho người nghe một gia đình để mất |
+
+## 8. Bốn kiểu kết đã thắng
+
+1. **Phần kết dạng văn bản chính thức:** Tower 8 kết bằng thông báo của sở cảnh sát, liệt kê các khu bị đóng và dặn "không đi theo giọng
+   nói ngoài đường mòn". Không cần nói thẳng chuyện gì xảy ra, người nghe tự hiểu nó đã lan ra.
+2. **Mối nguy còn ở tương lai, gắn với người thân:** "the day our son dies".
+3. **Báo cáo lạnh lùng lật ngược người kể:** hồ sơ ghi người kể đã chết, "a replacement for his position is currently being evaluated".
+4. **Bi kịch trọn vẹn:** mọi người đều đã mất, bóng đen đứng ở cửa chờ.
+
+**Luật cho kênh mình:** tên kênh là "Logs", nên **mở bằng tiêu đề nhật ký** (Log #N, tên người gửi, ngày giờ) và **kết bằng một văn bản
+chính thức** (báo cáo sự cố, thông báo của công ty, ghi chú người thay thế). Đây là khung có sẵn để đặt twist ở cuối.
+
+**Không dùng cảnh tự tử hay tự hại** dù 2 truyện thắng có dùng: YouTube giới hạn quảng cáo với nội dung này. Thay bằng mất tích,
+bị thay thế, hoặc mối nguy còn treo.
