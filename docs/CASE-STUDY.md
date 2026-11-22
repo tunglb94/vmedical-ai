@@ -126,3 +126,18 @@ Thành phẩm thử: `out/explainer-test.mp4`, 15 giây, render mất 25 giây.
   Thành hộp tô gradient theo độ sâu bằng shader. Mặt nước là `PlaneGeometry` 160x160 ô, lõm theo `exp(-r²)`, vân xoáy là
   `sin(góc*3 + r*5 - t)`. Mũi tên là `TubeGeometry` cong cộng một hình nón, cả cụm quay theo thời gian.
 - Dạng này tốn công hơn dạng một bối cảnh: mỗi ý cần một cảnh riêng. Hợp với kênh 1 và kênh 3.
+
+### 8.1 Bản 2: làm cho nước "sống" (người dùng chê bản 1 còn phẳng như 2D)
+
+Bản 1 chỉ có lớp chú thích chuyển động trên ảnh tĩnh. Thứ làm video tham chiếu sống động là **bản thân nước chuyển động**:
+
+- **Ảnh sông chạy qua shader dòng chảy** (`riverFrag` trong `Explainer.tsx`). Vận tốc lấy theo công thức dòng chảy quanh vật tròn,
+  ảnh được lấy mẫu lệch theo vận tốc với hai pha đan nhau (kỹ thuật flow map), thêm gợn sáng tối và ánh lấp lánh bằng fbm.
+  Chỉ áp lên điểm ảnh màu nước (`g - r` lớn) và bọt quanh đá, đá và bờ giữ nguyên.
+- **Vật sống trong nước:** cá SVG quẫy đuôi trong vùng nước êm, vệt mũi tên chạy xuôi dòng.
+- **Khối nước:** mặt trên có pháp tuyến tính từ nhiễu nên có phản sáng và gợn. Thành khối có vân ánh sáng (caustics) ở lớp trên,
+  tia sáng, đường ranh tầng nước lượn sóng, hạt trôi lên (minh hoạ nước lạnh trồi lên).
+- **Bẫy đã gặp:** `ThreeCanvas` chỉ vẽ khi đổi khung. Texture tải xong muộn thì khung đó ra đen. Cách sửa: khi texture sẵn sàng thì gọi
+  `gl.render(scene, camera)` rồi mới `continueRender` (xem `RiverPlane`).
+- Ánh lấp lánh dùng `vn()` ngưỡng cao sẽ ra ô vuông thô, phải dùng `fbm()`.
+- Render 15 giây mất 62 giây (gấp hơn 2 lần bản 1 vì shader).
