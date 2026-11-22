@@ -14,6 +14,7 @@ import { DEMO_BORDER, DemoBorder } from './DemoBorder';
 export function RemotionRoot() {
   return (
     <>
+      <Composition id="Ep02C1" component={Case1Episode} fps={30} width={1920} height={1080} durationInFrames={300} defaultProps={{ ep: 'ep02-c1', gap: 0.1 }} calculateMetadata={case1Metadata} />
       <Composition id="Ep01Full" component={Case1Episode} fps={30} width={1920} height={1080} durationInFrames={300} defaultProps={{ ep: 'ep01-full', gap: 0.1 }} calculateMetadata={case1Metadata} />
       <Composition id="Ep01Mascot15" component={EfisheryC1} fps={30} width={1920} height={1080} durationInFrames={450} defaultProps={{ mascot: true }} />
       <Composition id="Ep01C1" component={EfisheryC1} fps={30} width={1920} height={1080} durationInFrames={300} calculateMetadata={efC1Metadata} />

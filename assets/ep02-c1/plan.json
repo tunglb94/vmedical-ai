@@ -1,0 +1,286 @@
+{
+ "title": "I Drive the Last Train at Night. We Have 5 STRANGE Rules.",
+ "world": {
+  "car7dark": 5,
+  "car7lit": 6,
+  "flicker": 8,
+  "figure": 9
+ },
+ "worldType": "train",
+ "mascot": "watchman",
+ "ambient": "rumble.mp3",
+ "beats": [
+  {
+   "text": "You've ridden the last train home. I drive it.",
+   "station": "central",
+   "mood": "point",
+   "point": -35,
+   "receipt": true,
+   "ch": "Log #001",
+   "shots": [
+    {
+     "type": "card",
+     "kind": "article",
+     "source": "LATE SHIFT LOGS · LOG #001",
+     "title": "Night train driver. Eleven months on the job."
+    },
+    {
+     "type": "chip",
+     "t": "THE LAST TRAIN HOME",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.55
+    }
+   ],
+   "changes": 2,
+   "speed": 0.72,
+   "vo": "ep02-c1/vo/b0.mp3",
+   "dur": 3.15325,
+   "broll": []
+  },
+  {
+   "text": "There's a station on my line that closed in 1987. Why did my train stop there last night?",
+   "station": "tunnel",
+   "mood": "creepy",
+   "shots": [
+    {
+     "type": "big",
+     "t": "1987",
+     "sub": "A STATION THAT CLOSED",
+     "c": "#e7b54a"
+    },
+    {
+     "type": "question",
+     "t": "WHY DID IT STOP THERE?",
+     "s": 120,
+     "at": 0.55
+    }
+   ],
+   "changes": 2,
+   "vo": "ep02-c1/vo/b1.mp3",
+   "dur": 5.815417,
+   "broll": []
+  },
+  {
+   "text": "It leaves Central at one thirteen a.m. Taped above my controls is a card with five rules.",
+   "station": "central",
+   "mood": "neutral",
+   "shots": [
+    {
+     "type": "big",
+     "t": "1:13 AM",
+     "sub": "LAST TRAIN OUT OF CENTRAL"
+    },
+    {
+     "type": "card",
+     "kind": "article",
+     "source": "TAPED ABOVE THE CONTROLS",
+     "title": "Rules for the last train. Read them every night.",
+     "hl": "rules",
+     "at": 0.5
+    }
+   ],
+   "changes": 2,
+   "vo": "ep02-c1/vo/b2.mp3",
+   "dur": 5.701417,
+   "broll": []
+  },
+  {
+   "text": "Rule one. Never stop at Halden Street.",
+   "station": "tunnel",
+   "mood": "shh",
+   "shots": [
+    {
+     "type": "list",
+     "items": [
+      "NEVER STOP AT HALDEN STREET"
+     ],
+     "marks": [
+      "1"
+     ]
+    }
+   ],
+   "changes": 1,
+   "vo": "ep02-c1/vo/b3.mp3",
+   "dur": 2.410625,
+   "broll": []
+  },
+  {
+   "text": "Rule two. If someone is still on board after the last stop, don't look in the mirror. Drive straight to the depot.",
+   "station": "tunnel",
+   "mood": "creepy",
+   "shots": [
+    {
+     "type": "list",
+     "items": [
+      "SOMEONE STILL ON BOARD?"
+     ],
+     "marks": [
+      "2"
+     ]
+    },
+    {
+     "type": "chip",
+     "t": "DON'T LOOK IN THE MIRROR",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.45
+    },
+    {
+     "type": "chip",
+     "t": "DRIVE STRAIGHT TO THE DEPOT",
+     "bg": "#000",
+     "c": "#fff",
+     "at": 0.75
+    }
+   ],
+   "changes": 3,
+   "speed": 0.71,
+   "vo": "ep02-c1/vo/b4.mp3",
+   "dur": 7.600667,
+   "broll": []
+  },
+  {
+   "text": "Rule three. If the lights in car seven go out, count to ten before you open the doors.",
+   "station": "central",
+   "mood": "scared",
+   "shots": [
+    {
+     "type": "list",
+     "items": [
+      "CAR 7 LIGHTS GO OUT?"
+     ],
+     "marks": [
+      "3"
+     ]
+    },
+    {
+     "type": "big",
+     "t": "COUNT TO 10",
+     "c": "#e7b54a",
+     "at": 0.55
+    }
+   ],
+   "changes": 2,
+   "speed": 0.78,
+   "vo": "ep02-c1/vo/b5.mp3",
+   "dur": 6.00325,
+   "broll": []
+  },
+  {
+   "text": "There are two more rules. I'll get to those. For eleven months, I never needed any of them.",
+   "station": "central",
+   "mood": "neutral",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "RULES 4 AND 5: LATER",
+     "bg": "#000",
+     "c": "#fff"
+    },
+    {
+     "type": "big",
+     "t": "11 MONTHS",
+     "sub": "NOTHING HAPPENED",
+     "at": 0.5
+    }
+   ],
+   "changes": 2,
+   "speed": 0.76,
+   "vo": "ep02-c1/vo/b6.mp3",
+   "dur": 5.990167,
+   "broll": []
+  },
+  {
+   "text": "Last night, at one forty-one, the train started slowing down on its own.",
+   "station": "tunnel",
+   "mood": "scared",
+   "shots": [
+    {
+     "type": "big",
+     "t": "1:41 AM",
+     "c": "#e3261c"
+    },
+    {
+     "type": "chip",
+     "t": "SLOWING DOWN ON ITS OWN",
+     "bg": "#e3261c",
+     "c": "#fff",
+     "at": 0.5
+    }
+   ],
+   "changes": 2,
+   "vo": "ep02-c1/vo/b7.mp3",
+   "dur": 4.136208,
+   "broll": []
+  },
+  {
+   "text": "The sign on the platform said Halden Street.",
+   "station": "halden",
+   "mood": "scared",
+   "shots": [
+    {
+     "type": "zoom",
+     "focus": 0
+    },
+    {
+     "type": "big",
+     "t": "HALDEN STREET",
+     "sub": "CLOSED SINCE 1987",
+     "c": "#e3261c",
+     "s": 130,
+     "at": 0.5
+    }
+   ],
+   "changes": 2,
+   "vo": "ep02-c1/vo/b8.mp3",
+   "dur": 2.504917,
+   "broll": []
+  },
+  {
+   "text": "And someone on that platform was waving at me.",
+   "station": "halden",
+   "mood": "scared",
+   "shots": [
+    {
+     "type": "zoom",
+     "focus": 1
+    },
+    {
+     "type": "question",
+     "t": "WHO IS WAVING?",
+     "at": 0.55
+    }
+   ],
+   "changes": 2,
+   "vo": "ep02-c1/vo/b9.mp3",
+   "dur": 2.863458,
+   "broll": []
+  },
+  {
+   "text": "This is what happened next, and why I broke rule two.",
+   "station": "halden",
+   "mood": "creepy",
+   "shots": [
+    {
+     "type": "chip",
+     "t": "I BROKE RULE TWO",
+     "s": 70,
+     "bg": "#e3261c",
+     "c": "#fff"
+    },
+    {
+     "type": "big",
+     "t": "LOG #001",
+     "sub": "THE LAST TRAIN",
+     "at": 0.55
+    }
+   ],
+   "changes": 2,
+   "speed": 0.77,
+   "vo": "ep02-c1/vo/b10.mp3",
+   "dur": 3.710417,
+   "broll": []
+  }
+ ]
+}

@@ -4,6 +4,7 @@ import { asset } from './asset';
 import type { CalculateMetadataFunction } from 'remotion';
 import { useAudioData, visualizeAudio } from '@remotion/media-utils';
 import { PaperTiger, type Mood } from './PaperTiger';
+import { Watchman, type WatchMood } from './Watchman';
 import { A, Bag, Chip, stroke, Student } from './EfisheryC1';
 
 // Bộ máy Case 1 chạy theo dữ liệu cho kênh Paper Tigers: một thế giới cắt ngang (trại cá, văn phòng, toà án, khu tài chính),
@@ -23,8 +24,8 @@ const FOCI: Record<string, [number, number][]> = {
 };
 
 type Shot = Record<string, any> & { type: string; at?: number };
-type Beat = { text: string; vo: string; dur: number; ch?: string; station?: string; mood?: Mood; point?: number; shots: Shot[]; sfx?: string };
-type Plan = { beats: Beat[]; gap?: number; world?: Record<string, number> };
+type Beat = { text: string; vo: string; dur: number; ch?: string; station?: string; mood?: Mood | WatchMood; point?: number; shots: Shot[]; sfx?: string };
+type Plan = { beats: Beat[]; gap?: number; world?: Record<string, number>; worldType?: string; mascot?: string; ambient?: string };
 export type Case1Props = { ep: string; gap?: number };
 
 const timeline = (b: Beat[], gap: number) => { const s: number[] = []; let t = 0.2; for (const x of b) { s.push(t); t += x.dur + gap; } return { s, total: t + TAIL }; };
@@ -140,7 +141,7 @@ function Overlay({ sh, t0, fr }: { sh: Shot; t0: number; fr: number }) {
       return (<div style={{ position: 'absolute', left: 430, bottom: 200, transform: `translateX(${(1 - pop()) * -300}px)`, opacity: pop() }}>
         <div style={{ background: '#000', padding: '14px 26px', borderLeft: `0 solid transparent`, borderRadius: 8 }}><div style={{ ...A({ s: 64 }) }}>{sh.name}</div><div style={{ fontFamily: 'Arial', fontWeight: 700, fontSize: 30, color: C.amber }}>{sh.role}</div></div></div>);
     case 'question':
-      return (<AbsoluteFill style={{ background: 'rgba(10,12,16,0.8)', alignItems: 'center', justifyContent: 'center' }}>
+      return (<AbsoluteFill style={{ background: 'rgba(10,12,16,0.8)', alignItems: 'center', justifyContent: 'center', paddingLeft: 380 }}>
         <div style={{ ...A({ s: sh.s ?? 150, c: C.red }), ...stroke, transform: `scale(${2 - pop()}) rotate(${Math.sin(lf / 3) * (lf < 10 ? 2 : 0)}deg)`, textAlign: 'center', maxWidth: 1500 }}>{sh.t}</div></AbsoluteFill>);
     case 'flow': {
       const n = sh.nodes.length;
@@ -156,7 +157,100 @@ function Overlay({ sh, t0, fr }: { sh: Shot; t0: number; fr: number }) {
   }
 }
 
-function Mascot({ beats, s, fr, gap }: { beats: Beat[]; s: number[]; fr: number; gap: number }) {
+
+type WorldProps = { ep: string; fr: number; seen: (k: string) => boolean; bi: number; W: Record<string, number>; camX: number };
+
+function EfisheryWorld({ ep, fr, seen, bi, W }: WorldProps) {
+  const fish = [0, 1, 2, 3].map((i) => ({ x: 640 + ((fr * (1.4 + i * 0.5) + i * 170) % 560), y: GROUND + 90 + i * 55 }));
+  const feeding = seen('feederOn') && !seen('feederOff');
+  const pellets = feeding ? Array.from({ length: 12 }, (_, i) => ({ x: 1250 - ((fr * 6 + i * 37) % 260), y: GROUND - 230 + ((fr * 9 + i * 53) % 330) })) : [];
+  const studentOn = seen('student') && !seen('studentOff');
+  return (
+    <>
+        {[0, 1, 2, 3].map((k) => <Img key={k} src={asset(`${ep}/bg.png`)} style={{ position: 'absolute', left: k * 1920, top: -210, width: 1920, height: 1097, transform: k % 2 ? 'scaleX(-1)' : undefined }} />)}
+        <svg width={7680} height={1080} style={{ position: 'absolute' }}>
+          <rect x={0} y={GROUND} width={7680} height={320} fill="#6b4a2e" /><rect x={0} y={GROUND} width={7680} height={14} fill="#4f8a3a" />
+          {Array.from({ length: 80 }, (_, i) => <ellipse key={i} cx={(i * 397) % 7680} cy={GROUND + 60 + ((i * 131) % 230)} rx={10} ry={6} fill="#86664a" />)}
+          <path d={`M560 ${GROUND} L1260 ${GROUND} L1220 1030 L600 1030 Z`} fill="#2f7f8f" /><rect x={560} y={GROUND} width={700} height={10 + Math.sin(fr / 8) * 3} fill="#7fc4cf" />
+          {fish.map((p, i) => <g key={i} transform={`translate(${p.x} ${p.y})`}><ellipse rx={50} ry={17} fill="#3b4636" /><path d={`M44 0 L76 ${-15 + Math.sin(fr / 4 + i) * 6} L76 ${15 + Math.sin(fr / 4 + i) * 6} Z`} fill="#3b4636" /><line x1={-44} y1={4} x2={-72} y2={15} stroke="#3b4636" strokeWidth={3} /></g>)}
+          <rect x={1300} y={GROUND - 200} width={14} height={200} fill="#5a4630" /><rect x={1370} y={GROUND - 200} width={14} height={200} fill="#5a4630" />
+          <rect x={1270} y={GROUND - 330} width={150} height={140} rx={14} fill="#e9eef2" stroke="#9aa6b0" strokeWidth={5} />
+          <rect x={1285} y={GROUND - 300} width={120} height={36} rx={6} fill={C.teal} /><text x={1345} y={GROUND - 273} textAnchor="middle" fontFamily="Arial" fontWeight={900} fontSize={24} fill="#fff">eFishery</text>
+          {pellets.map((p, i) => <circle key={i} cx={p.x} cy={p.y} r={6} fill="#8a5a2c" />)}
+          {seen('bags') && <><Bag x={1460} label="SOFTBANK" drop={-99} fr={fr} /><Bag x={1620} label="TEMASEK" drop={-99} fr={fr} up={70} /><Bag x={1780} label="SEQUOIA" drop={-99} fr={fr} /></>}
+          <g transform={`translate(${studentOn ? 470 : -300} ${GROUND})`}><Student fr={fr} walking={false} /></g>
+          {/* văn phòng */}
+          <rect x={2560} y={GROUND - 640} width={640} height={640} fill="#3c4653" />
+          {[0, 1, 2, 3].map((k) => <rect key={k} x={2580} y={GROUND - 620 + k * 155} width={600} height={135} fill={k === 3 ? (seen('night') ? '#c9b98c' : '#e8e2d2') : seen('night') ? '#2a313a' : '#55606e'} />)}
+          <rect x={2700} y={GROUND - 70} width={360} height={14} fill="#6b4a2e" /><rect x={2720} y={GROUND - 56} width={14} height={50} fill="#6b4a2e" /><rect x={3026} y={GROUND - 56} width={14} height={50} fill="#6b4a2e" />
+          {seen('books') && <><rect x={2720} y={GROUND - 110} width={120} height={40} fill="#ece4d0" stroke={C.teal} strokeWidth={8} /><rect x={2920} y={GROUND - 70 - Math.min(260, 130 + Math.max(0, bi - W.books!) * 12)} width={120} height={Math.min(260, 130 + Math.max(0, bi - W.books!) * 12)} fill="#ece4d0" stroke={C.red} strokeWidth={8} /></>}
+          {/* khu tài chính */}
+          {[[6020, 520], [6300, 640], [6600, 470], [6900, 580]].map(([x, hgt], k) => <g key={k}><rect x={x} y={GROUND - hgt!} width={220} height={hgt} fill={['#2f3f55', '#3d4f68', '#283548', '#34475f'][k]} />
+            {Array.from({ length: Math.floor(hgt! / 60) }, (_, r) => [0, 1, 2].map((c) => <rect key={`${r}${c}`} x={x! + 24 + c * 64} y={GROUND - hgt! + 24 + r * 60} width={40} height={30} fill={(r + c + k + Math.floor(fr / 40)) % 5 ? '#f6e7a8' : '#53627a'} />))}</g>)}
+        </svg>
+        <Img src={asset(`${ep}/court.png`)} style={{ position: 'absolute', left: 4800 - 466, top: GROUND - 456, width: 932 }} />
+    </>
+  );
+}
+
+// Thế giới kênh Late Shift Logs, tập tàu đêm: thành phố trên mặt đất (y < 560), đường hầm cắt ngang bên dưới.
+// Trạm: central (ga sáng đèn), tunnel (đường hầm, đèn tín hiệu), halden (ga bỏ hoang), depot (bãi tàu).
+const TG = 560;
+function TrainWorld({ ep, fr, seen, camX }: WorldProps) {
+  const flick = seen('flicker') ? (Math.sin(fr * 1.3) * Math.sin(fr * 0.37) > 0.2 ? 1 : 0.25) : 1;
+  const trainX = -camX + 330;
+  const bob = Math.sin(fr * 0.9) * 2;
+  const cars = [6, 7, 8];
+  return (
+    <>
+      {[0, 1, 2, 3].map((k) => <Img key={k} src={asset(`${ep}/bg.png`)} style={{ position: 'absolute', left: k * 1920, top: TG - 960, width: 1920, height: 1097, transform: k % 2 ? 'scaleX(-1)' : undefined }} />)}
+      <svg width={7680} height={1080} style={{ position: 'absolute' }}>
+        <rect x={0} y={TG} width={7680} height={520} fill="#15141a" /><rect x={0} y={TG} width={7680} height={12} fill="#2b2f36" />
+        {Array.from({ length: 90 }, (_, i) => <ellipse key={i} cx={(i * 389) % 7680} cy={TG + 30 + ((i * 97) % 120)} rx={9} ry={5} fill="#24222a" />)}
+        <rect x={0} y={680} width={7680} height={280} fill="#26292f" />
+        <rect x={0} y={936} width={7680} height={8} fill="#7c818a" /><rect x={0} y={950} width={7680} height={6} fill="#555a62" />
+        {Array.from({ length: 160 }, (_, i) => <rect key={i} x={i * 48} y={944} width={26} height={10} fill="#3b3226" />)}
+        {Array.from({ length: 26 }, (_, i) => <g key={i}><rect x={i * 300 + 40} y={712} width={50} height={10} fill="#3d4148" /><circle cx={i * 300 + 65} cy={726} r={9} fill={i >= 13 && i < 19 ? `rgba(255,214,140,${0.55 * flick})` : '#ffe2a8'} /></g>)}
+        {/* ga Central */}
+        <rect x={120} y={722} width={1700} height={150} fill="#d6dde3" /><rect x={120} y={856} width={1700} height={16} fill="#2f6f8f" />
+        {Array.from({ length: 34 }, (_, i) => <rect key={i} x={120 + i * 50} y={722} width={2} height={134} fill="#b9c2ca" />)}
+        <rect x={760} y={706} width={300} height={56} rx={6} fill="#1f4e79" /><text x={910} y={746} textAnchor="middle" fontFamily="Arial" fontWeight={900} fontSize={34} fill="#fff">CENTRAL</text>
+        {/* đường hầm: đèn tín hiệu */}
+        {[2300, 2900, 3500].map((x, k) => <g key={x}><rect x={x} y={760} width={30} height={70} rx={6} fill="#111" /><circle cx={x + 15} cy={780} r={9} fill={k === 1 ? '#e3261c' : '#33d17a'} /><circle cx={x + 15} cy={808} r={9} fill="#1d1f22" /></g>)}
+        {/* ga Halden bỏ hoang */}
+        <rect x={3960} y={722} width={1680} height={150} fill={`rgba(108,112,100,${0.55 + 0.45 * flick})`} />
+        {Array.from({ length: 22 }, (_, i) => <path key={i} d={`M${3990 + i * 75} ${740 + (i % 3) * 30} l18 22 l-10 14`} stroke="#3c3f37" strokeWidth={3} fill="none" />)}
+        <g transform="rotate(-4 4800 734)"><rect x={4640} y={706} width={320} height={56} rx={4} fill="#4a3b2a" /><text x={4800} y={746} textAnchor="middle" fontFamily="Georgia" fontWeight={700} fontSize={32} fill="#d9cfb2">HALDEN ST</text></g>
+        <circle cx={4420} cy={726} r={14} fill={`rgba(255,240,200,${0.9 * flick})`} />
+        {seen('figure') && <g transform="translate(5560 900)"><rect x={-14} y={-150} width={28} height={150} rx={10} fill="#050506" /><circle cx={0} cy={-168} r={18} fill="#050506" />
+          <g transform={`rotate(${-150 + Math.sin(fr / 5) * 25} 10 -140)`}><rect x={6} y={-144} width={10} height={70} rx={5} fill="#050506" /></g></g>}
+        {/* bãi tàu */}
+        <rect x={6200} y={TG - 140} width={600} height={140} fill="#2b2f36" /><circle cx={6500} cy={TG - 150} r={14} fill="#e3261c" />
+        {/* đoàn tàu đi theo máy quay, toa số 7 có thể tắt đèn */}
+        <g transform={`translate(${trainX} ${bob})`}>
+          {cars.map((n, k) => { const x = k * 390, dark = n === 7 && seen('car7dark') && !seen('car7lit');
+            return <g key={n}><rect x={x} y={770} width={370} height={150} rx={16} fill="#c9ced6" /><rect x={x} y={860} width={370} height={14} fill="#2f6f8f" />
+              {[0, 1, 2, 3].map((w) => <rect key={w} x={x + 22 + w * 88} y={790} width={66} height={50} rx={6} fill={dark ? '#0c0d10' : '#f6e7a8'} />)}
+              <text x={x + 340} y={905} textAnchor="end" fontFamily="Arial" fontWeight={900} fontSize={24} fill="#22303a">{n}</text>
+              {[60, 300].map((wx) => <circle key={wx} cx={x + wx} cy={926} r={14} fill="#1b1d21" stroke="#555" strokeWidth={3} />)}</g>; })}
+          <polygon points="1170,800 1210,820 1210,900 1170,920" fill="#c9ced6" /><circle cx={1202} cy={850} r={8} fill="#fff6d0" />
+          <polygon points="1210,840 1700,770 1700,940 1210,860" fill="#fff6d0" opacity={0.2} />
+        </g>
+      </svg>
+    </>
+  );
+}
+
+const WORLDS: Record<string, { stations: Record<string, number>; foci: Record<string, [number, number][]>; sky: string; mascotTop: number; World: (p: WorldProps) => React.ReactElement }> = {
+  efishery: { stations: STATIONS, foci: FOCI, sky: '#87b7d6', mascotTop: GROUND - 408, World: EfisheryWorld },
+  train: {
+    stations: { central: 0, tunnel: -1920, halden: -3840, depot: -5760 },
+    foci: { central: [[910, 790], [1300, 840], [600, 840]], tunnel: [[2915, 795], [2600, 850]], halden: [[4800, 740], [5560, 800], [4420, 740]], depot: [[6500, 480], [6300, 520]] },
+    sky: '#0b1220', mascotTop: TG - 430, World: TrainWorld,
+  },
+};
+
+function Mascot({ beats, s, fr, gap, kind, top }: { beats: Beat[]; s: number[]; fr: number; gap: number; kind: string; top: number }) {
   const datas = beats.map((b) => useAudioData(asset(b.vo)));
   let i = 0;
   beats.forEach((_, k) => { if (fr >= f(s[k]!)) i = k; });
@@ -164,7 +258,10 @@ function Mascot({ beats, s, fr, gap }: { beats: Beat[]; s: number[]; fr: number;
   const amp = d && local >= 0 && local < f(b.dur) ? visualizeAudio({ fps: FPS, frame: local, audioData: d, numberOfSamples: 16 }).slice(0, 5).reduce((x, y) => x + y, 0) : 0;
   void gap;
   const enter = spring({ frame: fr, fps: FPS, config: { damping: 12 } });
-  return <div style={{ position: 'absolute', left: 20, top: GROUND - 408 + (1 - enter) * 600 }}><PaperTiger frame={fr} mouth={Math.min(1, amp * 9)} mood={b.mood ?? 'neutral'} pointAngle={b.point ?? -20} /></div>;
+  const mouth = Math.min(1, amp * 9);
+  return <div style={{ position: 'absolute', left: 20, top: top + (1 - enter) * 600 }}>{kind === 'watchman'
+    ? <Watchman frame={fr} mouth={mouth} mood={(b.mood as WatchMood) ?? 'neutral'} pointAngle={b.point ?? -20} />
+    : <PaperTiger frame={fr} mouth={mouth} mood={(b.mood as Mood) ?? 'neutral'} pointAngle={b.point ?? -20} />}</div>;
 }
 
 function Caption({ beats, s, fr, gap }: { beats: Beat[]; s: number[]; fr: number; gap: number }) {
@@ -198,13 +295,10 @@ export function Case1Episode({ ep, gap = 0.1 }: Case1Props) {
   const seen = (key: string) => W[key] !== undefined && bi >= W[key]!;
 
   // Máy quay trượt giữa các trạm, nửa giây mỗi lần chuyển.
-  let camX = 0, prev = STATIONS[B[0]!.station ?? 'farm']!;
-  B.forEach((b, k) => { const x = STATIONS[b.station ?? 'farm']!; const a = f(s[k]!); if (fr >= a) camX = interpolate(fr, [a, a + 15], [prev, x], { ...clamp, easing: (t) => t * t * (3 - 2 * t) }); prev = x; });
+  const WD = WORLDS[plan.worldType ?? 'efishery']!, first = Object.keys(WD.stations)[0]!;
+  let camX = 0, prev = WD.stations[B[0]!.station ?? first]!;
+  B.forEach((b, k) => { const x = WD.stations[b.station ?? first]!; const a = f(s[k]!); if (fr >= a) camX = interpolate(fr, [a, a + 15], [prev, x], { ...clamp, easing: (t) => t * t * (3 - 2 * t) }); prev = x; });
 
-  const fish = [0, 1, 2, 3].map((i) => ({ x: 640 + ((fr * (1.4 + i * 0.5) + i * 170) % 560), y: GROUND + 90 + i * 55 }));
-  const feeding = seen('feederOn') && !seen('feederOff');
-  const pellets = feeding ? Array.from({ length: 12 }, (_, i) => ({ x: 1250 - ((fr * 6 + i * 37) % 260), y: GROUND - 230 + ((fr * 9 + i * 53) % 330) })) : [];
-  const studentOn = seen('student') && !seen('studentOff');
 
   // Shot đang chạy: chia đều thời lượng đoạn cho các shot, hoặc theo "at" (0..1).
   const b = B[bi]!, st = f(s[bi]!), len = f(b.dur);
@@ -214,7 +308,7 @@ export function Case1Episode({ ep, gap = 0.1 }: Case1Props) {
 
   let zoomT = 'none';
   if (cur?.type === 'zoom') {
-    const list = FOCI[b.station ?? 'farm']!, [fx, fy] = list[(cur.focus ?? 0) % list.length]!;
+    const list = WD.foci[b.station ?? first]!, [fx, fy] = list[(cur.focus ?? 0) % list.length]!;
     const sc = 1.5 + interpolate(fr - t0, [0, 120], [0, 0.12], clamp);
     // Giữ khung trong thế giới: không để lộ mép dưới (cao 1080) hay mép trên.
     const oy = Math.min(0, Math.max(1080 - sc * 1080, 520 - sc * fy));
@@ -222,44 +316,24 @@ export function Case1Episode({ ep, gap = 0.1 }: Case1Props) {
   }
 
   return (
-    <AbsoluteFill style={{ background: '#87b7d6', overflow: 'hidden' }}>
+    <AbsoluteFill style={{ background: WD.sky, overflow: 'hidden' }}>
       <AbsoluteFill style={{ transform: zoomT, transformOrigin: '0 0' }}>
       <AbsoluteFill style={{ transform: `translateX(${camX}px)` }}>
-        {[0, 1, 2, 3].map((k) => <Img key={k} src={asset(`${ep}/bg.png`)} style={{ position: 'absolute', left: k * 1920, top: -210, width: 1920, height: 1097, transform: k % 2 ? 'scaleX(-1)' : undefined }} />)}
-        <svg width={7680} height={1080} style={{ position: 'absolute' }}>
-          <rect x={0} y={GROUND} width={7680} height={320} fill="#6b4a2e" /><rect x={0} y={GROUND} width={7680} height={14} fill="#4f8a3a" />
-          {Array.from({ length: 80 }, (_, i) => <ellipse key={i} cx={(i * 397) % 7680} cy={GROUND + 60 + ((i * 131) % 230)} rx={10} ry={6} fill="#86664a" />)}
-          <path d={`M560 ${GROUND} L1260 ${GROUND} L1220 1030 L600 1030 Z`} fill="#2f7f8f" /><rect x={560} y={GROUND} width={700} height={10 + Math.sin(fr / 8) * 3} fill="#7fc4cf" />
-          {fish.map((p, i) => <g key={i} transform={`translate(${p.x} ${p.y})`}><ellipse rx={50} ry={17} fill="#3b4636" /><path d={`M44 0 L76 ${-15 + Math.sin(fr / 4 + i) * 6} L76 ${15 + Math.sin(fr / 4 + i) * 6} Z`} fill="#3b4636" /><line x1={-44} y1={4} x2={-72} y2={15} stroke="#3b4636" strokeWidth={3} /></g>)}
-          <rect x={1300} y={GROUND - 200} width={14} height={200} fill="#5a4630" /><rect x={1370} y={GROUND - 200} width={14} height={200} fill="#5a4630" />
-          <rect x={1270} y={GROUND - 330} width={150} height={140} rx={14} fill="#e9eef2" stroke="#9aa6b0" strokeWidth={5} />
-          <rect x={1285} y={GROUND - 300} width={120} height={36} rx={6} fill={C.teal} /><text x={1345} y={GROUND - 273} textAnchor="middle" fontFamily="Arial" fontWeight={900} fontSize={24} fill="#fff">eFishery</text>
-          {pellets.map((p, i) => <circle key={i} cx={p.x} cy={p.y} r={6} fill="#8a5a2c" />)}
-          {seen('bags') && <><Bag x={1460} label="SOFTBANK" drop={-99} fr={fr} /><Bag x={1620} label="TEMASEK" drop={-99} fr={fr} up={70} /><Bag x={1780} label="SEQUOIA" drop={-99} fr={fr} /></>}
-          <g transform={`translate(${studentOn ? 470 : -300} ${GROUND})`}><Student fr={fr} walking={false} /></g>
-          {/* văn phòng */}
-          <rect x={2560} y={GROUND - 640} width={640} height={640} fill="#3c4653" />
-          {[0, 1, 2, 3].map((k) => <rect key={k} x={2580} y={GROUND - 620 + k * 155} width={600} height={135} fill={k === 3 ? (seen('night') ? '#c9b98c' : '#e8e2d2') : seen('night') ? '#2a313a' : '#55606e'} />)}
-          <rect x={2700} y={GROUND - 70} width={360} height={14} fill="#6b4a2e" /><rect x={2720} y={GROUND - 56} width={14} height={50} fill="#6b4a2e" /><rect x={3026} y={GROUND - 56} width={14} height={50} fill="#6b4a2e" />
-          {seen('books') && <><rect x={2720} y={GROUND - 110} width={120} height={40} fill="#ece4d0" stroke={C.teal} strokeWidth={8} /><rect x={2920} y={GROUND - 70 - Math.min(260, 130 + Math.max(0, bi - W.books!) * 12)} width={120} height={Math.min(260, 130 + Math.max(0, bi - W.books!) * 12)} fill="#ece4d0" stroke={C.red} strokeWidth={8} /></>}
-          {/* khu tài chính */}
-          {[[6020, 520], [6300, 640], [6600, 470], [6900, 580]].map(([x, hgt], k) => <g key={k}><rect x={x} y={GROUND - hgt!} width={220} height={hgt} fill={['#2f3f55', '#3d4f68', '#283548', '#34475f'][k]} />
-            {Array.from({ length: Math.floor(hgt! / 60) }, (_, r) => [0, 1, 2].map((c) => <rect key={`${r}${c}`} x={x! + 24 + c * 64} y={GROUND - hgt! + 24 + r * 60} width={40} height={30} fill={(r + c + k + Math.floor(fr / 40)) % 5 ? '#f6e7a8' : '#53627a'} />))}</g>)}
-        </svg>
-        <Img src={asset(`${ep}/court.png`)} style={{ position: 'absolute', left: 4800 - 466, top: GROUND - 456, width: 932 }} />
+        <WD.World ep={ep} fr={fr} seen={seen} bi={bi} W={W} camX={camX} />
       </AbsoluteFill>
       </AbsoluteFill>
 
       {cur && cur.type !== 'zoom' && <Overlay key={`${bi}-${t0}`} sh={cur} t0={t0} fr={fr} />}
       {b.ch && fr < st + 30 && <div style={{ position: 'absolute', top: 40, left: 430, transform: `translateY(${(1 - spring({ frame: fr - st, fps: FPS, config: { damping: 14 } })) * -120}px)` }}><Chip t={b.ch} bg="#000" c="#fff" s={34} /></div>}
       <div style={{ position: 'absolute', right: 40, bottom: 40, ...A({ s: 26, c: 'rgba(255,255,255,0.75)' }) }}>paper tigers</div>
-      <Mascot beats={B} s={s} fr={fr} gap={gap} />
+      <Mascot beats={B} s={s} fr={fr} gap={gap} kind={plan.mascot ?? 'tiger'} top={WD.mascotTop} />
       <Caption beats={B} s={s} fr={fr} gap={gap} />
 
       {B.map((x, i) => <Sequence key={i} from={f(s[i]!)}><Audio src={asset(x.vo)} />
         {x.ch && i > 0 && <Audio src={asset(`${ep}/whoosh.mp3`)} volume={0.55} />}
         {(x.shots ?? []).slice(1).filter((sh) => sh.type !== 'zoom').map((sh, k) => <Sequence key={k} from={Math.round(f(x.dur) * (sh.at ?? (k + 1) / x.shots.length))}><Audio src={asset(`${ep}/${['verdict', 'question'].includes(sh.type) ? 'impact' : 'click'}.mp3`)} volume={0.45} /></Sequence>)}
       </Sequence>)}
+      {plan.ambient && <Audio src={asset(`${ep}/${plan.ambient}`)} loop volume={0.16} />}
       <Audio src={asset(`${ep}/music.mp3`)} loop volume={(x) => 0.12 * interpolate(x, [0, 20, T - 45, T], [0, 1, 1, 0], clamp)} />
     </AbsoluteFill>
   );
