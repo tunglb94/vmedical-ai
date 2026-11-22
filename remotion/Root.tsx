@@ -1,4 +1,5 @@
-import { Composition } from 'remotion';
+import { Composition, Still } from 'remotion';
+import { AiThumb, FraudThumb, HorrorThumb, THUMB } from './Thumbs';
 import { Crossing, CROSSING } from './Crossing';
 import { Explainer, EXPLAINER } from './Explainer';
 import { TEST_3D, Test3DScene } from './Test3DScene';
@@ -8,6 +9,9 @@ import { DEMO_BORDER, DemoBorder } from './DemoBorder';
 export function RemotionRoot() {
   return (
     <>
+      <Still id="ThumbHorror" component={HorrorThumb} width={THUMB.width} height={THUMB.height} />
+      <Still id="ThumbFraud" component={FraudThumb} width={THUMB.width} height={THUMB.height} />
+      <Still id="ThumbAi" component={AiThumb} width={THUMB.width} height={THUMB.height} />
       <Composition id="Explainer" component={Explainer} {...EXPLAINER} />
       <Composition id="Crossing" component={Crossing} {...CROSSING} />
       <Composition id="Test3D" component={Test3DScene} {...TEST_3D} />

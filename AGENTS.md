@@ -15,6 +15,7 @@ Repo dựng video cho 3 kênh YouTube tiếng Anh, làm 100% tại máy. Trả l
 
 3. Tái dùng code sẵn có: `src/comfyui.ts` (`generateFluxImage`), `src/tts.ts` (`speak`), `src/proc.ts` (ffmpeg), `scripts/cutout.py`, `scripts/bench-render.py`. Không viết lại.
 4. Trước khi sinh ảnh hay render, GPU phải rảnh. Tắt worker subvideo và Ollama (xem mục 6 của Case 1).
-5. Không nói "xong" khi chưa xuất ảnh lưới thành phẩm và tự soát chữ, bố cục và logic truyện. Âm thanh thì nói rõ là chưa nghe được.
+5. Thumbnail và tiêu đề: theo `docs/THUMBNAIL.md` (công thức từng kênh rút từ đối thủ vượt trội).
+6. Không nói "xong" khi chưa xuất ảnh lưới thành phẩm và tự soát chữ, bố cục và logic truyện. Âm thanh thì nói rõ là chưa nghe được.
 
 Bối cảnh dự án: `docs/00-ket-luan.md`. Toàn bộ 60 chủ đề: `data/youtube/board.json`.
