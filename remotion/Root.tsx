@@ -1,5 +1,6 @@
 import { Composition, Still } from 'remotion';
 import { Episode, episodeMetadata } from './Episode';
+import { EfisheryC1, efC1Metadata } from './EfisheryC1';
 import { BANNER, PaperTigersBanner } from './Brand';
 import { AiThumb, FraudThumb, HorrorThumb, HorrorThumbB, THUMB } from './Thumbs';
 import { Crossing, CROSSING } from './Crossing';
@@ -11,6 +12,7 @@ import { DEMO_BORDER, DemoBorder } from './DemoBorder';
 export function RemotionRoot() {
   return (
     <>
+      <Composition id="Ep01C1" component={EfisheryC1} fps={30} width={1920} height={1080} durationInFrames={300} calculateMetadata={efC1Metadata} />
       <Composition id="Ep01" component={Episode} fps={30} width={1920} height={1080} durationInFrames={300} defaultProps={{ ep: 'ep01-efishery', music: ['ep01-efishery/music1.mp3', 'ep01-efishery/music2.mp3'] }} calculateMetadata={episodeMetadata} />
       <Still id="BannerPaperTigers" component={PaperTigersBanner} width={BANNER.width} height={BANNER.height} />
       <Still id="ThumbHorror" component={HorrorThumb} width={THUMB.width} height={THUMB.height} />

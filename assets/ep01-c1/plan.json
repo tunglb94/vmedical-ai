@@ -1,0 +1,98 @@
+{
+ "title": "eFishery Was Worth $1 Billion. Most of It Was Fake.",
+ "beats": [
+  {
+   "text": "Almost three million people watched this Bloomberg film about an Indonesian startup called eFishery.",
+   "receipt": true,
+   "changes": 2,
+   "scene": {
+    "type": "c1"
+   },
+   "speed": 1.38,
+   "vo": "ep01-c1/vo/b0.mp3",
+   "dur": 4.292042,
+   "broll": []
+  },
+  {
+   "text": "It made eFishery look like the future of fish farming.",
+   "changes": 2,
+   "scene": {
+    "type": "c1"
+   },
+   "vo": "ep01-c1/vo/b1.mp3",
+   "dur": 3.111125,
+   "broll": []
+  },
+  {
+   "text": "SoftBank, Temasek and Sequoia put money in. By 2023 it was worth more than a billion dollars.",
+   "changes": 4,
+   "scene": {
+    "type": "c1"
+   },
+   "speed": 1.25,
+   "vo": "ep01-c1/vo/b2.mp3",
+   "dur": 5.724708,
+   "broll": []
+  },
+  {
+   "text": "So how did it go from this, to this?",
+   "changes": 2,
+   "scene": {
+    "type": "c1"
+   },
+   "vo": "ep01-c1/vo/b3.mp3",
+   "dur": 1.833458,
+   "broll": []
+  },
+  {
+   "text": "A court in Bandung sentenced its founder to nine years in prison. On appeal, that became six.",
+   "changes": 3,
+   "scene": {
+    "type": "c1"
+   },
+   "vo": "ep01-c1/vo/b4.mp3",
+   "dur": 6.059833,
+   "broll": []
+  },
+  {
+   "text": "Because for six years, eFishery kept two sets of books. One for the team. One for investors.",
+   "changes": 3,
+   "scene": {
+    "type": "c1"
+   },
+   "vo": "ep01-c1/vo/b5.mp3",
+   "dur": 6.035042,
+   "broll": []
+  },
+  {
+   "text": "In the first nine months of 2024, it told investors it made seven hundred and fifty-two million dollars in sales. The real number was about a hundred and fifty-seven million.",
+   "changes": 3,
+   "scene": {
+    "type": "c1"
+   },
+   "vo": "ep01-c1/vo/b6.mp3",
+   "dur": 11.190042,
+   "broll": []
+  },
+  {
+   "text": "So where did the other six hundred million come from? And how did some of the smartest investors in Asia miss it?",
+   "changes": 3,
+   "scene": {
+    "type": "c1"
+   },
+   "vo": "ep01-c1/vo/b7.mp3",
+   "dur": 6.017208,
+   "broll": []
+  },
+  {
+   "text": "To answer that, we have to go back to a catfish pond in West Java, and a student who was losing money on fish food.",
+   "changes": 2,
+   "scene": {
+    "type": "c1"
+   },
+   "vo": "ep01-c1/vo/b8.mp3",
+   "dur": 7.01825,
+   "broll": []
+  }
+ ]
+}
