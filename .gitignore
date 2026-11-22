@@ -7,3 +7,4 @@ data/renders/
 .vite/
 dist/
 out/
+final/

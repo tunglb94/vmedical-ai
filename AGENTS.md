@@ -19,3 +19,7 @@ Repo dựng video cho 3 kênh YouTube tiếng Anh, làm 100% tại máy. Trả l
 6. Không nói "xong" khi chưa xuất ảnh lưới thành phẩm và tự soát chữ, bố cục và logic truyện. Âm thanh thì nói rõ là chưa nghe được.
 
 Tên kênh và lý do: `docs/14-ten-kenh.md`. Bối cảnh dự án: `docs/00-ket-luan.md`. Toàn bộ 60 chủ đề: `data/youtube/board.json`.
+
+## Thành phẩm
+
+Video hoàn chỉnh (có kịch bản, đã soát) đặt vào `final/`. Tab YouTube trên dashboard chỉ hiện thư mục này. Bản thử, demo, nháp để ở `out/`.
