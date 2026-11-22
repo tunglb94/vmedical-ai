@@ -3,7 +3,7 @@ import { Episode, episodeMetadata } from './Episode';
 import { Case1Episode, case1Metadata } from './Case1';
 import { EfisheryC1, efC1Metadata } from './EfisheryC1';
 import { BANNER, PaperTigersBanner } from './Brand';
-import { AiThumb, FraudThumb, HorrorThumb, HorrorThumbB, THUMB } from './Thumbs';
+import { AiThumb, CountryFraudThumb, FraudThumb, HorrorThumb, HorrorThumbB, THUMB } from './Thumbs';
 import { Crossing, CROSSING } from './Crossing';
 import { Explainer, EXPLAINER } from './Explainer';
 import { TEST_3D, Test3DScene } from './Test3DScene';
@@ -20,6 +20,7 @@ export function RemotionRoot() {
       <Still id="BannerPaperTigers" component={PaperTigersBanner} width={BANNER.width} height={BANNER.height} />
       <Still id="ThumbHorror" component={HorrorThumb} width={THUMB.width} height={THUMB.height} />
       <Still id="ThumbHorrorB" component={HorrorThumbB} width={THUMB.width} height={THUMB.height} />
+      <Still id="ThumbFraudCountry" component={CountryFraudThumb} width={THUMB.width} height={THUMB.height} />
       <Still id="ThumbFraud" component={FraudThumb} width={THUMB.width} height={THUMB.height} />
       <Still id="ThumbAi" component={AiThumb} width={THUMB.width} height={THUMB.height} />
       <Composition id="Explainer" component={Explainer} {...EXPLAINER} />

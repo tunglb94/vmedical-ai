@@ -1,17 +1,17 @@
 # Graph Report - youtube  (2026-11-22)
 
 ## Corpus Check
-- 47 files · ~93,218 words
+- 47 files · ~93,743 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: (none) 2, .example 1, .woff2 1)
 
 ## Summary
-- 317 nodes · 693 edges · 9 communities (8 shown, 1 thin omitted)
+- 318 nodes · 698 edges · 9 communities (8 shown, 1 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 3 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `78676b87`
+- Built from commit: `10047a1a`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -77,7 +77,7 @@ Nodes (14): compilerOptions, esModuleInterop, jsx, lib, module, moduleResolution
 
 ### Community 6 - "Thumbs.tsx"
 Cohesion: 0.33
-Nodes (11): AiThumb(), FraudThumb(), Grunge(), HorrorText(), HorrorThumb(), HorrorThumbB(), Mark(), shadow (+3 more)
+Nodes (12): AiThumb(), CountryFraudThumb(), FraudThumb(), Grunge(), HorrorText(), HorrorThumb(), HorrorThumbB(), Mark() (+4 more)
 
 ### Community 7 - "EfisheryC1.tsx"
 Cohesion: 0.11

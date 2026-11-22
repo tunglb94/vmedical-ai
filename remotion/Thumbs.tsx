@@ -87,6 +87,32 @@ export function FraudThumb() {
   );
 }
 
+// Kênh 1, bản có quốc gia: tên nước + cờ ở bên trái đầu nhân vật, lời buộc tội ở bên phải.
+// Người dùng (22/11/2026): nói về nước nào thì để tên và cờ nước đó cho thu hút. stripes: các dải màu cờ từ trên xuống.
+export function CountryFraudThumb({ country = "INDONESIA'S", stripes = ['#ce1126', '#ffffff'], left = 'FAKE', right = 'UNICORN' }: { country?: string; stripes?: string[]; left?: string; right?: string }) {
+  useAnton();
+  const fr = (i: number) => `M0 ${i * 30} Q60 ${i * 30 - 10} 120 ${i * 30} T240 ${i * 30} V${(i + 1) * 30} Q180 ${(i + 1) * 30 + 10} 120 ${(i + 1) * 30} T0 ${(i + 1) * 30} Z`;
+  return (
+    <AbsoluteFill style={{ background: '#000' }}>
+      <Grunge />
+      <Img src={staticFile('thumbs/fraud.png')} style={{ width: 1280, height: 720, objectFit: 'cover', filter: 'saturate(1.15) contrast(1.08)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(90deg, rgba(0,0,0,0.55), transparent 32%, transparent 68%, rgba(0,0,0,0.55))' }} />
+      <AbsoluteFill style={shadow}>
+        <div style={{ position: 'absolute', left: 24, top: 30, width: 400, textAlign: 'center' }}>
+          <svg width={240} height={stripes.length * 30 + 12} viewBox={`0 -6 240 ${stripes.length * 30 + 12}`} style={{ transform: 'rotate(-4deg)', filter: 'drop-shadow(0 6px 0 rgba(0,0,0,0.8))' }}>
+            {stripes.map((c, i) => <path key={i} d={fr(i)} fill={c} />)}
+          </svg>
+          <div style={{ ...word(90, '#fff'), marginTop: 6 }}>{country}</div>
+        </div>
+        <div style={{ position: 'absolute', right: 30, top: 18, width: 430, textAlign: 'center' }}>
+          <div style={word(150, '#ffd21f')}>{left}</div>
+          <div style={{ ...word(118, '#fff'), marginTop: -10 }}>{right}</div>
+        </div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+}
+
 // Kênh 3, khuôn aiadvantage/theAIsearch: chữ to sáng, so sánh nhìn ra ngay, nhãn ngắn.
 // Dấu ✓ phải đặt đúng model thắng sau khi thử thật; hiện là chỗ giữ.
 const Mark = ({ ok }: { ok: boolean }) => (

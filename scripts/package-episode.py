@@ -1,5 +1,5 @@
 """Đóng gói một video đã xong vào out/<slug>/: video.mp4, thumbnail.jpg (YouTube tối đa 2 MB), subtitles.en.srt, upload.txt
-(tiêu đề, chương có mốc giờ, nguồn). Dashboard chỉ hiện các thư mục con của out/; file lẻ trong out/ là bản thử.
+(tiêu đề dòng đầu, mô tả kèm chương và nguồn, tag, danh sách phát). Dashboard chỉ hiện các thư mục con của out/; file lẻ trong out/ là bản thử.
 
 Dùng: python scripts/package-episode.py <ep> <slug> <video.mp4> <thumbnail.png>
 """
@@ -37,6 +37,7 @@ for b in plan:
 
 src = Path(spec['script']).read_text(encoding='utf-8') if spec.get('script') else ''
 links = sorted(set(re.findall(r'\]\((https?://[^)]+)\)', src.split('## Nguồn')[-1] if '## Nguồn' in src else '')))
-lines = [spec['title'], '', 'CHAPTERS'] + [f'{ts(a, False)} {c}' for a, c in chapters] + ['', 'SOURCES'] + links
+desc = spec.get('description', '').strip()
+lines = [spec['title'], '', '=== DESCRIPTION (dán nguyên phần dưới vào ô Mô tả) ===', desc, '', 'Chapters:'] + [f'{ts(a, False)} {c}' for a, c in chapters]     + ['', 'Sources:'] + links + ['', '=== TAGS ===', ', '.join(spec.get('tags', [])), '', '=== PLAYLIST ===', spec.get('playlist', '')]
 (out / 'upload.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 print(out, [p.name for p in out.iterdir()], f'{len(chapters)} chương, {len(links)} nguồn')

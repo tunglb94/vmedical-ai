@@ -118,3 +118,9 @@ Prompt Qwen hiệu quả có các phần: `horror movie poster art, highly detai
 (`the left third/half of the image is dark and empty`, chủ thể ở bên phải), cặp màu `vivid saturated red and teal`, `high contrast`, `no text`.
 
 Đăng thì thử A và B cùng lúc bằng **Test & Compare**. Composition: `ThumbHorror` (A) và `ThumbHorrorB` (B).
+
+## 8. Kênh 1: luôn có tên quốc gia và cờ (người dùng chốt 22/11/2026)
+
+"ALL FAKE" không hút. Vụ ở nước nào thì thumbnail phải có **tên nước và cờ nước đó**, ví dụ "INDONESIA'S / FAKE UNICORN" kèm cờ
+đỏ trắng. Composition `ThumbFraudCountry` (`CountryFraudThumb` trong `remotion/Thumbs.tsx`), đổi `country`, `stripes` (dải màu cờ từ
+trên xuống), `left`, `right`. Chữ bên phải dùng vàng `#ffd21f` vì đỏ chìm vào nền lửa.
