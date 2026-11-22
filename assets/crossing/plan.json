@@ -1,0 +1,39 @@
+{
+  "lines": [
+    {
+      "text": "I work the night shift at a border crossing that only opens after dark.",
+      "file": "crossing/l0.mp3",
+      "dur": 4.344
+    },
+    {
+      "text": "The job comes with five rules.",
+      "file": "crossing/l1.mp3",
+      "dur": 2.208
+    },
+    {
+      "text": "Rule one. When the red lamp turns on, lower the barrier. Even if the road is empty.",
+      "file": "crossing/l2.mp3",
+      "dur": 6.12
+    },
+    {
+      "text": "Tonight, the lamp turned on at two thirteen a.m.",
+      "file": "crossing/l3.mp3",
+      "dur": 3.384
+    },
+    {
+      "text": "The road was empty. I lowered the barrier anyway.",
+      "file": "crossing/l4.mp3",
+      "dur": 3.384
+    },
+    {
+      "text": "Then I heard footsteps.",
+      "file": "crossing/l5.mp3",
+      "dur": 1.68
+    },
+    {
+      "text": "They weren't coming from the road. They were coming from underneath it.",
+      "file": "crossing/l6.mp3",
+      "dur": 3.6
+    }
+  ]
+}
