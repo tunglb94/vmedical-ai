@@ -48,7 +48,7 @@ for (let k = 0; k < heads.length; k++) {
   parts.push(file);
   if (existsSync(file)) { console.log(`chương ${k}: dùng lại`); continue; }
   console.log(`chương ${k}: render khung ${a}-${b}`);
-  await renderMedia({ serveUrl, composition, codec: 'h264', crf: 18, outputLocation: file, frameRange: [a, b], muted: true, concurrency: 4, chromiumOptions: { gl: 'vulkan' } });
+  await renderMedia({ serveUrl, composition, codec: 'h264', crf: 18, outputLocation: file, frameRange: [a, b], muted: true, concurrency: 8, chromiumOptions: { gl: 'vulkan' } });
 }
 
 // Âm thanh render một lần cho cả tập (codec âm thanh nên Remotion không vẽ khung, rất nhanh), cũng có đệm.

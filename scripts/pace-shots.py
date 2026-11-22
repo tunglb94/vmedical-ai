@@ -13,8 +13,8 @@ plan = json.load(open(f'assets/{ep}/plan.json', encoding='utf-8'))['beats']
 gap = float(spec.get('gap', 0.1))
 added = 0
 for b, x in zip(spec['beats'], plan):
-    shots = [s for s in b['shots'] if s['type'] != 'zoom' or s.get('manual')]
-    if not shots: shots = [{'type': 'zoom', 'at': 0, 'focus': 0}]  # đoạn chưa có shot viết tay: mở bằng một cảnh cận
+    shots = [s for s in b['shots'] if not s.get('auto')]  # chỉ xoá zoom do script này thêm
+    if not shots: shots = [{'type': 'zoom', 'at': 0, 'focus': 0, 'auto': True}]  # đoạn chưa có shot viết tay: mở bằng một cảnh cận
     n0 = len(shots)
     for k, s in enumerate(shots):
         s.setdefault('at', round(k / n0, 3))
@@ -24,7 +24,7 @@ for b, x in zip(spec['beats'], plan):
         segs = [(cuts[i + 1] - cuts[i], cuts[i]) for i in range(len(cuts) - 1)]
         longest, start = max(segs)
         if longest * dur <= MAX: break
-        shots.append({'type': 'zoom', 'at': round(start + longest / 2, 3), 'focus': len(shots)})
+        shots.append({'type': 'zoom', 'at': round(start + longest / 2, 3), 'focus': len(shots), 'auto': True})
         added += 1
     b['shots'] = sorted(shots, key=lambda s: s['at'])
     b['changes'] = len(b['shots'])

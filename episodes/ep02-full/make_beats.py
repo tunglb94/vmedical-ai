@@ -151,7 +151,7 @@ for b in beats:
 for b in beats:
     b['changes'] = max(1, len(b['shots']))
 
-spec = {'title': 'I Drive the Last Train at Night. We Have 5 STRANGE Rules.', 'profile': 'horror', 'voice': 'kokoro:am_onyx', 'speed': 0.78,
+spec = {'title': 'I Drive the Last Train at Night. We Have 5 STRANGE Rules.', 'profile': 'horror', 'voice': 'chatterbox:ref-onyx',
         'captions': False, 'gap': 0.45, 'mascotMode': 'bookends', 'script': 'docs/scripts/lateshift-01-last-train.md',
         'worldType': 'train', 'mascot': 'watchman', 'ambient': 'rumble.mp3',
         'world': {},

@@ -8,3 +8,5 @@ data/renders/
 dist/
 out/
 final/
+secrets/
+.venv-cb/

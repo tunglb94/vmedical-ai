@@ -1,8 +1,7 @@
 {
  "title": "I Drive the Last Train at Night. We Have 5 STRANGE Rules.",
  "profile": "horror",
- "voice": "kokoro:am_onyx",
- "speed": 0.78,
+ "voice": "chatterbox:ref-onyx",
  "captions": false,
  "gap": 0.45,
  "mascotMode": "bookends",
@@ -44,8 +43,7 @@
    "mascotOn": true,
    "mood": "point",
    "ch": "Log #001",
-   "changes": 1,
-   "speed": 0.68
+   "changes": 1
   },
   {
    "text": "My name is Marcus Bell. I drive the last train on the Lakeview line, the one that leaves the Loop at one thirteen in the morning and runs north under the city until it gives up at Howard.",
@@ -60,8 +58,7 @@
     }
    ],
    "ch": "Marcus",
-   "changes": 1,
-   "speed": 0.62
+   "changes": 1
   },
   {
    "text": "Most people never think about who drives that train. You get on, you put your head against the window, and somebody up front gets you home. That somebody is me.",
@@ -70,16 +67,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.68
+   "changes": 1
   },
   {
    "text": "The cab smells like brake dust and old coffee. The seat has a dip in it shaped like the man who drove it before me. At that hour the cars are mostly empty, and the whole train hums like it's talking to itself.",
@@ -88,16 +80,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.66
+   "changes": 2
   },
   {
    "text": "I took the night shift two years ago, after my wife died.",
@@ -111,8 +104,7 @@
      "s": 120
     }
    ],
-   "changes": 1,
-   "speed": 0.64
+   "changes": 1
   },
   {
    "text": "Dana was driving home from her sister's place on a Tuesday. It was raining. A truck crossed the center line on Lake Shore Drive at fourteen minutes past two.",
@@ -121,7 +113,8 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
    "changes": 1
@@ -138,8 +131,7 @@
      "at": 0.4
     }
    ],
-   "changes": 1,
-   "speed": 0.63
+   "changes": 1
   },
   {
    "text": "I have listened to that voicemail maybe four hundred times. It's eleven seconds of rain and wipers, and then her saying my name like she's about to tell me something, and then nothing.",
@@ -148,16 +140,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.71
+   "changes": 1
   },
   {
    "text": "After the funeral I couldn't sleep at night anyway, so I asked for nights. My daughter Lily stays with my sister during the week. She's nine. She thinks I work nights because the trains need me. I let her think that.",
@@ -171,8 +158,7 @@
      "at": 0.4
     }
    ],
-   "changes": 1,
-   "speed": 0.65
+   "changes": 1
   },
   {
    "text": "Every morning at seven, when the train is put away in the yard, I call her before school. She tells me about her dreams, which are mostly about horses. Sometimes she asks if I saw anything cool down in the tunnels. I always say no. I always say it's just dark down there.",
@@ -181,16 +167,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.67
+   "changes": 2
   },
   {
    "text": "I never told her about the voicemail. I never told anybody. It's the one thing of Dana's I didn't have to share.",
@@ -199,11 +186,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.66
+   "changes": 1
   },
   {
    "text": "The man who had the last train before me was Earl Haines. Twenty two years on nights. He was retiring, and he spent my first week riding up front with me, teaching me the line.",
@@ -218,8 +205,7 @@
     }
    ],
    "ch": "Earl",
-   "changes": 1,
-   "speed": 0.63
+   "changes": 1
   },
   {
    "text": "Earl was a slow talker with big hands and a thermos he never let anybody else touch. He knew every curve by the sound the wheels made. He could tell you which station you were under with his eyes closed.",
@@ -228,16 +214,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.66
+   "changes": 1
   },
   {
    "text": "His thermos was dented and green, with the letter R scratched into the lid with a key. I asked him once what the R was for. He said it was for regular, which is not a word anybody scratches into a thermos.",
@@ -245,17 +226,17 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
+     "focus": 0,
+     "at": 0.0
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.66
+   "changes": 2
   },
   {
    "text": "He had one piece of advice he repeated every single night. The train knows where it wants to stop, he said. Your job is to not let it.",
@@ -264,11 +245,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.65
+   "changes": 1
   },
   {
    "text": "He showed me the dead man's switch, the door chime, the platform cameras at every stop, the little black phone in the cab that connects straight to dispatch. He tapped that phone twice every time we passed it, like you'd knock on wood.",
@@ -277,16 +258,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.71
+   "changes": 2
   },
   {
    "text": "On our last night together, the train was empty except for car seven. Nobody was in car seven. Earl looked back through the cab window at it anyway, and said, quiet, Evening, Ruth.",
@@ -294,16 +276,11 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "at": 0.0
     }
    ],
-   "changes": 2
+   "changes": 1
   },
   {
    "text": "I asked him who Ruth was. He said, nobody you need to worry about, and he poured himself some coffee and didn't say anything else until Howard.",
@@ -312,11 +289,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.66
+   "changes": 1
   },
   {
    "text": "When we pulled into the yard, he took a laminated card out of his jacket and taped it above the controls, right where your eyes go when you're tired.",
@@ -330,8 +307,7 @@
      "at": 0.5
     }
    ],
-   "changes": 1,
-   "speed": 0.64
+   "changes": 1
   },
   {
    "text": "Five rules, he said. Not in the manual. Not from the union. Don't call anybody about them and don't ask me why. Just do them. Every night.",
@@ -340,11 +316,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.65
+   "changes": 1
   },
   {
    "text": "Then he shook my hand, walked out across the tracks toward the parking lot, and I never saw Earl Haines again.",
@@ -353,11 +329,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.68
+   "changes": 1
   },
   {
    "text": "The first rule was about Halden Street.",
@@ -395,7 +371,8 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
    "changes": 1
@@ -411,8 +388,7 @@
      "at": 0.6
     }
    ],
-   "changes": 1,
-   "speed": 0.71
+   "changes": 1
   },
   {
    "text": "Green means the track ahead is clear and you're cleared into the station. My hand actually went for the brake. It's training. Thousands of hours of training.",
@@ -421,7 +397,8 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
    "changes": 1
@@ -433,11 +410,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "The platform was lit. That's the part I can't get past. A platform that's been dark since nineteen eighty seven, lit up warm and yellow, with people standing on it.",
@@ -445,8 +422,8 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
+     "focus": 0,
+     "at": 0.0
     }
    ],
    "changes": 1
@@ -457,17 +434,17 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
+     "focus": 1,
+     "at": 0.0
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.64
+   "changes": 2
   },
   {
    "text": "I watched them in the side window as I went by. None of them waved. None of them looked angry. They just looked tired, the way you look when you've been waiting a very long time for a ride home.",
@@ -476,16 +453,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "At Belmont I checked the signal log. The Halden signal never changed that night. According to the system, it was dark the whole time.",
@@ -494,7 +466,8 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
    "changes": 1
@@ -505,17 +478,11 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "at": 0.0
     }
    ],
-   "changes": 2,
-   "speed": 0.71
+   "changes": 1
   },
   {
    "text": "The last time, he had one hand raised. Not waving. Just raised, the way a kid holds his hand up in class when he's sure he knows the answer and nobody will call on him.",
@@ -524,16 +491,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.62
+   "changes": 1
   },
   {
    "text": "The second rule was about Howard.",
@@ -557,16 +519,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "The platform camera at Howard shows you everybody standing at the doors, waiting to step off. Most nights it's two or three people. A nurse coming off a shift. A kid asleep against a pole.",
@@ -575,15 +532,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2
+   "changes": 1
   },
   {
    "text": "Three weeks in, the camera showed three people at the doors of car four. Three. I counted twice.",
@@ -596,8 +549,7 @@
      "at": 0.4
     }
    ],
-   "changes": 1,
-   "speed": 0.71
+   "changes": 1
   },
   {
    "text": "Then I looked down the length of the train through the cab window, and car four had four shapes in it. Four heads above the seats. One of them was sitting very straight, very still, in the seat closest to my cab.",
@@ -610,8 +562,7 @@
      "at": 0.4
     }
    ],
-   "changes": 1,
-   "speed": 0.63
+   "changes": 1
   },
   {
    "text": "I didn't open the doors. I sat there with my hand on the door switch while the three people on the camera turned and looked up at the camera, like they knew I was watching. Then I pulled the train into the yard with all of them still inside.",
@@ -620,16 +571,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.6
+   "changes": 2
   },
   {
    "text": "When I walked the cars in the yard, car four was empty. All four of them were gone. But the seat closest to the cab was warm, and the window next to it was fogged on the inside, like someone had been breathing on it for a long time.",
@@ -637,17 +589,17 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
+     "focus": 0,
+     "at": 0.0
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.6
+   "changes": 2
   },
   {
    "text": "Written in the fog, in letters a child would make, was one word. Home.",
@@ -661,8 +613,7 @@
      "s": 180
     }
    ],
-   "changes": 1,
-   "speed": 0.71
+   "changes": 1
   },
   {
    "text": "The third rule was about the phone.",
@@ -686,11 +637,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.61
+   "changes": 1
   },
   {
    "text": "The first time it rang, it was two fourteen in the morning. Fourteen minutes past two.",
@@ -703,8 +654,7 @@
      "at": 0.5
     }
    ],
-   "changes": 1,
-   "speed": 0.71
+   "changes": 1
   },
   {
    "text": "I want you to understand that I knew that time. I had read it on a police report. I had read it on a death certificate. I had heard it in my head every night for two years.",
@@ -713,16 +663,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.6
+   "changes": 2
   },
   {
    "text": "I let it ring. Eleven rings. Then it stopped.",
@@ -731,11 +682,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.67
+   "changes": 1
   },
   {
    "text": "It rang at two fourteen the next night, and the night after that. Every night, eleven rings. Eleven seconds of a voicemail I know by heart.",
@@ -744,11 +695,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.7
+   "changes": 1
   },
   {
    "text": "I called dispatch from the yard one night and asked who'd been trying to reach the last train. The supervisor laughed and said nobody calls the last train between two and three. Those lines aren't even staffed. That's when the night crew takes lunch.",
@@ -757,16 +708,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.69
+   "changes": 2
   },
   {
    "text": "I started taping a piece of cardboard over the red light so I wouldn't have to see it.",
@@ -775,11 +727,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "One night in early October, I took the cardboard off. The light came on at two fourteen. I put my hand on the receiver. I could feel it vibrating, every ring, all the way up my arm.",
@@ -792,8 +744,7 @@
      "at": 0.3
     }
    ],
-   "changes": 1,
-   "speed": 0.67
+   "changes": 1
   },
   {
    "text": "I thought about Lily. I thought about how I would explain to a nine year old that her father had driven a train off the end of the line because he picked up a phone. I took my hand away. Eleven rings.",
@@ -802,16 +753,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.6
+   "changes": 2
   },
   {
    "text": "The fourth rule was about car seven.",
@@ -835,16 +787,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.64
+   "changes": 2
   },
   {
    "text": "In October, on a night when it was raining hard enough that the water came down the station stairs, the lights in car seven came on. Warm, the same yellow as the platform at Halden.",
@@ -852,17 +805,11 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "at": 0.0
     }
    ],
-   "changes": 2,
-   "speed": 0.7
+   "changes": 1
   },
   {
    "text": "And through the cab window, through all those cars, I could see people in it. Sitting. Talking. I swear to you I heard laughing.",
@@ -871,11 +818,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.66
+   "changes": 1
   },
   {
    "text": "I didn't go back. I kept my hands on the controls all the way to Howard, and I didn't look at that car again until we were in the yard and every light on the train was off.",
@@ -884,16 +831,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "The next morning I went to the depot office and pulled the old operator files. I wanted to know who Ruth was.",
@@ -902,11 +844,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.65
+   "changes": 1
   },
   {
    "text": "Ruth Haines. Earl's wife. She took the last train home from her job at the hospital every night for nine years. In nineteen ninety eight she fell asleep in her seat and missed her stop, and she was killed walking home from Howard in the snow.",
@@ -920,8 +862,7 @@
      "at": 0.5
     }
    ],
-   "changes": 1,
-   "speed": 0.67
+   "changes": 1
   },
   {
    "text": "Earl asked for the last train a month after the funeral. He drove it for twenty two years.",
@@ -930,11 +871,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.66
+   "changes": 1
   },
   {
    "text": "That Sunday I drove up to my sister's place to see Lily. We made pancakes, badly. She showed me a drawing she'd made at school. It was a train, long and blue, going through a tunnel. Every window was yellow.",
@@ -943,16 +884,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.68
+   "changes": 2
   },
   {
    "text": "In the second to last car, she'd drawn a woman with long dark hair, in a yellow raincoat, waving.",
@@ -966,8 +908,7 @@
      "at": 0.5
     }
    ],
-   "changes": 1,
-   "speed": 0.71
+   "changes": 1
   },
   {
    "text": "I asked her who that was. She said, that's Mommy. She rides your train home. And she went back to eating her pancakes like she'd told me what color the sky was.",
@@ -976,16 +917,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.62
+   "changes": 1
   },
   {
    "text": "I asked her where she got that idea. She said Mommy told her. In a dream. She said Mommy said I always let it ring.",
@@ -994,11 +930,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.61
+   "changes": 1
   },
   {
    "text": "I only found the fifth rule because the tape came loose. It was written on the back of the card, in smaller letters, in different ink, like Earl had added it later.",
@@ -1010,16 +946,10 @@
      "source": "RULE 5",
      "title": "If you hear someone you lost, they are not on your train. Keep your hands on the controls.",
      "at": 0.0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
     }
    ],
    "ch": "Rule 5",
-   "changes": 2,
-   "speed": 0.65
+   "changes": 1
   },
   {
    "text": "I read it standing in the empty cab at the yard, and I understood something about Earl that I hadn't understood before. He wasn't protecting himself with those rules. He'd written them because every one of them was something he had wanted to do.",
@@ -1028,16 +958,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.69
+   "changes": 2
   },
   {
    "text": "Last night, at one forty one, the train started slowing down on its own.",
@@ -1051,8 +982,7 @@
     }
    ],
    "ch": "Halden Street",
-   "changes": 1,
-   "speed": 0.72
+   "changes": 1
   },
   {
    "text": "I hadn't touched the brake. The speed just bled away, thirty, twenty, ten, like the train had decided something without me.",
@@ -1061,7 +991,8 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
    "changes": 1
@@ -1072,17 +1003,11 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "at": 0.0
     }
    ],
-   "changes": 2,
-   "speed": 0.71
+   "changes": 1
   },
   {
    "text": "The lights in car seven came on.",
@@ -1090,8 +1015,8 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
+     "focus": 1,
+     "at": 0.0
     }
    ],
    "changes": 1
@@ -1117,7 +1042,8 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
    "changes": 1
@@ -1129,11 +1055,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "I took my hands off the controls.",
@@ -1142,7 +1068,8 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
    "changes": 1
@@ -1154,16 +1081,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.63
+   "changes": 1
   },
   {
    "text": "Car seven was full. The woman with the paper shopping bag. The boy in the Cubs jacket. A nurse with her shoes in her lap. And in the seat closest to the door, an old man with big hands and a thermos.",
@@ -1171,17 +1093,17 @@
    "shots": [
     {
      "type": "zoom",
-     "at": 0,
-     "focus": 0
+     "focus": 1,
+     "at": 0.0
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.61
+   "changes": 2
   },
   {
    "text": "Earl looked up at me and smiled, and he didn't look surprised at all.",
@@ -1190,11 +1112,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.61
+   "changes": 1
   },
   {
    "text": "Earl didn't retire, Marcus, he said. Earl's heart gave out in the parking lot at Howard the morning he handed you that card. You didn't see it because you'd already pulled out.",
@@ -1209,8 +1131,7 @@
     }
    ],
    "ch": "Car 7",
-   "changes": 1,
-   "speed": 0.7
+   "changes": 1
   },
   {
    "text": "Everybody on this car missed a ride home once. Fell asleep, got off at the wrong stop, waited for a train that never came. Halden is where they wait. And the last train is the only thing that ever comes.",
@@ -1219,16 +1140,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.66
+   "changes": 2
   },
   {
    "text": "The rules aren't to keep you safe from them. They're to keep the train moving. Every night you don't stop, they get a little closer to home. Every night somebody stops, they have to start waiting all over again.",
@@ -1242,8 +1164,7 @@
      "at": 0.5
     }
    ],
-   "changes": 1,
-   "speed": 0.63
+   "changes": 1
   },
   {
    "text": "Ruth got home in two thousand and nineteen, Earl said. It took me twenty one years of never stopping. I only stayed on so I could see the next man through his first month.",
@@ -1252,16 +1173,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.65
+   "changes": 1
   },
   {
    "text": "And then she was there. In the seat next to him, where the light was warmest. Wet hair. Her yellow raincoat. The phone still in her hand.",
@@ -1270,11 +1186,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "You didn't pick up, Dana said again. But she was smiling when she said it.",
@@ -1283,11 +1199,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "I told her I was sorry. I told her I was driving. I told her that I had listened to those eleven seconds every night for two years, trying to hear the end of what she was going to say.",
@@ -1296,16 +1212,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "She said, I was going to say, I'm almost home, babe. Go to bed.",
@@ -1314,11 +1225,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 1,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "That's all it was. That's all it ever was. I'm almost home. Go to bed.",
@@ -1332,8 +1243,7 @@
      "s": 130
     }
    ],
-   "changes": 1,
-   "speed": 0.6
+   "changes": 1
   },
   {
    "text": "She told me Lily needs a father who's awake in the daytime. She told me to stop driving her home every night, because she was almost there, and I was the one who wasn't.",
@@ -1342,16 +1252,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.63
+   "changes": 1
   },
   {
    "text": "Then Earl stood up and walked me back to the cab, one hand on my shoulder, the way he did that first week. He said, now drive, son. Don't stop again.",
@@ -1360,16 +1265,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.64
+   "changes": 1
   },
   {
    "text": "I drove. Belmont, Addison, all the way to Howard. I didn't look back at car seven. When I walked the train in the yard, it was dark and cold and empty, and on the seat where Dana had been, the vinyl was still warm.",
@@ -1378,16 +1278,17 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.61
+   "changes": 2
   },
   {
    "text": "This is the incident note the transit authority filed this morning. We were given a copy along with his log.",
@@ -1411,16 +1312,11 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
-    },
-    {
-     "type": "zoom",
-     "at": 0.5,
-     "focus": 1
+     "focus": 0,
+     "auto": true
     }
    ],
-   "changes": 2,
-   "speed": 0.83
+   "changes": 1
   },
   {
    "text": "Operator Bell was found seated in car seven, which is out of service and has no power. He was uninjured and cooperative. He has requested a transfer to day service, effective immediately. The request has been approved.",
@@ -1443,12 +1339,14 @@
     {
      "type": "zoom",
      "at": 0,
-     "focus": 0
+     "focus": 0,
+     "auto": true
     },
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
    "changes": 2
@@ -1465,8 +1363,7 @@
      "at": 0.0
     }
    ],
-   "changes": 1,
-   "speed": 0.72
+   "changes": 1
   },
   {
    "text": "That was log number one. If you've ever fallen asleep on the last train home, you know someone up front was keeping it moving. Tell us your night shift stories in the comments. We read every one.",
@@ -1483,13 +1380,13 @@
     {
      "type": "zoom",
      "at": 0.5,
-     "focus": 1
+     "focus": 1,
+     "auto": true
     }
    ],
    "mascotOn": true,
    "mood": "creepy",
-   "changes": 2,
-   "speed": 0.65
+   "changes": 2
   }
  ]
 }

@@ -16,7 +16,7 @@ mkdirSync(`${dir}/img`, { recursive: true });
 const beats = [];
 for (const [i, b] of spec.beats.entries()) {
   const vo = `${dir}/vo/b${i}.mp3`;
-  if (!existsSync(vo) && !String(spec.voice).startsWith('kokoro:')) await speak(b.text, spec.voice as EnVoice, `${dir}/vo`, `b${i}`);
+  if (!existsSync(vo) && !/^(kokoro|chatterbox):/.test(String(spec.voice))) await speak(b.text, spec.voice as EnVoice, `${dir}/vo`, `b${i}`);
   const dur = await audioDuration(vo);
   let img: string | undefined;
   if (b.scene?.type === 'image') {

@@ -49,7 +49,7 @@ for b, p in zip(beats, plan):
 avg = total / shots
 script = spec.get('script')
 script_text = Path(script).read_text(encoding='utf-8') if script and Path(script).exists() else ''
-check('Giọng tại máy (Kokoro)', str(spec.get('voice', '')).startswith('kokoro:'), spec.get('voice'), 'kokoro:<giọng>')
+check('Giọng tại máy', str(spec.get('voice', '')).startswith(('kokoro:', 'chatterbox:')), spec.get('voice'), 'kokoro:<giọng> hoặc chatterbox:<giọng mồi>')
 chs = sum(1 for b in beats if b.get('ch'))
 
 if PROFILE == 'horror':

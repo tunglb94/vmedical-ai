@@ -44,6 +44,7 @@ Station bị YouTube chặn tải phụ đề. Tốc độ đọc của Mr Night
 | | Kênh tài liệu (Paper Tigers) | Kênh kinh dị (Late Shift Logs) |
 |---|---|---|
 | Tốc độ đọc | 175 tới 190 từ/phút | **135 tới 160 từ/phút** |
+| Giọng đọc | | **Chatterbox** (`scripts/tts-chatterbox.py`, `"voice": "chatterbox:ref-onyx"`). Đạt tốc độ bằng khoảng nghỉ giữa câu, **cấm kéo chậm giọng** (Kokoro speed < 0,85 nghe như tua chậm) |
 | Độ dài | 15 tới 20 phút | **25 tới 45 phút** (tập đầu có thể 20 tới 25 phút) |
 | Đổi hình | 2 tới 4 giây | **6 tới 15 giây**, chậm, đắm chìm, có chuyển động nhẹ liên tục (khói, đèn chập chờn, mưa) |
 | Chữ trên màn | liên tục | **chỉ khi cần**: "RULE N", giờ giấc, tên nơi. Phụ đề có thể tắt |
