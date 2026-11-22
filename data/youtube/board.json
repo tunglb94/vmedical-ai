@@ -1,0 +1,628 @@
+{
+  "channels": [
+    {
+      "id": "scam",
+      "name": "Kênh 1 - Lừa đảo & sụp đổ doanh nghiệp",
+      "owner": "",
+      "format": "Tài liệu ngắn 15-25 phút. Mẫu: ColdFusion (median 604k, đang lên 2,15), FascinatingHorror (median 720k), HowMoneyWorks (median 766k).",
+      "note": "Ưu tiên vụ ở châu Á. Kịch bản viết từ hồ sơ gốc, không đọc lại bài báo. Khuôn tiêu đề: [Tên] - [danh từ cực đoan] / [X] Goes Deeper than You Think / Why [ai đó] [việc lạ] / If [điều kiện]... [câu hỏi]?"
+    },
+    {
+      "id": "horror",
+      "name": "Kênh 2 - Truyện kinh dị & bí ẩn gốc",
+      "owner": "",
+      "format": "Truyện đơn ngôi thứ nhất 45-50 phút. Mẫu: Lighthouse Horror (921 video, median 112k, gần đây 231k, đang lên 2,06).",
+      "note": "Tiêu đề là nguyên câu mở của truyện: tôi làm nghề gì, ở đâu, có mấy quy tắc. Truyện tự viết hoặc thuê viết, tuyệt đối không lấy từ Reddit."
+    },
+    {
+      "id": "ai",
+      "name": "Kênh 3 - Công cụ AI làm video",
+      "owner": "",
+      "format": "So sánh đối đầu có thử thật, 14-18 phút. Mẫu: Youri van Hofwegen (median 47k), Aivoxy.",
+      "note": "KHÔNG làm bản tin AI hằng tuần: kênh nhỏ ra 9-45 view. Affiliate trả tiền trước mốc YPP. Mỗi video phải chiếu bản thử đầy đủ, không chỉ kết luận."
+    }
+  ],
+  "topics": [
+    {
+      "id": "s001",
+      "channel": "scam",
+      "title": "Vạn Thịnh Phát và Trương Mỹ Lan, vụ gian lận ngân hàng lớn nhất lịch sử theo giá trị",
+      "status": "y-tuong",
+      "note": "Khoảng trống lớn nhất trong cả danh sách (video tiếng Anh nhiều view nhất: 2.105). HOÃN: rủi ro cá nhân cho ba người sống ở Việt Nam, không phải rủi ro kinh doanh. Quyết định sau, hỏi người hiểu luật trước.",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s002",
+      "channel": "scam",
+      "title": "eFishery, kỳ lân Indonesia dựng doanh thu ảo",
+      "status": "chot",
+      "note": "CHỌN MỞ MÀN. 18-22 phút. Video tiếng Anh nhiều view nhất về vụ này: 2.705. Bản tiếng Indonesia: 990.793 và 750.067 -> nhu cầu đã chứng minh, chỉ thiếu bản tiếng Anh. Bloomberg từng làm video 2.929.080 view khen eFishery lúc còn là kỳ lân: dùng làm hook mở đầu.",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s003",
+      "channel": "scam",
+      "title": "Zhongzhi Enterprise Group, ngân hàng ngầm 64 tỷ USD của Trung Quốc sụp",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s004",
+      "channel": "scam",
+      "title": "Việt Á, bộ kit xét nghiệm COVID và đường đi của tiền hoa hồng",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s005",
+      "channel": "scam",
+      "title": "Huione Guarantee, chợ rửa tiền 24 tỷ USD ở Campuchia",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s006",
+      "channel": "scam",
+      "title": "Tân Hoàng Minh và trái phiếu doanh nghiệp bán cho người về hưu",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s007",
+      "channel": "scam",
+      "title": "FLC và Trịnh Văn Quyết, thao túng giá cổ phiếu bằng tài khoản ảo",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s008",
+      "channel": "scam",
+      "title": "Zilingo, startup thời trang Singapore từ 970 triệu USD về không",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s009",
+      "channel": "scam",
+      "title": "Hanjin Shipping sụp và 14 tỷ USD hàng kẹt trên biển",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s010",
+      "channel": "scam",
+      "title": "Vinashin, tập đoàn đóng tàu nhà nước và 4,5 tỷ USD",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s011",
+      "channel": "scam",
+      "title": "Kangmei Pharmaceutical, 4,4 tỷ USD tiền mặt không tồn tại trong sổ sách",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s012",
+      "channel": "scam",
+      "title": "Satyam Computers, vụ Enron của Ấn Độ",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s013",
+      "channel": "scam",
+      "title": "Bangladesh Bank, vụ trộm 81 triệu USD qua hệ thống SWIFT",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s014",
+      "channel": "scam",
+      "title": "Bybit, 1,5 tỷ USD tiền số bốc hơi trong một ngày",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s015",
+      "channel": "scam",
+      "title": "Luckin Coffee, bán hàng ảo rồi quay lại vượt Starbucks ở Trung Quốc",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s016",
+      "channel": "scam",
+      "title": "Mt. Gox, 850.000 bitcoin và mười năm chờ hoàn tiền",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s017",
+      "channel": "scam",
+      "title": "Toshiba, bảy năm làm đẹp sổ sách ở một biểu tượng công nghiệp Nhật",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s018",
+      "channel": "scam",
+      "title": "Trại lừa đảo KK Park ở Myanmar, nhìn từ dòng tiền chứ không từ nạn nhân",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s019",
+      "channel": "scam",
+      "title": "Evergrande, 300 tỷ USD nợ và những toà nhà không ai ở",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s020",
+      "channel": "scam",
+      "title": "Wirecard, phần đường tiền đi qua Manila mà báo chí Đức không lần được",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s021",
+      "channel": "horror",
+      "title": "I Work the Night Shift in a Flooded Parking Garage. There Are Four Rules.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s022",
+      "channel": "horror",
+      "title": "I'm a Border Guard at a Crossing That Only Opens at Night. We Have Five Rules.",
+      "status": "chot",
+      "note": "CHỌN MỞ MÀN. 45-50 phút. Đúng khuôn Lighthouse Horror (921 video, median 112k, gần đây 231k, đang lên 2,06). Bối cảnh trạm biên giới chưa kênh nào dùng. Mở được series cùng bối cảnh nên video thứ hai rẻ hơn.",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s023",
+      "channel": "horror",
+      "title": "I Clean Up After Floods. Last Month I Found a House That Was Dry Inside.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s024",
+      "channel": "horror",
+      "title": "I Drive the Last Bus Out of the Mountains. Rule Six Changed Last Winter.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s025",
+      "channel": "horror",
+      "title": "I Catalogue Items Left Behind on Trains. One Suitcase Keeps Coming Back.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s026",
+      "channel": "horror",
+      "title": "I'm the Only Dentist in a Town of 300. Everyone Has the Same Filling.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s027",
+      "channel": "horror",
+      "title": "I Work at a 24-Hour Laundromat. Machine 9 Is Not for Clothes.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s028",
+      "channel": "horror",
+      "title": "I Inspect Abandoned Mines for the State. Rule One: Never Answer the Radio.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s029",
+      "channel": "horror",
+      "title": "I Translate Police Interviews. The Last Suspect Spoke a Language That Doesn't Exist.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s030",
+      "channel": "horror",
+      "title": "I Run a Car Ferry Across One Kilometre of Water. Some Nights It Takes Two Hours.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s031",
+      "channel": "horror",
+      "title": "I Repair Cell Towers in the Desert. Tower 14 Transmits When It's Switched Off.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s032",
+      "channel": "horror",
+      "title": "I Work at a Seed Vault. We Have One Rule About What We Never Plant.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s033",
+      "channel": "horror",
+      "title": "I Deliver Groceries to a Village That Was Evacuated in 1994.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s034",
+      "channel": "horror",
+      "title": "I'm a Hotel Night Auditor. Room 408 Checks Out Every Night.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s035",
+      "channel": "horror",
+      "title": "I Sort Recycling at Night. Some of It Was Never Rubbish.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s036",
+      "channel": "horror",
+      "title": "I Maintain a Cemetery's Irrigation. The Water Keeps Going Somewhere.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s037",
+      "channel": "horror",
+      "title": "I'm a Rice Farmer. The Field Floods in the Shape of a Man.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s038",
+      "channel": "horror",
+      "title": "I Guard a Lighthouse on a Shipping Lane That Isn't on Any Chart.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s039",
+      "channel": "horror",
+      "title": "I Work at a Call Centre That Only Receives Calls From One Number.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s040",
+      "channel": "horror",
+      "title": "I'm a Night Watchman at a Museum of Objects Nobody Donated.",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s041",
+      "channel": "ai",
+      "title": "Veo vs Kling vs Seedance cùng một prompt, 10 cảnh: cái nào giữ được nhân vật",
+      "status": "chot",
+      "note": "CHỌN MỞ MÀN. 14-18 phút. So sánh đối đầu là định dạng kênh mới chen được (Aivoxy 512.841 view). Điều kiện: chiếu cả 10 cảnh của cả ba model, không cắt. Giá trị nằm ở chỗ người xem tự thấy cái nào hỏng.",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s042",
+      "channel": "ai",
+      "title": "Làm cùng một quảng cáo 60 giây bằng bốn công cụ, cái nào đáng trả tiền",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s043",
+      "channel": "ai",
+      "title": "Công cụ dựng video AI tốt nhất cho quảng cáo sản phẩm, thử thật từ đầu tới cuối",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s044",
+      "channel": "ai",
+      "title": "Làm 30 video AI một tháng tốn bao nhiêu: bảng chi phí thật",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s045",
+      "channel": "ai",
+      "title": "Ba mươi ngày chỉ dùng công cụ miễn phí: làm được tới đâu",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s046",
+      "channel": "ai",
+      "title": "ElevenLabs, Chatterbox và Kokoro: thử mù, ai nghe ra giọng máy",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s047",
+      "channel": "ai",
+      "title": "Công cụ nào khớp khẩu hình tiếng Việt được, thử hết một lượt",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s048",
+      "channel": "ai",
+      "title": "Mười hai công cụ làm thumbnail AI, chỉ hai cái thắng làm tay",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s049",
+      "channel": "ai",
+      "title": "Đừng mua công cụ này trước khi xem bản thử 60 ngày",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s050",
+      "channel": "ai",
+      "title": "Máy 16GB RAM chạy được những gì: thử từng công cụ trên máy yếu",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s051",
+      "channel": "ai",
+      "title": "Chuyển toàn bộ quy trình từ CapCut sang công cụ AI, mất gì được gì",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s052",
+      "channel": "ai",
+      "title": "Công cụ lồng tiếng AI cho video dài: cái nào không làm người nghe mệt",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s053",
+      "channel": "ai",
+      "title": "Để AI dựng một video 10 phút từ đầu tới cuối, không sửa tay",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s054",
+      "channel": "ai",
+      "title": "So sánh giá thật của sáu công cụ sau khi hết gói dùng thử",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s055",
+      "channel": "ai",
+      "title": "Công cụ viết kịch bản AI: thử trên một video thật, đo retention",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s056",
+      "channel": "ai",
+      "title": "Làm phụ đề và dịch cho 10 thứ tiếng: công cụ nào đáng tiền",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s057",
+      "channel": "ai",
+      "title": "Những công cụ AI đã hủy sau một tháng, và vì sao",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s058",
+      "channel": "ai",
+      "title": "Dựng một kênh faceless hoàn chỉnh trong một ngày, quay toàn bộ màn hình",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s059",
+      "channel": "ai",
+      "title": "Công cụ tạo nhân vật nhất quán: thử giữ một khuôn mặt qua 50 cảnh",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    },
+    {
+      "id": "s060",
+      "channel": "ai",
+      "title": "Ba mươi ngày dùng công cụ trả phí đắt nhất: có đáng không",
+      "status": "y-tuong",
+      "note": "",
+      "url": "",
+      "views": 0,
+      "updatedAt": "2026-11-22T02:07:59.193423"
+    }
+  ],
+  "updatedAt": "2026-11-22T02:07:59.193423"
+}

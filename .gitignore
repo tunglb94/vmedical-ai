@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.local
+data/logs/
+data/generated/
+data/renders/
+.vite/
+dist/
