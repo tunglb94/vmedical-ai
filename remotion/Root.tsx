@@ -14,6 +14,7 @@ import { DEMO_BORDER, DemoBorder } from './DemoBorder';
 export function RemotionRoot() {
   return (
     <>
+      <Composition id="Ep02Full" component={Case1Episode} fps={30} width={1920} height={1080} durationInFrames={300} defaultProps={{ ep: 'ep02-full', gap: 0.45 }} calculateMetadata={case1Metadata} />
       <Composition id="Ep02C1" component={Case1Episode} fps={30} width={1920} height={1080} durationInFrames={300} defaultProps={{ ep: 'ep02-c1', gap: 0.1 }} calculateMetadata={case1Metadata} />
       <Composition id="Ep01Full" component={Case1Episode} fps={30} width={1920} height={1080} durationInFrames={300} defaultProps={{ ep: 'ep01-full', gap: 0.1 }} calculateMetadata={case1Metadata} />
       <Composition id="Ep01Mascot15" component={EfisheryC1} fps={30} width={1920} height={1080} durationInFrames={450} defaultProps={{ mascot: true }} />
@@ -24,6 +25,8 @@ export function RemotionRoot() {
       <Still id="BannerPaperTigers" component={PaperTigersBanner} width={BANNER.width} height={BANNER.height} />
       <Still id="ThumbHorror" component={HorrorThumb} width={THUMB.width} height={THUMB.height} />
       <Still id="ThumbHorrorB" component={HorrorThumbB} width={THUMB.width} height={THUMB.height} />
+      <Still id="ThumbEp02" component={HorrorThumb} width={THUMB.width} height={THUMB.height} defaultProps={{ img: 'thumbs/train41.png', lead: 'I drive the', big: ['last', 'train'], left: 200 }} />
+      <Still id="ThumbEp02B" component={HorrorThumb} width={THUMB.width} height={THUMB.height} defaultProps={{ img: 'thumbs/train42.png', lead: 'I drive the', big: ['last', 'train'], left: 200 }} />
       <Still id="ThumbFraudCountry" component={CountryFraudThumb} width={THUMB.width} height={THUMB.height} />
       <Still id="ThumbFraud" component={FraudThumb} width={THUMB.width} height={THUMB.height} />
       <Still id="ThumbAi" component={AiThumb} width={THUMB.width} height={THUMB.height} />

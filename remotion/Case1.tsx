@@ -24,8 +24,8 @@ const FOCI: Record<string, [number, number][]> = {
 };
 
 type Shot = Record<string, any> & { type: string; at?: number };
-type Beat = { text: string; vo: string; dur: number; ch?: string; station?: string; mood?: Mood | WatchMood; point?: number; shots: Shot[]; sfx?: string };
-type Plan = { beats: Beat[]; gap?: number; world?: Record<string, number>; worldType?: string; mascot?: string; ambient?: string };
+type Beat = { text: string; vo: string; dur: number; ch?: string; station?: string; mood?: Mood | WatchMood; point?: number; shots: Shot[]; sfx?: string; mascotOn?: boolean };
+type Plan = { beats: Beat[]; gap?: number; world?: Record<string, number>; worldType?: string; mascot?: string; ambient?: string; mascotMode?: string; captions?: boolean };
 export type Case1Props = { ep: string; gap?: number };
 
 const timeline = (b: Beat[], gap: number) => { const s: number[] = []; let t = 0.2; for (const x of b) { s.push(t); t += x.dur + gap; } return { s, total: t + TAIL }; };
@@ -226,11 +226,13 @@ function TrainWorld({ ep, fr, seen, camX }: WorldProps) {
           <g transform={`rotate(${-150 + Math.sin(fr / 5) * 25} 10 -140)`}><rect x={6} y={-144} width={10} height={70} rx={5} fill="#050506" /></g></g>}
         {/* bãi tàu */}
         <rect x={6200} y={TG - 140} width={600} height={140} fill="#2b2f36" /><circle cx={6500} cy={TG - 150} r={14} fill="#e3261c" />
+        <rect x={5880} y={722} width={1700} height={150} fill="#c9d0d6" /><rect x={6500} y={706} width={300} height={56} rx={6} fill="#1f4e79" /><text x={6650} y={746} textAnchor="middle" fontFamily="Arial" fontWeight={900} fontSize={34} fill="#fff">HOWARD</text>
         {/* đoàn tàu đi theo máy quay, toa số 7 có thể tắt đèn */}
         <g transform={`translate(${trainX} ${bob})`}>
           {cars.map((n, k) => { const x = k * 390, dark = n === 7 && seen('car7dark') && !seen('car7lit');
             return <g key={n}><rect x={x} y={770} width={370} height={150} rx={16} fill="#c9ced6" /><rect x={x} y={860} width={370} height={14} fill="#2f6f8f" />
-              {[0, 1, 2, 3].map((w) => <rect key={w} x={x + 22 + w * 88} y={790} width={66} height={50} rx={6} fill={dark ? '#0c0d10' : '#f6e7a8'} />)}
+              {[0, 1, 2, 3].map((w) => <rect key={w} x={x + 22 + w * 88} y={790} width={66} height={50} rx={6} fill={dark ? '#0c0d10' : n === 7 && seen('car7on') ? '#ffd0c4' : '#f6e7a8'} />)}
+              {n === 7 && seen('ghosts') && [0, 1, 2, 3].map((w) => <g key={`g${w}`} opacity={0.75 + Math.sin(fr / 9 + w) * 0.2}><circle cx={x + 55 + w * 88} cy={806} r={9} fill="#0a0b0e" /><rect x={x + 45 + w * 88} y={814} width={20} height={26} rx={6} fill="#0a0b0e" /></g>)}
               <text x={x + 340} y={905} textAnchor="end" fontFamily="Arial" fontWeight={900} fontSize={24} fill="#22303a">{n}</text>
               {[60, 300].map((wx) => <circle key={wx} cx={x + wx} cy={926} r={14} fill="#1b1d21" stroke="#555" strokeWidth={3} />)}</g>; })}
           <polygon points="1170,800 1210,820 1210,900 1170,920" fill="#c9ced6" /><circle cx={1202} cy={850} r={8} fill="#fff6d0" />
@@ -325,9 +327,9 @@ export function Case1Episode({ ep, gap = 0.1 }: Case1Props) {
 
       {cur && cur.type !== 'zoom' && <Overlay key={`${bi}-${t0}`} sh={cur} t0={t0} fr={fr} />}
       {b.ch && fr < st + 30 && <div style={{ position: 'absolute', top: 40, left: 430, transform: `translateY(${(1 - spring({ frame: fr - st, fps: FPS, config: { damping: 14 } })) * -120}px)` }}><Chip t={b.ch} bg="#000" c="#fff" s={34} /></div>}
-      <div style={{ position: 'absolute', right: 40, bottom: 40, ...A({ s: 26, c: 'rgba(255,255,255,0.75)' }) }}>paper tigers</div>
-      <Mascot beats={B} s={s} fr={fr} gap={gap} kind={plan.mascot ?? 'tiger'} top={WD.mascotTop} />
-      <Caption beats={B} s={s} fr={fr} gap={gap} />
+      <div style={{ position: 'absolute', right: 40, bottom: 40, ...A({ s: 26, c: 'rgba(255,255,255,0.75)' }) }}>{plan.mascot === 'watchman' ? 'late shift logs' : 'paper tigers'}</div>
+      {(plan.mascotMode !== 'bookends' || b.mascotOn) && <Mascot beats={B} s={s} fr={fr} gap={gap} kind={plan.mascot ?? 'tiger'} top={WD.mascotTop} />}
+      {plan.captions !== false && <Caption beats={B} s={s} fr={fr} gap={gap} />}
 
       {B.map((x, i) => <Sequence key={i} from={f(s[i]!)}><Audio src={asset(x.vo)} />
         {x.ch && i > 0 && <Audio src={asset(`${ep}/whoosh.mp3`)} volume={0.55} />}

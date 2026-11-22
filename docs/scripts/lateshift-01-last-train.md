@@ -12,13 +12,18 @@
 | You've ridden the last train home. I drive it. There's a station on my line that closed in 1987. Why did my train stop there? | 67, WORKABLE |
 | You'd never notice the card taped above my controls. Five rules. Rule one: never stop at Halden Street. So why did we? | 65, WORKABLE |
 
-## Năm luật (khung truyện cả tập)
+## Năm luật (bản cuối, khớp `episodes/ep02-full/make_beats.py`)
 
-1. Never stop at Halden Street. (Ga đóng cửa năm 1987.)
-2. If someone is still on board after the last stop, don't look in the mirror. Drive straight to the depot.
-3. If the lights in car seven go out, count to ten before you open the doors.
-4. (Lộ ở giữa tập) Never answer the cab phone between 2 and 3 a.m.
-5. (Lộ ở cuối tập) If you ever see your own train on the opposite track, you are not on your train.
+1. Halden Street (ga đóng năm 1987): đèn tín hiệu ở đó phải tối; nếu sân ga sáng thì không dừng, giữ tay trên cần.
+2. Howard (bến cuối): đếm người trên camera sân ga, đi soát tàu trước khi vào xưởng.
+3. Điện thoại buồng lái kêu lúc 2-3 giờ sáng thì không nhấc.
+4. Toa 7 (toa áp chót, hỏng, không có điện): nếu đèn trong toa sáng thì không mở cửa toa đó.
+5. (Mặt sau tấm thẻ, chữ nhỏ) Nếu tàu tự chậm lại ở Halden, giữ tay trên cần điều khiển.
+6. (Marcus tự thêm ở cuối) Nếu họ xin dừng, hãy để họ nói lời tạm biệt trước.
+
+Vết thương: vợ Dana mất, để lại lời nhắn thoại cuối "I'm almost home. Go to bed."; con gái Lily 9 tuổi.
+Cú lật: Earl không nghỉ hưu, ông chết ở bãi xe Howard đúng sáng trao thẻ. Các luật không bảo vệ tài xế mà giữ tàu chạy, để người chết đang đợi ở Halden về được nhà.
+Kết: Marcus phá luật 5, gặp Earl và Dana trong toa 7, chuyển sang ca ngày. Biên bản sự cố + luật 6 viết tay.
 
 ## Nguồn
 

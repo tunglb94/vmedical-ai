@@ -36,5 +36,5 @@ for (const [i, b] of spec.beats.entries()) {
   beats.push({ ...b, vo: `${ep}/vo/b${i}.mp3`, dur, img, broll });
   process.stdout.write(`b${i} ${dur.toFixed(1)}s\n`);
 }
-writeFileSync(`${dir}/plan.json`, JSON.stringify({ title: spec.title, world: spec.world, worldType: spec.worldType, mascot: spec.mascot, ambient: spec.ambient, beats }, null, 1));
+writeFileSync(`${dir}/plan.json`, JSON.stringify({ ...spec, beats }, null, 1));
 console.log('tổng', beats.reduce((n, b) => n + b.dur, 0).toFixed(0), 'giây lời đọc');

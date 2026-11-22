@@ -68,7 +68,7 @@ if PROFILE == 'horror':
     check('Vết thương nhân vật trong 15 % đầu', bool(wound), wound.group(0) if wound else 'không thấy', 'nêu mất mát hoặc nhu cầu của nhân vật')
     first_rule, t = None, 0.0
     for b, p in zip(beats, plan):
-        if first_rule is None and re.search(r'\brule (one|1)\b', b['text'], re.I): first_rule = t
+        if first_rule is None and re.search(r'\brule (one|1)\b|\bfirst rule\b', b['text'], re.I): first_rule = t
         t += p['dur'] + GAP
     ok = minutes < 5 or (first_rule is not None and first_rule >= 0.15 * total)
     check('Luật 1 không lộ quá sớm', ok, f'{first_rule / total * 100:.0f} % thời lượng' if first_rule is not None else 'chưa có', '≥ 15 % thời lượng (tập trên 5 phút)')

@@ -13,7 +13,8 @@ plan = json.load(open(f'assets/{ep}/plan.json', encoding='utf-8'))['beats']
 gap = float(spec.get('gap', 0.1))
 added = 0
 for b, x in zip(spec['beats'], plan):
-    shots = [s for s in b['shots'] if s['type'] != 'zoom']
+    shots = [s for s in b['shots'] if s['type'] != 'zoom' or s.get('manual')]
+    if not shots: shots = [{'type': 'zoom', 'at': 0, 'focus': 0}]  # đoạn chưa có shot viết tay: mở bằng một cảnh cận
     n0 = len(shots)
     for k, s in enumerate(shots):
         s.setdefault('at', round(k / n0, 3))
