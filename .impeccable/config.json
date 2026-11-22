@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "remotion/Episode.tsx"
+        ],
+        "createdAt": "2026-11-22T09:00:58.975Z",
+        "reason": "Claude: the thick left border is the spine of a drawn ledger book in a video illustration, not a UI card"
+      }
+    ]
+  }
+}

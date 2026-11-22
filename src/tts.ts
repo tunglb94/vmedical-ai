@@ -2,7 +2,7 @@ import { writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { audioDuration, ffmpeg } from './proc';
 
-export type EnVoice = 'en-nu' | 'en-nam';
+export type EnVoice = 'en-nu' | 'en-nam' | 'en-story';
 
 /** Giọng TikTok qua relay công khai. Relay sập thì đổi TTS_URL sang bản thay thế cùng API {text,voice}->{data}. */
 const TTS_URL = (process.env.TTS_URL ?? 'https://tiktok-tts.weilnet.workers.dev/api/generation').trim();
@@ -10,6 +10,7 @@ const TTS_URL = (process.env.TTS_URL ?? 'https://tiktok-tts.weilnet.workers.dev/
 export const VOICES: Record<EnVoice, { code: string; label: string }> = {
   'en-nu': { code: 'en_us_001', label: 'Female — TikTok US' },
   'en-nam': { code: 'en_us_006', label: 'Male — TikTok narrator' },
+  'en-story': { code: 'en_male_narration', label: 'Male — documentary storyteller' },
 };
 
 const MAX_CHARS = 280;
@@ -57,17 +58,17 @@ export type SpokenClip = { file: string; durationSec: number };
 export async function speak(text: string, voice: EnVoice, dir: string, name: string): Promise<SpokenClip> {
   const code = VOICES[voice].code;
   const parts = splitForTts(text);
-  const file = path.join(dir, `${name}.mp3`);
+  const file = path.resolve(dir, `${name}.mp3`);
   if (parts.length === 1) {
     writeFileSync(file, await requestOnce(parts[0]!, code));
   } else {
     const pieces: string[] = [];
     for (let i = 0; i < parts.length; i += 1) {
-      const piece = path.join(dir, `${name}-p${i}.mp3`);
+      const piece = path.resolve(dir, `${name}-p${i}.mp3`);
       writeFileSync(piece, await requestOnce(parts[i]!, code));
       pieces.push(piece);
     }
-    const list = path.join(dir, `${name}-list.txt`);
+    const list = path.resolve(dir, `${name}-list.txt`);
     const asLine = (p: string): string => `file '${p.split('\\').join('/').split("'").join("'\\''")}'`;
     writeFileSync(list, pieces.map(asLine).join('\n'));
     await ffmpeg(['-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', file], 60_000);
