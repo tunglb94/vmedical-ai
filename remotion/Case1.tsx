@@ -213,7 +213,9 @@ export function Case1Episode({ ep, gap = 0.1 }: Case1Props) {
   if (cur?.type === 'zoom') {
     const list = FOCI[b.station ?? 'farm']!, [fx, fy] = list[(cur.focus ?? 0) % list.length]!;
     const sc = 1.5 + interpolate(fr - t0, [0, 120], [0, 0.12], clamp);
-    zoomT = `translate(${1100 - sc * (fx + camX)}px, ${520 - sc * fy}px) scale(${sc})`;
+    // Giữ khung trong thế giới: không để lộ mép dưới (cao 1080) hay mép trên.
+    const oy = Math.min(0, Math.max(1080 - sc * 1080, 520 - sc * fy));
+    zoomT = `translate(${1100 - sc * (fx + camX)}px, ${oy}px) scale(${sc})`;
   }
 
   return (
