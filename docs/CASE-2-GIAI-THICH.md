@@ -36,3 +36,16 @@ Bản 1 chỉ có lớp chú thích chuyển động trên ảnh tĩnh. Thứ l�
 1. Mọi cảnh phải có vật **tự chuyển động** (nước chảy, cá bơi, hạt trôi), không chỉ có chú thích đè lên ảnh tĩnh.
 2. Cảnh 3D và shader bắt buộc render bằng GPU. Kiểm lại bằng `python scripts/bench-render.py <Id>`: thấy CPU 100 % mà GPU dưới 5 % là đang vẽ bằng CPU.
 3. Mỗi ý trong lời đọc là một cảnh riêng, nên ước công dựng theo số cảnh, không theo số phút.
+
+## 4. Nhịp (sửa sau lời chê tập 1, 22/11/2026)
+
+Tập 1 bản đầu bị chê "giọng tệ, nói chậm, chuyển cảnh chậm". Đo lại thì đúng:
+
+| | Đối thủ | Tập 1 bản đầu | Luật |
+|---|---|---|---|
+| Tốc độ đọc | 153 tới 184 từ/phút | 123 từ/phút (giọng TikTok) | **160 tới 175 từ/phút** |
+| Một cảnh đứng | 4,4 giây (LogicallyAnswered) | khoảng 12 giây | **tối đa 4,5 giây**, dùng `broll` trong beats.json |
+| Nghỉ giữa đoạn | gần như không | 0,45 giây | 0,15 giây |
+
+- Giọng: Kokoro tại máy (`scripts/tts-kokoro.py`), mặc định `bm_lewis` tốc 1.12. Không dùng relay TikTok cho kênh này.
+- **Không sao chép giọng người thật** của kênh khác. Chép cách dẫn (trầm, điềm tĩnh, nhịp nhanh), không chép giọng.

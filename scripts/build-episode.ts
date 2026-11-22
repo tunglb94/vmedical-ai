@@ -12,10 +12,11 @@ const dir = `assets/${ep}`;
 mkdirSync(`${dir}/vo`, { recursive: true });
 mkdirSync(`${dir}/img`, { recursive: true });
 
+// Giọng Kokoro thì chạy trước: python scripts/tts-kokoro.py (beats.json có "voice": "kokoro:bm_lewis").
 const beats = [];
 for (const [i, b] of spec.beats.entries()) {
   const vo = `${dir}/vo/b${i}.mp3`;
-  if (!existsSync(vo)) await speak(b.text, spec.voice as EnVoice, `${dir}/vo`, `b${i}`);
+  if (!existsSync(vo) && !String(spec.voice).startsWith('kokoro:')) await speak(b.text, spec.voice as EnVoice, `${dir}/vo`, `b${i}`);
   const dur = await audioDuration(vo);
   let img: string | undefined;
   if (b.scene.type === 'image') {
@@ -24,7 +25,15 @@ for (const [i, b] of spec.beats.entries()) {
       execFileSync('python', ['scripts/gen-qwen.py', `${spec.style}, ${b.scene.prompt}`, String(100 + i), `assets/${img}`], { stdio: 'inherit' });
     }
   }
-  beats.push({ ...b, vo: `${ep}/vo/b${i}.mp3`, dur, img });
+  // Cảnh phụ: mỗi prompt một hình, chèn sau cảnh chính để giữ nhịp khoảng 4 giây một cảnh.
+  const broll: string[] = (b.broll ?? []).map((prompt: string, k: number) => {
+    const out = `${ep}/img/b${i}_${k}.png`;
+    if (!existsSync(`assets/${out}`) && !process.argv.includes('--no-images')) {
+      execFileSync('python', ['scripts/gen-qwen.py', `${spec.style}, ${prompt}`, String(1000 + i * 10 + k), `assets/${out}`], { stdio: 'inherit' });
+    }
+    return out;
+  });
+  beats.push({ ...b, vo: `${ep}/vo/b${i}.mp3`, dur, img, broll });
   process.stdout.write(`b${i} ${dur.toFixed(1)}s\n`);
 }
 writeFileSync(`${dir}/plan.json`, JSON.stringify({ title: spec.title, beats }, null, 1));

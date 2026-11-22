@@ -5,14 +5,14 @@ import type { CalculateMetadataFunction } from 'remotion';
 // Một tập Paper Tigers dựng từ assets/<ep>/plan.json (scripts/build-episode.ts). Khuôn: docs/CASE-2-GIAI-THICH.md.
 const FPS = 30;
 const LEAD = 0.4;
-const GAP = 0.45;
+const GAP = 0.15;
 const TAIL = 3;
 const C = { bg: '#0b0d10', cream: '#f2ead8', red: '#e3261c', amber: '#e7b54a', teal: '#3fb7b0', dim: '#8a8f98' };
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const f = (s: number) => Math.round(s * FPS);
 
 type Scene = Record<string, any> & { type: string };
-type Beat = { text: string; ch?: string; scene: Scene; vo: string; dur: number; img?: string };
+type Beat = { text: string; ch?: string; scene: Scene; vo: string; dur: number; img?: string; broll?: string[] };
 type Plan = { title: string; beats: Beat[] };
 export type EpisodeProps = { ep: string; music?: string[] };
 
@@ -463,6 +463,24 @@ function SEnd({ s, dur }: { s: Scene; dur: number }) {
   );
 }
 
+// Cảnh chính chiếm phần đầu, cảnh phụ chia đều phần còn lại: đối thủ đổi cảnh khoảng 4,4 giây một lần.
+function Shots({ b, len }: { b: Beat; len: number }) {
+  const extra = b.broll ?? [];
+  if (!extra.length) return <SceneView b={b} />;
+  const main = Math.round(len / (extra.length + 1) * (b.scene.type === 'image' ? 1 : 1.3));
+  const each = Math.ceil((len - main) / extra.length);
+  return (
+    <>
+      <Sequence durationInFrames={main}><SceneView b={{ ...b, dur: main / FPS - GAP }} /></Sequence>
+      {extra.map((img, k) => (
+        <Sequence key={img} from={main + k * each} durationInFrames={each}>
+          <SImage s={{ type: 'image', move: (['push', 'pan', 'drift'] as const)[k % 3] }} img={img} dur={each / FPS} />
+        </Sequence>
+      ))}
+    </>
+  );
+}
+
 function SceneView({ b }: { b: Beat }) {
   const s = b.scene, d = b.dur + GAP;
   const M: Record<string, React.ReactNode> = {
@@ -493,10 +511,11 @@ export function Episode({ ep, music = [] }: EpisodeProps) {
       {plan.beats.map((b, i) => {
         const from = i === 0 ? 0 : f(s[i]!), next = i + 1 < plan.beats.length ? f(s[i + 1]!) : T;
         const local = fr - from;
-        const fade = interpolate(local, [0, 8], [0, 1], clamp);
+        const fade = interpolate(local, [0, 3], [0, 1], clamp);
         return (
           <Sequence key={i} from={from} durationInFrames={next - from}>
-            <AbsoluteFill style={{ opacity: i === 0 ? 1 : fade }}><SceneView b={b} /></AbsoluteFill>
+            <AbsoluteFill style={{ opacity: i === 0 ? 1 : fade }}><Shots b={b} len={next - from} /></AbsoluteFill>
+            {b.ch && i > 0 && <Audio src={staticFile('sfx/whoosh.mp3')} volume={0.5} />}
             {b.ch && i > 0 && <Chapter t={b.ch} />}
             <Sequence from={i === 0 ? f(LEAD) : 0}><Audio src={staticFile(b.vo)} /></Sequence>
           </Sequence>

@@ -1,6 +1,6 @@
 {
  "title": "eFishery Was Worth $1 Billion. Most of It Was Fake.",
- "voice": "en-story",
+ "voice": "kokoro:bm_lewis",
  "style": "dark cinematic editorial illustration, painterly digital art, muted teal and warm amber palette, documentary mood, high detail, no text, no letters, no logos",
  "beats": [
   {
@@ -39,7 +39,11 @@
     "type": "image",
     "prompt": "aerial view at dawn of rows of rectangular fish ponds in West Java, Indonesia, mist over the water, palm trees, golden light",
     "move": "push"
-   }
+   },
+   "broll": [
+    "close-up of catfish swarming at the surface of a dark pond, splashing for food",
+    "exterior of a modern courthouse in Bandung at dusk, steps and columns, rain"
+   ]
   },
   {
    "text": "In between, for six years, the company kept two sets of books. This is how that worked, who it fooled, and how one whistleblower brought it down.",
@@ -60,7 +64,10 @@
      "Prison"
     ],
     "hot": 1
-   }
+   },
+   "broll": [
+    "two leather-bound ledgers side by side on a desk, one thin and one thick, lamp light"
+   ]
   },
   {
    "ch": "1. The catfish student",
@@ -79,7 +86,10 @@
     "value": 80,
     "label": "FEED AS A SHARE OF FARM COSTS",
     "note": "70 to 90 percent, by one account"
-   }
+   },
+   "broll": [
+    "a farmer's hand pouring fish feed pellets from a sack, close-up, golden light"
+   ]
   },
   {
    "text": "Farmers fed their fish by hand and by guesswork, and a lot of that feed simply sank to the bottom of the pond.",
@@ -88,7 +98,10 @@
     "prompt": "underwater cross-section view of a murky fish pond, catfish swimming, feed pellets sinking slowly to the muddy bottom, light rays from the surface",
     "move": "drift",
     "particles": "sink"
-   }
+   },
+   "broll": [
+    "a farmer throwing feed by hand across a pond at dawn, mist"
+   ]
   },
   {
    "text": "So in 2012 he built a prototype: a feeder that released food on a schedule and could be controlled from a phone. In 2013, he and his co-founder Chrisna Aditya turned it into a company called eFishery.",
@@ -97,7 +110,11 @@
     "prompt": "a simple automatic fish feeder machine on a wooden stand beside a pond, a hopper full of pellets, a small solar panel, a smartphone in the foreground showing a schedule, product hero shot",
     "move": "push",
     "label": "THE FIRST FEEDER, 2012"
-   }
+   },
+   "broll": [
+    "engineering sketches of a fish feeder on graph paper, pencil, coffee cup, student desk at night",
+    "a young engineer soldering a circuit board for a small machine, workbench, warm lamp"
+   ]
   },
   {
    "text": "That part matters for the rest of this story. eFishery was a real company, selling a real product, to real farmers.",
@@ -105,7 +122,10 @@
     "type": "image",
     "prompt": "Indonesian fish farmers working at ponds in the morning, nets, feeders on wooden stands, busy and hopeful scene",
     "move": "pan"
-   }
+   },
+   "broll": [
+    "a smiling fish farmer holding a large catfish beside a pond, morning light"
+   ]
   },
   {
    "ch": "2. The money arrives",
@@ -119,7 +139,11 @@
      "Fish trading",
      "Loans"
     ]
-   }
+   },
+   "broll": [
+    "sacks of fish feed stacked in a warehouse in Indonesia, forklift, dusty light",
+    "a truck loaded with fresh fish in ice crates at a rural market at dawn"
+   ]
   },
   {
    "text": "In November 2018 it announced a four million dollar Series A.",
@@ -151,7 +175,11 @@
      "SoftBank Vision Fund 2",
      "Sequoia Capital India"
     ]
-   }
+   },
+   "broll": [
+    "the Singapore skyline at night with the Marina Bay towers, financial district glowing",
+    "a Tokyo office tower at night, glass facade, investment fund headquarters mood"
+   ]
   },
   {
    "text": "Banks lent to it as well. In October 2022 it took a short-term loan of five hundred billion rupiah, about thirty-three million dollars, from DBS Bank Indonesia.",
@@ -164,7 +192,11 @@
      "DBS Bank Indonesia",
      "~$33M"
     ]
-   }
+   },
+   "broll": [
+    "a bank vault door half open, stacks of rupiah banknotes inside, cold light",
+    "an Indonesian bank branch interior in Jakarta, marble floor, empty at night"
+   ]
   },
   {
    "text": "And in July 2023, two hundred million dollars, led by 42XFund from Abu Dhabi. Malaysia's public pension fund, KWAP, was in the round too.",
@@ -179,7 +211,11 @@
      "Temasek",
      "SoftBank"
     ]
-   }
+   },
+   "broll": [
+    "Abu Dhabi skyline at sunset, desert haze, modern towers",
+    "an empty boardroom in Kuala Lumpur with the Petronas towers visible through the window at night"
+   ]
   },
   {
    "text": "That round valued eFishery at around one point three billion dollars. A fish feeding company from West Java was now a unicorn.",
@@ -188,14 +224,21 @@
     "prompt": "an origami unicorn folded from white paper and banknotes, sharp paper creases and facets, standing on the surface of a calm fish pond at night, reflected in the water, soft glow",
     "move": "push",
     "label": "VALUATION: ~$1.33 BILLION"
-   }
+   },
+   "broll": [
+    "a crowd of reporters with cameras at a startup press event, flashes, stage lights"
+   ]
   },
   {
    "text": "It's worth pausing on what that number means. Nobody paid one point three billion dollars for eFishery. Investors bought a slice of the company, and the price of that slice implied what the whole thing was worth.",
    "scene": {
     "type": "pie",
     "label": "A SLICE SETS THE PRICE OF THE WHOLE"
-   }
+   },
+   "broll": [
+    "a single slice cut out of a round cake made of banknotes on a plate, dramatic light",
+    "hands signing a term sheet with a fountain pen, close-up"
+   ]
   },
   {
    "text": "And the price of a fast-growing startup depends, more than anything, on two numbers: how fast its sales are growing, and whether it can make money. If either of those numbers is wrong, the valuation is wrong too.",
@@ -205,7 +248,11 @@
      "How fast are sales growing?",
      "Can it make money?"
     ]
-   }
+   },
+   "broll": [
+    "a rising sales chart drawn on a glass wall with marker, office at night",
+    "a calculator and spreadsheets spread on a desk, close-up, lamp light"
+   ]
   },
   {
    "text": "Keep that in mind, because those are exactly the two numbers that were wrong.",
@@ -223,7 +270,11 @@
     "label": "VIEWS",
     "title": "\"The Indonesian App That Can Grow More Fish\"",
     "sub": "Bloomberg Originals, Oct 2022"
-   }
+   },
+   "broll": [
+    "a film crew with a camera filming fish ponds at sunrise, documentary production",
+    "a smartphone screen glowing in the dark, a video playing, view counter, no readable text"
+   ]
   },
   {
    "text": "In March 2023, CNBC published Gibran's tips on running a profitable start-up.",
@@ -232,7 +283,10 @@
     "text": "Tips from eFishery founder on running a profitable start-up",
     "source": "CNBC, March 2023",
     "hl": "profitable"
-   }
+   },
+   "broll": [
+    "a stack of business magazines on a coffee table, glossy covers, blurred unreadable titles"
+   ]
   },
   {
    "text": "Remember that word. Profitable. We'll come back to it.",
@@ -247,14 +301,21 @@
    "scene": {
     "type": "cash",
     "label": "CASH IN THE BANK, LATE 2018"
-   }
+   },
+   "broll": [
+    "an empty startup office at night, unpaid bills on a desk, single lamp",
+    "a man sitting alone in a dark office with his head in his hands, silhouette, city lights behind"
+   ]
   },
   {
    "text": "Years later he told Bloomberg what he did next. He prepared two versions of the company's financial report.",
    "scene": {
     "type": "ledgers",
     "stage": 1
-   }
+   },
+   "broll": [
+    "a laptop showing two spreadsheets side by side, dark room, glow on the keyboard"
+   ]
   },
   {
    "text": "One was for the internal team. The other, with bigger numbers, was for investors.",
@@ -267,14 +328,21 @@
    "text": "According to the investigation, the fraud started as the company was raising that first Series A, and shell companies were used to make its income look larger than it was.",
    "scene": {
     "type": "shells"
-   }
+   },
+   "broll": [
+    "anonymous small office doors in a dim corridor with brass nameplates without names"
+   ]
   },
   {
    "text": "Reports on the investigation describe how it was propped up. Shell companies issued invoices that were not real, and eFishery paid them. On paper, money was moving and business was happening.",
    "scene": {
     "type": "shells",
     "magnify": true
-   }
+   },
+   "broll": [
+    "a printer spitting out invoices in a dark office, papers piling up",
+    "a hand stamping an invoice with a rubber stamp, close-up, ink"
+   ]
   },
   {
    "text": "A fake sale on its own is easy to spot, because no cash ever arrives. Money moving through a chain of companies is harder. It leaves a trail that looks like trade.",
@@ -287,7 +355,10 @@
      "Payment",
      "Revenue"
     ]
-   }
+   },
+   "broll": [
+    "money transfer arrows drawn on a whiteboard between boxes, dim office"
+   ]
   },
   {
    "text": "His explanation, in a 2025 interview, was short.",
@@ -310,7 +381,10 @@
    "scene": {
     "type": "ledgers",
     "stage": 3
-   }
+   },
+   "broll": [
+    "a treadmill running faster and faster in an empty dark gym, motion blur"
+   ]
   },
   {
    "ch": "5. Six hundred million",
@@ -320,7 +394,11 @@
     "prompt": "a thick confidential report on a dark desk lit by a desk lamp, pages with charts, a red stamp, dramatic shadows",
     "move": "push",
     "label": "DRAFT INVESTIGATION, JAN 2025"
-   }
+   },
+   "broll": [
+    "a journalist typing at a laptop in a dark newsroom at night, multiple screens",
+    "a red confidential stamp pressed onto a report cover, close-up"
+   ]
   },
   {
    "text": "The company had reported about seven hundred and fifty-two million dollars in revenue. The real figure was about a hundred and fifty-seven million.",
@@ -331,7 +409,10 @@
     "la": "Claimed",
     "lb": "Actual",
     "unit": "$M"
-   }
+   },
+   "broll": [
+    "a magnifying glass over a printed financial statement, numbers circled in red pen"
+   ]
   },
   {
    "text": "Roughly four out of every five dollars of sales did not exist.",
@@ -348,7 +429,11 @@
     "from": "+$16M",
     "to": "-$35M",
     "label": "PROFIT, JAN TO SEP 2024"
-   }
+   },
+   "broll": [
+    "a stock market screen with red numbers falling, dark trading floor",
+    "a crumpled profit report thrown into a wastebasket"
+   ]
   },
   {
    "text": "Then there were the machines. eFishery said more than four hundred thousand of its feeders were in use. The first estimates from the investigation put the real number at about twenty-four thousand.",
@@ -358,14 +443,21 @@
     "real": 24,
     "la": "Claimed: 400,000+",
     "lb": "Estimated: ~24,000"
-   }
+   },
+   "broll": [
+    "rows of empty wooden feeder stands beside abandoned ponds, overcast",
+    "a warehouse shelf with only a few dusty fish feeders left"
+   ]
   },
   {
    "text": "Different outlets report slightly different figures, because they come from a draft. But the founder has admitted the basic picture. The books investors saw were not the real books.",
    "scene": {
     "type": "ledgers",
     "stage": 2
-   }
+   },
+   "broll": [
+    "a ledger page with numbers crossed out and rewritten in different ink, close-up"
+   ]
   },
   {
    "ch": "6. Why nobody saw it",
@@ -374,7 +466,11 @@
     "type": "image",
     "prompt": "a glass boardroom high above a city at night, long table covered in thick documents, empty chairs, city lights below",
     "move": "pan"
-   }
+   },
+   "broll": [
+    "a venture capitalist reading a pitch deck on a tablet in a car at night",
+    "a handshake across a boardroom table, cufflinks, close-up"
+   ]
   },
   {
    "text": "Its results had also been audited, by PwC and by Grant Thornton. None of that stopped it.",
@@ -385,14 +481,21 @@
      "PwC audit",
      "Grant Thornton audit"
     ]
-   }
+   },
+   "broll": [
+    "an auditor's desk stacked with binders, glasses resting on a document"
+   ]
   },
   {
    "text": "An investor mostly sees what a company chooses to show. If the company keeps a separate set of numbers for investors, and moves money through companies that look independent, the paperwork can line up.",
    "scene": {
     "type": "shells",
     "magnify": true
-   }
+   },
+   "broll": [
+    "a one-way mirror in an interrogation room, faint reflection",
+    "a tidy stack of perfectly aligned documents on a polished desk"
+   ]
   },
   {
    "text": "There was also a simpler reason. The story was easy to believe. A young founder who had farmed catfish himself, a real product, a huge market, and glowing coverage. Nobody wanted to be the investor who missed Indonesia's next big thing.",
@@ -400,7 +503,12 @@
     "type": "image",
     "prompt": "a collage of torn newspaper clippings and magazine covers pinned on a dark wall, blurred unreadable headlines, a spotlight",
     "move": "drift"
-   }
+   },
+   "broll": [
+    "a young founder on a conference stage under a spotlight, seen from behind the audience",
+    "a crowd applauding at a tech conference, bokeh lights",
+    "Indonesia's map drawn on an old globe, spotlight on Java"
+   ]
   },
   {
    "text": "So if the investors and the auditors didn't catch it, who did?",
@@ -416,7 +524,10 @@
     "type": "image",
     "prompt": "a dark office corridor at night, one lit computer screen at the end, a silhouette of a person holding a folder walking toward a closed boardroom door",
     "move": "push"
-   }
+   },
+   "broll": [
+    "a hand slipping a USB drive into an envelope, close-up, dark desk"
+   ]
   },
   {
    "text": "The board brought in FTI Consulting to investigate. On the fifteenth of December 2024, it suspended two of the co-founders, including Gibran as chief executive. FTI was later put in charge of running the company.",
@@ -435,7 +546,12 @@
      "Draft leaks"
     ],
     "hot": 2
-   }
+   },
+   "broll": [
+    "forensic accountants working late with laptops and boxes of files, glass office",
+    "a closed office door with a sign saying nothing, light under the door",
+    "a newspaper printing press running at night, motion blur"
+   ]
   },
   {
    "text": "Within weeks, the first numbers leaked to the press, and the unicorn started to come apart.",
@@ -453,7 +569,10 @@
     "total": 100,
     "cut": 90,
     "label": "ABOUT 90% OF THE WORKFORCE CUT"
-   }
+   },
+   "broll": [
+    "an empty open-plan office with chairs pushed in and monitors off, dusk light"
+   ]
   },
   {
    "text": "Before the cuts it had around eighteen hundred employees. A staff union pushed back, and a deputy minister urged the company to stop the layoffs, saying workers should not pay for management's alleged misconduct.",
@@ -461,7 +580,11 @@
     "type": "image",
     "prompt": "a group of office workers with ID lanyards standing outside a modern office building in Jakarta in the rain, holding cardboard boxes, seen from a distance",
     "move": "pan"
-   }
+   },
+   "broll": [
+    "a union meeting in a small hall, workers seated, raised hands",
+    "Indonesian government ministry building in Jakarta, flag, daytime"
+   ]
   },
   {
    "text": "The farmers were hit too. Many depended on eFishery for feed, for buyers and for loans. Reports describe farmers struggling to get feed and losing the market the company used to give them.",
@@ -470,7 +593,11 @@
     "prompt": "an empty fish feeder on a wooden stand beside a quiet pond at dusk, a farmer sitting alone on the bank, still water",
     "move": "drift",
     "particles": "dust"
-   }
+   },
+   "broll": [
+    "an empty feed sack blowing across a dry pond bank, wind",
+    "a farmer counting a few banknotes at a wooden table, dim light"
+   ]
   },
   {
    "text": "For investors, the losses have been reported at around three hundred million dollars. Some of that money came from a public pension fund.",
@@ -479,7 +606,10 @@
     "value": 300000000,
     "prefix": "~$",
     "label": "REPORTED INVESTOR LOSSES"
-   }
+   },
+   "broll": [
+    "a pension fund office tower in Kuala Lumpur at dusk"
+   ]
   },
   {
    "ch": "9. His side",
@@ -491,7 +621,11 @@
      "Said it began in late 2018",
      "Denied stealing money"
     ]
-   }
+   },
+   "broll": [
+    "a voice recorder on a table during an interview, close-up, shallow depth",
+    "a man in a suit seen from behind looking out of a rainy window"
+   ]
   },
   {
    "text": "He also suggested that he was not the only founder in Indonesia doing this. That claim caused an uproar, and he offered no proof of it.",
@@ -499,7 +633,10 @@
     "type": "image",
     "prompt": "Jakarta skyline at night seen through a rain-streaked window, many office towers with lit windows, moody",
     "move": "pan"
-   }
+   },
+   "broll": [
+    "Jakarta traffic at night, light trails, high-rise offices"
+   ]
   },
   {
    "ch": "10. Bandung",
@@ -508,7 +645,10 @@
     "type": "image",
     "prompt": "a long dim police station corridor, three figures seen from behind walking between officers, harsh fluorescent light",
     "move": "push"
-   }
+   },
+   "broll": [
+    "handcuffs on a wooden table under a desk lamp, close-up"
+   ]
   },
   {
    "text": "On the fifteenth of April 2026, prosecutors asked the Bandung District Court for a ten-year sentence.",
@@ -517,7 +657,10 @@
     "prompt": "an Indonesian courtroom interior, judges bench with three empty chairs, the national emblem on the wall above, warm light through tall windows",
     "move": "push",
     "label": "BANDUNG DISTRICT COURT"
-   }
+   },
+   "broll": [
+    "a prosecutor's podium in a courtroom, papers, microphone, warm light"
+   ]
   },
   {
    "text": "There's a detail in the case that surprises people. The six hundred million dollars of inflated sales is not what the court punished. The charges were embezzlement and money laundering, and prosecutors put the company's losses in this case at sixty-nine billion rupiah, roughly four million dollars.",
@@ -528,7 +671,12 @@
     "la": "Inflated sales",
     "lb": "Losses in the charges",
     "unit": "$M"
-   }
+   },
+   "broll": [
+    "an accountant's adding machine with a long paper tape curling onto the floor",
+    "two very different stacks of coins, one huge and one tiny, on a dark table",
+    "a judge's gavel resting on a closed case file"
+   ]
   },
   {
    "text": "That's how these cases often go. Proving to a court that someone took money for themselves is more straightforward than putting a price on a lie told to investors.",
@@ -537,7 +685,10 @@
     "prompt": "stacks of legal case files tied with string on a wooden table in a dim records room, dust in the light",
     "move": "drift",
     "particles": "dust"
-   }
+   },
+   "broll": [
+    "a court clerk carrying boxes of files down a long archive corridor"
+   ]
   },
   {
    "text": "On the twenty-ninth of April, the court found him guilty of embezzlement and money laundering, together with two other former managers. It sentenced him to nine years in prison.",
@@ -545,7 +696,10 @@
     "type": "verdict",
     "big": "9 YEARS",
     "sub": "Bandung District Court, 29 April 2026"
-   }
+   },
+   "broll": [
+    "a gavel striking a sound block, motion blur, courtroom"
+   ]
   },
   {
    "text": "He appealed. On the seventh of July 2026, the Bandung High Court cut his sentence to six years, and raised the fines on him and the two former managers to two billion rupiah each.",
@@ -554,7 +708,11 @@
     "big": "6 YEARS",
     "sub": "Bandung High Court, on appeal, 7 July 2026",
     "strike": "9 YEARS"
-   }
+   },
+   "broll": [
+    "the facade of a high court building at dusk, tall doors, lamps",
+    "a calendar page showing July, pinned to a cork board, warm light"
+   ]
   },
   {
    "text": "The man who once gave tips on running a profitable start-up had been running one that lost money, while showing investors a profit.",
@@ -563,7 +721,10 @@
     "from": "PROFITABLE",
     "to": "LOSS-MAKING",
     "label": ""
-   }
+   },
+   "broll": [
+    "a framed magazine cover of a smiling founder, glass cracked"
+   ]
   },
   {
    "ch": "11. Paper tiger",
@@ -581,7 +742,11 @@
     "la": "The tiger",
     "lb": "The real business",
     "unit": "$M"
-   }
+   },
+   "broll": [
+    "a real fish feeder working at a pond, pellets spraying over the water at sunrise",
+    "fish farmers laughing during harvest, nets full of fish"
+   ]
   },
   {
    "text": "The lesson for investors is old and boring. Count the machines. Visit the ponds. Read the documents nobody wants to read.",
@@ -590,7 +755,10 @@
     "prompt": "a person with a flashlight walking along a row of fish ponds at night, counting automatic feeders on wooden stands, beam of light on the water",
     "move": "pan",
     "particles": "dust"
-   }
+   },
+   "broll": [
+    "a person reading a thick document at a kitchen table late at night, reading glasses"
+   ]
   },
   {
    "ch": "Next",
@@ -603,14 +771,22 @@
      "Beijing",
      "Jakarta"
     ]
-   }
+   },
+   "broll": [
+    "a world map on a wall with red strings connecting pins across Asia",
+    "a container ship at night leaving a port, lights reflecting on the water"
+   ]
   },
   {
    "text": "The next one starts in Manila, with almost two billion euros that were supposed to be sitting in Philippine banks. Subscribe if you want to see it. This has been Paper Tigers.",
    "scene": {
     "type": "end",
     "next": "The money that was never in Manila"
-   }
+   },
+   "broll": [
+    "Manila skyline at night from the bay, city lights",
+    "two bank buildings in Manila at night, empty street, wet asphalt"
+   ]
   }
  ]
 }
