@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { AbsoluteFill, Audio, continueRender, delayRender, Img, interpolate, Sequence, spring, staticFile, useCurrentFrame } from 'remotion';
 import type { CalculateMetadataFunction } from 'remotion';
+import { useAudioData, visualizeAudio } from '@remotion/media-utils';
+import { PaperTiger, type Mood } from './PaperTiger';
 
 // Paper Tigers tập 1, 1 phút mở đầu, dựng theo Case 1 (một thế giới cắt ngang cố định, đổi hình 2 tới 3 giây một lần)
 // và luật nhịp ở docs/16-mo-xe-video-doi-thu.md. Số lần đổi hình mỗi đoạn khớp "changes" trong beats.json (cổng QA đếm).
@@ -67,7 +69,23 @@ function Caption({ beats, s, fr }: { beats: Beat[]; s: number[]; fr: number }) {
   return <AbsoluteFill style={{ justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 56 }}><div style={{ ...A({ s: 74 }), ...stroke }}>{chunk}</div></AbsoluteFill>;
 }
 
-export function EfisheryC1() {
+// Nét mặt và hướng tay của mascot theo từng đoạn: [mood, góc chỉ tay].
+const MOODS: [Mood, number][] = [['point', -45], ['sly', 0], ['point', -5], ['surprised', 0], ['neutral', 0], ['sly', 0], ['surprised', 0], ['surprised', 0], ['point', -20]];
+
+function Mascot({ beats, s, fr }: { beats: Beat[]; s: number[]; fr: number }) {
+  // Số hook cố định theo số đoạn của tập, nên gọi trong map là an toàn.
+  const datas = beats.map((b) => useAudioData(staticFile(b.vo)));
+  let i = 0;
+  beats.forEach((_, k) => { if (fr >= f(s[k]!)) i = k; });
+  const local = fr - f(s[i]!), d = datas[i];
+  const amp = d && local >= 0 && local < f(beats[i]!.dur) ? visualizeAudio({ fps: FPS, frame: local, audioData: d, numberOfSamples: 16 }).slice(0, 5).reduce((a, b) => a + b, 0) : 0;
+  let [mood, ang] = MOODS[i] ?? ['neutral', 0];
+  if (i === 2 && local > f(beats[2]!.dur * 0.65)) mood = 'surprised';
+  const enter = spring({ frame: fr, fps: FPS, config: { damping: 12 } });
+  return <div style={{ position: 'absolute', left: 20, top: GROUND - 408 + (1 - enter) * 600 }}><PaperTiger frame={fr} mouth={Math.min(1, amp * 9)} mood={mood} pointAngle={ang} /></div>;
+}
+
+export function EfisheryC1({ mascot = false }: { mascot?: boolean }) {
   const fr = useCurrentFrame();
   const [h] = useState(() => delayRender('plan'));
   const [beats, setBeats] = useState<Beat[] | null>(null);
@@ -142,7 +160,7 @@ export function EfisheryC1() {
         );
       })()}
 
-      {on(at(1, 0.05), at(2)) && <div style={{ position: 'absolute', left: 140, top: 300, transform: `rotate(-6deg) scale(${pop(at(1, 0.05))})` }}><Chip t="THE FUTURE OF FISH FARMING?" bg={C.amber} c="#111" s={54} /></div>}
+      {on(at(1, 0.05), at(2)) && <div style={{ position: 'absolute', left: 560, top: 330, transform: `rotate(-6deg) scale(${pop(at(1, 0.05))})` }}><Chip t="THE FUTURE OF FISH FARMING?" bg={C.amber} c="#111" s={54} /></div>}
       {on(at(2, 0.7), at(3)) && (
         <div style={{ position: 'absolute', left: 120, top: 120, transform: `scale(${pop(at(2, 0.7))})`, transformOrigin: 'left top' }}>
           <div style={{ ...A({ s: 40, c: C.amber }), ...stroke }}>valuation, 2023</div>
@@ -210,6 +228,7 @@ export function EfisheryC1() {
       {fr >= at(8, 0.55) && <div style={{ position: 'absolute', left: 120, top: 120, transform: `scale(${pop(at(8, 0.55))})`, transformOrigin: 'left top' }}><Chip t="WEST JAVA, INDONESIA" bg="#000" s={40} /><div style={{ marginTop: 14 }}><Chip t="A STUDENT. A CATFISH POND." bg={C.amber} c="#111" s={44} /></div></div>}
 
       <div style={{ position: 'absolute', right: 40, bottom: 40, ...A({ s: 26, c: 'rgba(255,255,255,0.75)' }) }}>paper tigers</div>
+      {mascot && <Mascot beats={beats} s={s} fr={fr} />}
       <Caption beats={beats} s={s} fr={fr} />
 
       {beats.map((b, i) => <Sequence key={i} from={f(s[i]!)}><Audio src={staticFile(b.vo)} /></Sequence>)}
