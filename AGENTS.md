@@ -25,6 +25,12 @@ Repo dựng video cho 3 kênh YouTube tiếng Anh, làm 100% tại máy. Trả l
 
 Tên kênh và lý do: `docs/14-ten-kenh.md`. Bối cảnh dự án: `docs/00-ket-luan.md`. Toàn bộ 60 chủ đề: `data/youtube/board.json`.
 
+## Quy trình sửa nhanh, không render lại cả tập
+
+1. **Xem trước không cần render:** dashboard dca.chayadsgiare.com, tab YouTube, mục "Xem trước bản nháp" chạy tập bằng Remotion Player ngay trên trình duyệt. Sửa `episodes/<ep>/beats.json` hoặc code, chạy `npx tsx scripts/build-episode.ts <ep> --no-images`, bấm "Tải lại".
+2. **Render cuối theo chương, có đệm:** `npx tsx scripts/render-chunks.ts <ep> <CompositionId> final/<tên>.mp4`. Tự chạy cổng QA trước; chương nào không đổi thì dùng lại, chỉ render chương đã sửa. Sửa code trong `remotion/` thì mọi chương render lại.
+3. Trước khi render, soát mỗi shot một khung ảnh nhỏ, không chỉ vài khung rải rác.
+
 ## Thành phẩm
 
 Video hoàn chỉnh (có kịch bản, đã soát) đặt vào `final/`. Tab YouTube trên dashboard chỉ hiện thư mục này. Bản thử, demo, nháp để ở `out/`.

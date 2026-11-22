@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { AbsoluteFill, Audio, continueRender, delayRender, Img, interpolate, Sequence, spring, staticFile, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Audio, continueRender, delayRender, Img, interpolate, Sequence, spring, useCurrentFrame } from 'remotion';
+import { asset } from './asset';
 import type { CalculateMetadataFunction } from 'remotion';
 import { useAudioData, visualizeAudio } from '@remotion/media-utils';
 import { PaperTiger, type Mood } from './PaperTiger';
@@ -27,9 +28,11 @@ type Plan = { beats: Beat[]; gap?: number; world?: Record<string, number> };
 export type Case1Props = { ep: string; gap?: number };
 
 const timeline = (b: Beat[], gap: number) => { const s: number[] = []; let t = 0.2; for (const x of b) { s.push(t); t += x.dur + gap; } return { s, total: t + TAIL }; };
+// Số khung của cả tập, dùng chung cho render và trình xem trước trên dashboard.
+export const case1Frames = (beats: Beat[], gap = 0.1) => f(timeline(beats, gap).total);
 
 export const case1Metadata: CalculateMetadataFunction<Case1Props> = async ({ props }) => {
-  const p: Plan = await fetch(staticFile(`${props.ep}/plan.json`)).then((r) => r.json());
+  const p: Plan = await fetch(asset(`${props.ep}/plan.json`)).then((r) => r.json());
   return { durationInFrames: f(timeline(p.beats, props.gap ?? 0.1).total), fps: FPS, width: 1920, height: 1080 };
 };
 
@@ -154,7 +157,7 @@ function Overlay({ sh, t0, fr }: { sh: Shot; t0: number; fr: number }) {
 }
 
 function Mascot({ beats, s, fr, gap }: { beats: Beat[]; s: number[]; fr: number; gap: number }) {
-  const datas = beats.map((b) => useAudioData(staticFile(b.vo)));
+  const datas = beats.map((b) => useAudioData(asset(b.vo)));
   let i = 0;
   beats.forEach((_, k) => { if (fr >= f(s[k]!)) i = k; });
   const b = beats[i]!, local = fr - f(s[i]!), d = datas[i];
@@ -183,7 +186,7 @@ export function Case1Episode({ ep, gap = 0.1 }: Case1Props) {
   const [h] = useState(() => delayRender('plan'));
   const [plan, setPlan] = useState<Plan | null>(null);
   useEffect(() => {
-    Promise.all([fetch(staticFile(`${ep}/plan.json`)).then((r) => r.json()), new FontFace('Anton', `url(${staticFile('fonts/anton.woff2')})`).load().then((x) => document.fonts.add(x))])
+    Promise.all([fetch(asset(`${ep}/plan.json`)).then((r) => r.json()), new FontFace('Anton', `url(${asset('fonts/anton.woff2')})`).load().then((x) => document.fonts.add(x))])
       .then(([p]) => { setPlan(p); continueRender(h); });
   }, [ep, h]);
   if (!plan) return null;
@@ -222,7 +225,7 @@ export function Case1Episode({ ep, gap = 0.1 }: Case1Props) {
     <AbsoluteFill style={{ background: '#87b7d6', overflow: 'hidden' }}>
       <AbsoluteFill style={{ transform: zoomT, transformOrigin: '0 0' }}>
       <AbsoluteFill style={{ transform: `translateX(${camX}px)` }}>
-        {[0, 1, 2, 3].map((k) => <Img key={k} src={staticFile(`${ep}/bg.png`)} style={{ position: 'absolute', left: k * 1920, top: -210, width: 1920, height: 1097, transform: k % 2 ? 'scaleX(-1)' : undefined }} />)}
+        {[0, 1, 2, 3].map((k) => <Img key={k} src={asset(`${ep}/bg.png`)} style={{ position: 'absolute', left: k * 1920, top: -210, width: 1920, height: 1097, transform: k % 2 ? 'scaleX(-1)' : undefined }} />)}
         <svg width={7680} height={1080} style={{ position: 'absolute' }}>
           <rect x={0} y={GROUND} width={7680} height={320} fill="#6b4a2e" /><rect x={0} y={GROUND} width={7680} height={14} fill="#4f8a3a" />
           {Array.from({ length: 80 }, (_, i) => <ellipse key={i} cx={(i * 397) % 7680} cy={GROUND + 60 + ((i * 131) % 230)} rx={10} ry={6} fill="#86664a" />)}
@@ -243,7 +246,7 @@ export function Case1Episode({ ep, gap = 0.1 }: Case1Props) {
           {[[6020, 520], [6300, 640], [6600, 470], [6900, 580]].map(([x, hgt], k) => <g key={k}><rect x={x} y={GROUND - hgt!} width={220} height={hgt} fill={['#2f3f55', '#3d4f68', '#283548', '#34475f'][k]} />
             {Array.from({ length: Math.floor(hgt! / 60) }, (_, r) => [0, 1, 2].map((c) => <rect key={`${r}${c}`} x={x! + 24 + c * 64} y={GROUND - hgt! + 24 + r * 60} width={40} height={30} fill={(r + c + k + Math.floor(fr / 40)) % 5 ? '#f6e7a8' : '#53627a'} />))}</g>)}
         </svg>
-        <Img src={staticFile(`${ep}/court.png`)} style={{ position: 'absolute', left: 4800 - 466, top: GROUND - 456, width: 932 }} />
+        <Img src={asset(`${ep}/court.png`)} style={{ position: 'absolute', left: 4800 - 466, top: GROUND - 456, width: 932 }} />
       </AbsoluteFill>
       </AbsoluteFill>
 
@@ -253,11 +256,11 @@ export function Case1Episode({ ep, gap = 0.1 }: Case1Props) {
       <Mascot beats={B} s={s} fr={fr} gap={gap} />
       <Caption beats={B} s={s} fr={fr} gap={gap} />
 
-      {B.map((x, i) => <Sequence key={i} from={f(s[i]!)}><Audio src={staticFile(x.vo)} />
-        {x.ch && i > 0 && <Audio src={staticFile(`${ep}/whoosh.mp3`)} volume={0.55} />}
-        {(x.shots ?? []).slice(1).filter((sh) => sh.type !== 'zoom').map((sh, k) => <Sequence key={k} from={Math.round(f(x.dur) * (sh.at ?? (k + 1) / x.shots.length))}><Audio src={staticFile(`${ep}/${['verdict', 'question'].includes(sh.type) ? 'impact' : 'click'}.mp3`)} volume={0.45} /></Sequence>)}
+      {B.map((x, i) => <Sequence key={i} from={f(s[i]!)}><Audio src={asset(x.vo)} />
+        {x.ch && i > 0 && <Audio src={asset(`${ep}/whoosh.mp3`)} volume={0.55} />}
+        {(x.shots ?? []).slice(1).filter((sh) => sh.type !== 'zoom').map((sh, k) => <Sequence key={k} from={Math.round(f(x.dur) * (sh.at ?? (k + 1) / x.shots.length))}><Audio src={asset(`${ep}/${['verdict', 'question'].includes(sh.type) ? 'impact' : 'click'}.mp3`)} volume={0.45} /></Sequence>)}
       </Sequence>)}
-      <Audio src={staticFile(`${ep}/music.mp3`)} loop volume={(x) => 0.12 * interpolate(x, [0, 20, T - 45, T], [0, 1, 1, 0], clamp)} />
+      <Audio src={asset(`${ep}/music.mp3`)} loop volume={(x) => 0.12 * interpolate(x, [0, 20, T - 45, T], [0, 1, 1, 0], clamp)} />
     </AbsoluteFill>
   );
 }
