@@ -51,7 +51,7 @@ of Trello" (0,12x), "huge AI news" của theAIsearch (0,12x và 0,29x).
 | Kênh | Tiêu đề | Điểm | Chữ trên thumbnail |
 |---|---|---|---|
 | 2 | I Guard a Night-Only Border. We Have 5 STRANGE Rules. | 98 | I GUARD A NIGHT-ONLY BORDER / WE HAVE 5 STRANGE RULES |
-| 1 | eFishery Was Worth $1 Billion. Most of It Was Fake. | 94 | "FAKE" |
+| 1 | eFishery Was Worth $1 Billion. Most of It Was Fake. | 94 | ALL … FAKE |
 | 3 | Veo vs Kling vs Seedance: 10 Shots, 1 Character | 94 | SAME PROMPT + nhãn VEO / KLING / SEEDANCE |
 
 **Phải kiểm trước khi đăng:**
@@ -75,3 +75,31 @@ Bố cục nằm ở `remotion/Thumbs.tsx`, khổ 1280x720, render bằng GPU.
 3. Chạy `python title.py --title "..." --thumb "..."` trong skill `yt-package`.
 4. Đăng xong thì dùng **Test & Compare** trong YouTube Studio: thử 2 tới 3 thumbnail cùng lúc, để YouTube chọn bản có thời gian xem cao hơn.
    Với kênh 2 nên thử thêm một bản theo phong cách hoạt hình cắt ngang của chính video, vì chưa có dữ liệu nào cho biết bản nào thắng.
+
+## 6. Bản 2 sau khi người dùng chê (22/11/2026): chữ và hình phải làm thế nào
+
+Bản 1 kênh 2 bị chấm tệ nhất, kênh 1 hình tốt mà chữ chưa ổn. Xem thumbnail đối thủ ở độ phân giải đầy đủ thì ra các luật sau.
+
+### Chữ
+
+| Luật | Đối thủ | Lỗi bản 1 |
+|---|---|---|
+| Font đặc, hẹp, in hoa: **Anton** (`assets/fonts/anton.woff2`, từ `@fontsource/anton`) | Lighthouse, MagnatesMedia | Impact trơn |
+| Mặt chữ có **vết xước grunge** (bộ lọc SVG `#grunge` trong `Thumbs.tsx`) | cả hai kênh | chữ phẳng |
+| **Cỡ chữ chênh nhau rõ:** dòng mồi nhỏ (74), danh từ chính rất to (138), dòng đỏ vừa (92), con số to hơn dòng của nó (124) | "I WORK AT THE / HOOVER DAM" | mọi dòng cùng cỡ |
+| Kinh dị: khối chữ **căn giữa** trong nửa trái | Lighthouse | căn trái |
+| Đỏ tươi `#ff2a1f`, bóng đổ dưới cứng cộng quầng tối mềm | Lighthouse | đỏ tối |
+| Lừa đảo: 2 chữ khổng lồ ở mép trên, **tách hai bên đầu nhân vật**, sát vào đầu | "DARK … TRUTH" | một chữ ở góc, viền đen dày |
+
+### Hình
+
+1. **Một vật biểu tượng to, sắc nét**, không để sương mù làm mờ chủ thể.
+2. **Chi tiết rùng rợn nằm ngay trên vật** (sinh vật áp tay vào ô kính), không đặt xa trong cảnh.
+3. **Hai màu tương phản:** ô kính xanh lạnh trên nền đỏ. Lighthouse làm tương tự với trạm xăng xanh lá.
+4. Prompt Flux phải có `blank booth with no signs, no letters, no words`. Không có câu này, Flux tự viết chữ sai lên biển ("BORRER GUARD").
+5. Chủ thể nằm sát mép ảnh gốc thì **lật ngang ảnh** (`scaleX(-1)`) để kéo vào trong. Dùng dải chuyển tối để che đường cắt mép ảnh.
+
+### Bẫy kỹ thuật
+
+- Khung bọc có `filter: drop-shadow` mà cao bằng 0 sẽ cắt mất chữ định vị tuyệt đối bên trong. Phải dùng `AbsoluteFill`.
+- Chữ tô gradient (`background-clip: text`) không chạy cùng bộ lọc `#grunge`. Chọn một trong hai.

@@ -1,33 +1,69 @@
-import { AbsoluteFill, Img, staticFile } from 'remotion';
+import { useState } from 'react';
+import { AbsoluteFill, continueRender, delayRender, Img, staticFile } from 'remotion';
 
 // Thumbnail 1280x720 cho 3 kênh. Công thức lấy từ đối thủ vượt trội: docs/THUMBNAIL.md.
 export const THUMB = { width: 1280, height: 720 };
 
-const block = (size: number, color: string): React.CSSProperties => ({
-  fontFamily: 'Impact, "Arial Black", sans-serif', fontSize: size, lineHeight: 0.98, color, textTransform: 'uppercase',
-  textShadow: '0 6px 0 #000, 0 0 28px rgba(0,0,0,0.9)', letterSpacing: 1,
-});
+// Anton: chữ đặc, hẹp, gần với font của Lighthouse Horror và MagnatesMedia.
+function useAnton() {
+  const [handle] = useState(() => {
+    const h = delayRender('tải font Anton');
+    const face = new FontFace('Anton', `url(${staticFile('fonts/anton.woff2')})`);
+    face.load().then((f) => { document.fonts.add(f); continueRender(h); });
+    return h;
+  });
+  return handle;
+}
 
-// Kênh 2, khuôn Lighthouse Horror: chữ trắng (nghề + nơi chốn thật) đè chữ đỏ (số luật), cảnh tối có điểm đỏ ở nửa phải.
+// Vết xước kiểu grunge: nhiễu đục lỗ lên chữ, như chữ của đối thủ.
+const Grunge = () => (
+  <svg width={0} height={0} style={{ position: 'absolute' }}>
+    <filter id="grunge">
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves={2} seed={4} result="n" />
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.5" result="m" />
+      <feComposite in="SourceGraphic" in2="m" operator="in" />
+    </filter>
+  </svg>
+);
+
+const word = (size: number, color: string): React.CSSProperties => ({
+  fontFamily: 'Anton', fontSize: size, lineHeight: 1.02, color, textTransform: 'uppercase', letterSpacing: 1, filter: 'url(#grunge)',
+});
+const shadow: React.CSSProperties = { filter: 'drop-shadow(0 5px 0 rgba(0,0,0,0.85)) drop-shadow(0 0 18px rgba(0,0,0,0.9))' };
+
+// Kênh 2, khuôn Lighthouse Horror: khối chữ căn giữa ở nửa trái, dòng mồi nhỏ, danh từ chính rất to, chữ đỏ vừa.
+// Nửa phải: một vật biểu tượng to, phát sáng, chi tiết rùng rợn nằm ngay trên vật.
 export function HorrorThumb() {
+  useAnton();
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <Img src={staticFile('thumbs/horror33.png')} style={{ position: 'absolute', right: -120, top: -20, height: 760, filter: 'brightness(1.35) contrast(1.15) saturate(1.2)' }} />
-      <AbsoluteFill style={{ background: 'linear-gradient(90deg, #000 0%, #000 34%, rgba(0,0,0,0.6) 50%, transparent 66%)' }} />
-      <div style={{ position: 'absolute', left: 44, top: 70, width: 640 }}>
-        <div style={block(112, '#fff')}>I guard a night-only border</div>
-        <div style={{ ...block(104, '#e3261c'), marginTop: 22 }}>We have 5 strange rules</div>
+      <Grunge />
+      <Img src={staticFile('thumbs/horror62.png')} style={{ position: 'absolute', left: 700, top: -40, height: 900, transform: 'scaleX(-1)', filter: 'contrast(1.1) saturate(1.15)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(90deg, #000 0%, #000 55%, rgba(0,0,0,0.6) 61%, transparent 70%)' }} />
+      <div style={{ position: 'absolute', left: 20, top: 0, bottom: 0, width: 600, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center', ...shadow }}>
+        <div style={word(74, '#fff')}>I guard a</div>
+        <div style={word(138, '#fff')}>night-only</div>
+        <div style={{ ...word(138, '#fff'), marginTop: -6 }}>border</div>
+        <div style={{ ...word(92, '#ff2a1f'), marginTop: 10 }}>We have <span style={{ fontSize: 124 }}>5</span></div>
+        <div style={word(92, '#ff2a1f')}>strange rules</div>
       </div>
     </AbsoluteFill>
   );
 }
 
-// Kênh 1, khuôn MagnatesMedia: một nhân vật trung tâm vẽ bão hoà, nét mặt gian, một chữ duy nhất.
+// Kênh 1, khuôn MagnatesMedia ("DARK … TRUTH"): hai chữ khổng lồ ở mép trên, tách sang hai bên đầu nhân vật.
 export function FraudThumb() {
+  useAnton();
+  const big: React.CSSProperties = { ...word(220, '#fff'), position: 'absolute', top: -14 };
   return (
     <AbsoluteFill style={{ background: '#000' }}>
+      <Grunge />
       <Img src={staticFile('thumbs/fraud.png')} style={{ width: 1280, height: 720, objectFit: 'cover', filter: 'saturate(1.15) contrast(1.08)' }} />
-      <div style={{ position: 'absolute', left: 40, top: 40, ...block(190, '#fff'), WebkitTextStroke: '6px #000', paintOrder: 'stroke' }}>“Fake”</div>
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse 60% 45% at 50% 0%, transparent 40%, rgba(0,0,0,0.35))' }} />
+      <AbsoluteFill style={shadow}>
+        <div style={{ ...big, left: 150 }}>All</div>
+        <div style={{ ...big, right: 40 }}>Fake</div>
+      </AbsoluteFill>
     </AbsoluteFill>
   );
 }
