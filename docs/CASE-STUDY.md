@@ -113,3 +113,16 @@ GPU 16 GB dùng chung với dự án subvideo và Ollama. Trước khi sinh ản
 3. Phụ đề chia theo số ký tự, chưa khớp đúng từng từ đang đọc. Muốn khớp thì dùng mốc từng từ từ nhận dạng giọng nói.
 4. Giọng TikTok `en_us_006` có thể nghe máy móc với truyện kinh dị. Chưa thử giọng khác.
 5. Thẻ kết đã bỏ ký tự "↓" vì font Arial Black không có. Muốn có mũi tên thì vẽ bằng SVG.
+
+## 8. Dạng thứ hai: video giải thích (bài thử 22/11/2026)
+
+Lấy mẫu từ video quảng cáo FishMap của MarineConnect (3 phút). Mã: `remotion/Explainer.tsx`, ảnh: `scripts/gen-explainer.ts`.
+Thành phẩm thử: `out/explainer-test.mp4`, 15 giây, render mất 25 giây.
+
+- **Cảnh ảnh thật + chú thích động:** Flux sinh ảnh nhìn từ trên xuống (prompt có `aerial top-down drone photo ... realistic`).
+  Đường dòng chảy là `<path pathLength={1}>` vẽ dần bằng `strokeDashoffset` từ 1 về 0. Vạch chạy dọc đường là `strokeDasharray="0.03 0.09"`
+  với offset giảm theo frame. Nhãn bật ra bằng spring. Phải xem ảnh trước để lấy toạ độ vật chính (biến `RX`, `RY`).
+- **Khối nước 3D cắt ngang:** `BoxGeometry` dùng mảng 6 vật liệu, **nắp trên (vị trí 2) để ẩn**. Nếu không ẩn, nắp sẽ che mặt nước lõm.
+  Thành hộp tô gradient theo độ sâu bằng shader. Mặt nước là `PlaneGeometry` 160x160 ô, lõm theo `exp(-r²)`, vân xoáy là
+  `sin(góc*3 + r*5 - t)`. Mũi tên là `TubeGeometry` cong cộng một hình nón, cả cụm quay theo thời gian.
+- Dạng này tốn công hơn dạng một bối cảnh: mỗi ý cần một cảnh riêng. Hợp với kênh 1 và kênh 3.
