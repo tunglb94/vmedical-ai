@@ -38,6 +38,6 @@ for b in plan:
 src = Path(spec['script']).read_text(encoding='utf-8') if spec.get('script') else ''
 links = sorted(set(re.findall(r'\]\((https?://[^)]+)\)', src.split('## Nguồn')[-1] if '## Nguồn' in src else '')))
 desc = spec.get('description', '').strip()
-lines = [spec['title'], '', '=== DESCRIPTION (dán nguyên phần dưới vào ô Mô tả) ===', desc, '', 'Chapters:'] + [f'{ts(a, False)} {c}' for a, c in chapters]     + ['', 'Sources:'] + links + ['', '=== TAGS ===', ', '.join(spec.get('tags', [])), '', '=== PLAYLIST ===', spec.get('playlist', '')]
+lines = [spec['title'], '', '=== DESCRIPTION (dán nguyên phần dưới vào ô Mô tả) ===', desc, '', 'Chapters:'] + [f'{ts(a, False)} {c}' for a, c in chapters]     + ['', 'Sources:'] + links + (['', '=== TIÊU ĐỀ THỨ 2 (thử A/B bằng Test & Compare) ===', spec['title_alt']] if spec.get('title_alt') else []) + ['', '=== TAGS ===', ', '.join(spec.get('tags', [])), '', '=== PLAYLIST ===', spec.get('playlist', '')]
 (out / 'upload.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 print(out, [p.name for p in out.iterdir()], f'{len(chapters)} chương, {len(links)} nguồn')
