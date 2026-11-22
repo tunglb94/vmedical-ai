@@ -1,4 +1,5 @@
 import { Composition, Still } from 'remotion';
+import { BANNER, PaperTigersBanner } from './Brand';
 import { AiThumb, FraudThumb, HorrorThumb, HorrorThumbB, THUMB } from './Thumbs';
 import { Crossing, CROSSING } from './Crossing';
 import { Explainer, EXPLAINER } from './Explainer';
@@ -9,6 +10,7 @@ import { DEMO_BORDER, DemoBorder } from './DemoBorder';
 export function RemotionRoot() {
   return (
     <>
+      <Still id="BannerPaperTigers" component={PaperTigersBanner} width={BANNER.width} height={BANNER.height} />
       <Still id="ThumbHorror" component={HorrorThumb} width={THUMB.width} height={THUMB.height} />
       <Still id="ThumbHorrorB" component={HorrorThumbB} width={THUMB.width} height={THUMB.height} />
       <Still id="ThumbFraud" component={FraudThumb} width={THUMB.width} height={THUMB.height} />
