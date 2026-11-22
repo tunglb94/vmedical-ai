@@ -32,21 +32,40 @@ const word = (size: number, color: string): React.CSSProperties => ({
 const shadow: React.CSSProperties = { filter: 'drop-shadow(0 5px 0 rgba(0,0,0,0.85)) drop-shadow(0 0 18px rgba(0,0,0,0.9))' };
 
 // Kênh 2, khuôn Lighthouse Horror: khối chữ căn giữa ở nửa trái, dòng mồi nhỏ, danh từ chính rất to, chữ đỏ vừa.
-// Nửa phải: một vật biểu tượng to, phát sáng, chi tiết rùng rợn nằm ngay trên vật.
+// Nửa phải: hình Qwen-Image có cái sai gắn với truyện (hàng sinh vật chờ qua biên giới / bàn tay đưa hộ chiếu).
+// Hai bản A và B để thử bằng Test & Compare của YouTube.
+function HorrorText({ width }: { width: number }) {
+  return (
+    <div style={{ position: 'absolute', left: 16, top: 0, bottom: 0, width, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center', ...shadow }}>
+      <div style={word(70, '#fff')}>I guard a</div>
+      <div style={word(124, '#fff')}>night-only</div>
+      <div style={{ ...word(124, '#fff'), marginTop: -6 }}>border</div>
+      <div style={{ ...word(86, '#ff2a1f'), marginTop: 10 }}>We have <span style={{ fontSize: 116 }}>5</span></div>
+      <div style={word(86, '#ff2a1f')}>strange rules</div>
+    </div>
+  );
+}
+
 export function HorrorThumb() {
   useAnton();
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <Grunge />
-      <Img src={staticFile('thumbs/horror62.png')} style={{ position: 'absolute', left: 700, top: -40, height: 900, transform: 'scaleX(-1)', filter: 'contrast(1.1) saturate(1.15)' }} />
-      <AbsoluteFill style={{ background: 'linear-gradient(90deg, #000 0%, #000 55%, rgba(0,0,0,0.6) 61%, transparent 70%)' }} />
-      <div style={{ position: 'absolute', left: 20, top: 0, bottom: 0, width: 600, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center', ...shadow }}>
-        <div style={word(74, '#fff')}>I guard a</div>
-        <div style={word(138, '#fff')}>night-only</div>
-        <div style={{ ...word(138, '#fff'), marginTop: -6 }}>border</div>
-        <div style={{ ...word(92, '#ff2a1f'), marginTop: 10 }}>We have <span style={{ fontSize: 124 }}>5</span></div>
-        <div style={word(92, '#ff2a1f')}>strange rules</div>
-      </div>
+      <Img src={staticFile('thumbs/horrorA.png')} style={{ position: 'absolute', left: 150, top: -6, width: 1280, filter: 'contrast(1.08) saturate(1.1)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 28%, transparent 44%)' }} />
+      <HorrorText width={540} />
+    </AbsoluteFill>
+  );
+}
+
+export function HorrorThumbB() {
+  useAnton();
+  return (
+    <AbsoluteFill style={{ background: '#000' }}>
+      <Grunge />
+      <Img src={staticFile('thumbs/horrorB.png')} style={{ position: 'absolute', left: 190, top: -6, width: 1280, filter: 'contrast(1.08) saturate(1.1)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(90deg, #000 0%, rgba(0,0,0,0.85) 30%, transparent 48%)' }} />
+      <HorrorText width={560} />
     </AbsoluteFill>
   );
 }

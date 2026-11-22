@@ -103,3 +103,18 @@ Bản 1 kênh 2 bị chấm tệ nhất, kênh 1 hình tốt mà chữ chưa ổ
 
 - Khung bọc có `filter: drop-shadow` mà cao bằng 0 sẽ cắt mất chữ định vị tuyệt đối bên trong. Phải dùng `AbsoluteFill`.
 - Chữ tô gradient (`background-clip: text`) không chạy cùng bộ lọc `#grunge`. Chọn một trong hai.
+
+## 7. Bản 3 kênh 2 (22/11/2026): hình kinh dị phải có ý tưởng gắn với truyện
+
+Bản 2 bị chê "hình kinh dị còn quá kém". Hai nguyên nhân:
+
+1. **Model:** Flux Schnell bản nén Q4 ra hình như ảnh 3D rẻ tiền. Đổi sang **Qwen-Image 2.1 Turbo** (đã có trên máy) qua
+   `python scripts/gen-qwen.py "<prompt>" <seed> <file.png>`. Khoảng 20 giây một ảnh, chất tranh vẽ điện ảnh hơn hẳn.
+2. **Ý tưởng:** bộ xương hay quái vật chung chung thì nhàm. Hình phải có **cái sai gắn với chính câu chuyện**:
+   - Bản A `horrorA.png`: một hàng dài sinh vật cao, không mặt, xếp hàng chờ qua biên giới, con gần nhất to ở tiền cảnh.
+   - Bản B `horrorB.png`: gương mặt không mắt sau ô kính đỏ, bàn tay móng đen đưa hộ chiếu qua quầy.
+
+Prompt Qwen hiệu quả có các phần: `horror movie poster art, highly detailed digital painting`, chỉ định bố cục
+(`the left third/half of the image is dark and empty`, chủ thể ở bên phải), cặp màu `vivid saturated red and teal`, `high contrast`, `no text`.
+
+Đăng thì thử A và B cùng lúc bằng **Test & Compare**. Composition: `ThumbHorror` (A) và `ThumbHorrorB` (B).
