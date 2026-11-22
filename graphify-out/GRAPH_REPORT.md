@@ -1,17 +1,17 @@
 # Graph Report - youtube  (2026-11-22)
 
 ## Corpus Check
-- 46 files · ~92,867 words
+- 47 files · ~93,218 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: (none) 2, .example 1, .woff2 1)
 
 ## Summary
-- 314 nodes · 685 edges · 9 communities (8 shown, 1 thin omitted)
+- 317 nodes · 693 edges · 9 communities (8 shown, 1 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 3 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f7b2f2b3`
+- Built from commit: `78676b87`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -43,12 +43,12 @@
   remotion/Explainer.tsx → remotion/EfisheryC1.tsx
 - `River()` --indirect_call--> `A()`  [INFERRED]
   remotion/Explainer.tsx → remotion/EfisheryC1.tsx
-- `case1Metadata()` --calls--> `asset()`  [EXTRACTED]
-  remotion/Case1.tsx → remotion/asset.ts
-- `Overlay()` --calls--> `A()`  [EXTRACTED]
-  remotion/Case1.tsx → remotion/EfisheryC1.tsx
-- `Overlay()` --calls--> `Chip()`  [EXTRACTED]
-  remotion/Case1.tsx → remotion/EfisheryC1.tsx
+- `speak()` --calls--> `audioDuration()`  [EXTRACTED]
+  src/tts.ts → src/proc.ts
+- `speak()` --calls--> `ffmpeg()`  [EXTRACTED]
+  src/tts.ts → src/proc.ts
+- `DemoBorder()` --calls--> `ParallaxShot()`  [EXTRACTED]
+  remotion/DemoBorder.tsx → remotion/ParallaxShot.tsx
 
 ## Import Cycles
 - None detected.
@@ -94,16 +94,16 @@ Nodes (9): at(), Caption(), Crossing(), CROSSING, f(), Guard(), Hud(), pop() (+1
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `remotion` connect `Root.tsx` to `Episode.tsx`, `package.json`, `Thumbs.tsx`, `EfisheryC1.tsx`, `Crossing.tsx`?**
-  _High betweenness centrality (0.280) - this node is a cross-community bridge._
+  _High betweenness centrality (0.275) - this node is a cross-community bridge._
 - **Should `comfyui.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.0649895178197065 - nodes in this community are weakly interconnected._
 - **Why does `dotenv` connect `package.json` to `comfyui.ts`?**
-  _High betweenness centrality (0.133) - this node is a cross-community bridge._
+  _High betweenness centrality (0.130) - this node is a cross-community bridge._
 - **Should `Root.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.0815686274509804 - nodes in this community are weakly interconnected._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.05353535353535353 - nodes in this community are weakly interconnected._
 - **Should `bench-render.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.07057057057057058 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07051282051282051 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
