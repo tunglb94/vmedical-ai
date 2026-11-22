@@ -1,0 +1,115 @@
+# Case study chuẩn: video mẫu "The Night Crossing"
+
+Video mẫu dài 31 giây, người dùng chấm **9/10** (22/11/2026). Đây là khuôn cho mọi video sau.
+Bất kỳ model nào (Claude, DeepSeek, GPT...) làm video cho repo này phải đọc hết file này trước.
+
+- Thành phẩm: `out/crossing-sample.mp4` (không commit, render lại bằng lệnh ở mục 4)
+- Mã dựng: `remotion/Crossing.tsx`
+- Sinh tài sản: `scripts/gen-sample-crossing.ts`, `scripts/cutout.py`
+- Tài sản: `assets/crossing/`
+
+## 1. Vì sao video này được 9/10
+
+Nó chép đúng công thức của một video TikTok 2D cắt ngang có 45 nghìn tim (xem `docs/13-chu-de-1-dung-the-nao.md`):
+
+1. **Một bối cảnh cố định, nhìn ngang, cắt xuống lòng đất.** Người xem học địa hình một lần, sau đó chỉ theo dõi cái mới.
+2. **Người xem thấy thứ nhân vật chưa thấy.** Bóng người dưới hầm hiện ra khi nhân vật vẫn đứng trên mặt đất. Đây là động cơ gây sợ.
+3. **Mỗi câu đọc gắn với một thay đổi nhìn thấy được:** thẻ luật, đồng hồ, đèn đỏ, rào hạ, máy quay trượt xuống.
+4. **Thanh trạng thái** "NIGHT 1 · RULES BROKEN 0/5" cho người xem lý do xem tiếp.
+5. **Phụ đề chữ to**, mỗi lần 3 từ, viết hoa, viền đen dày, đọc được khi tắt tiếng.
+6. **Kết bằng câu hỏi dễ trả lời** để kéo bình luận.
+7. **Logic truyện đúng.** Bản nháp từng cho bộ đếm nhảy 1/5 khi nhân vật *làm đúng* luật. Lỗi kiểu này làm người xem mất niềm tin, phải soát.
+
+## 2. Luật cứng cho mọi video
+
+| Luật | Vì sao |
+|---|---|
+| Một bối cảnh chính cho cả video, chỉ thêm và bớt chi tiết | Rẻ, nhất quán, người xem không bị lạc |
+| Không có quãng nào quá 3 giây mà màn hình không có thay đổi mới | Video mẫu thay đổi mỗi 2 đến 3 giây. Bản này còn quãng 4 đến 6 giây, là điểm trừ |
+| Mọi chuyển động phải tính từ `useCurrentFrame()` | Remotion render từng khung, không dùng `setTimeout` hay CSS animation |
+| Mốc thời gian lấy từ thời lượng giọng đọc **đo thật** | Không đoán trước, không chia đều |
+| Tài sản sinh tại máy, miễn phí: Flux trên ComfyUI, nhạc và tiếng động trong `I:\DCAmedia\Audio` | Không mua gì |
+| Sinh ảnh hay render thì GPU phải rảnh | Tắt worker subvideo và Ollama trước (mục 6) |
+| Không nói "xong" khi chưa xem ảnh lưới thành phẩm | Lỗi logic và lỗi bố cục chỉ thấy khi nhìn |
+
+## 3. Kiến trúc một video
+
+```
+scripts/gen-<tên>.ts    sinh nền + đồ vật (Flux) + giọng đọc từng câu → assets/<tên>/plan.json
+scripts/cutout.py       tách nền trắng của đồ vật → PNG trong suốt
+remotion/<Tên>.tsx      dựng: lớp nền, lớp SVG, nhân vật, HUD, phụ đề, âm thanh
+remotion/Root.tsx       đăng ký Composition
+```
+
+### 3.1 Sinh tài sản (`scripts/gen-sample-crossing.ts`)
+
+- `LINES`: mảng câu đọc tiếng Anh, mỗi câu một ý, ngắn.
+- Nền: Flux 1344x768, prompt bắt đầu bằng `flat vector 2D cartoon, clean simple shapes, flat colors, no gradients, no text`, rồi tả bối cảnh **không có đồ vật và không có người**.
+- Đồ vật: Flux 1024x1024, thêm `seen exactly from the side, isolated on a pure white background, centered, no ground, no shadow`, rồi chạy `python scripts/cutout.py vào.png ra.png`.
+- Giọng đọc: `speak(câu, 'en-nam', thư_mục, 'l<i>')` trả về thời lượng thật. Ghi tất cả vào `plan.json` dạng `{ lines: [{ text, file, dur }] }`.
+- Từ khoá "strict side view, 2D side-scrolling game, cross-section cutaway" là thứ làm Flux ra đúng góc nhìn ngang. Thiếu nó thì ảnh ra phối cảnh chính diện.
+
+### 3.2 Dựng (`remotion/Crossing.tsx`)
+
+Đọc file này theo thứ tự:
+
+1. **Dòng thời gian:** `starts[i]` cộng dồn `PAD` + `dur` + `GAP`. `at(i)` là khung bắt đầu câu i. Mọi sự kiện đặt theo `at(i) + f(giây)`.
+2. **Thế giới 1920 x 1700**, mặt đất ở `GROUND = 800`. Phần dưới mặt đất là lớp đất và hầm. Máy quay là một `translateY + scale` trên cả thế giới: mở cận, lùi ra, rồi trượt xuống `-600` khi kể tới thứ ở dưới đất.
+3. **Thứ tự lớp, từ sau ra trước:** ảnh nền Flux, SVG đất/hầm/đường/đèn/rào, PNG đồ vật, SVG nhân vật, vignette, HUD, thẻ luật/đồng hồ, phụ đề, thẻ kết.
+4. **Nhân vật `Guard`:** SVG kiểu cắt giấy. Chân xoay quanh hông theo `sin(frame)` khi đi, tay cầm đèn xoay quanh vai, chùm sáng là tam giác mờ. Thay nhân vật thì chỉ sửa component này.
+5. **Hiện đồ vật:** dùng `pop()` (spring) cho thẻ và HUD, dùng `interpolate` cho chuyển động (rào hạ, bóng người đi).
+6. **Phụ đề `Caption`:** chia mỗi câu thành cụm 3 từ, thời gian chia theo số ký tự.
+7. **Âm thanh trong Remotion:** `<Sequence from><Audio/></Sequence>` cho từng câu đọc và từng tiếng động. Nhạc nền để `volume` 0,14. Tiếng bước chân lặp mỗi 12 khung.
+
+### 3.3 Âm thanh dùng trong video mẫu
+
+| Vai trò | File gốc trong `I:\DCAmedia\Audio` |
+|---|---|
+| Nhạc nền | `Music/Mixkit/genre-cinematic/Piano Horror - Francisco Alvear.mp3` |
+| Bước chân | `SFX/Kenney/impact-sounds/Audio/footstep_concrete_000.ogg`, `_001.ogg` |
+| Rào sắt hạ | `SFX/Kenney/impact-sounds/Audio/impactMetal_heavy_000.ogg` |
+| Đèn bật | `SFX/Mixkit/click/Select click.mp3` |
+
+Chép sang `assets/<tên>/`, đổi `.ogg` sang `.mp3` bằng ffmpeg. Không trỏ thẳng vào thư viện.
+
+## 4. Lệnh chạy, theo thứ tự
+
+```bash
+cd I:/youtube
+npx tsx scripts/gen-sample-crossing.ts          # thêm --tts-only để chỉ làm lại giọng
+python scripts/cutout.py assets/crossing/booth_raw.png assets/crossing/booth.png
+npx tsc --noEmit
+# soát bố cục trước: vài khung tĩnh, scale nhỏ
+npx remotion still remotion/index.ts Crossing check.png --frame=260 --scale=0.25
+npx remotion render remotion/index.ts Crossing assets/crossing/raw.mp4 --concurrency=4
+ffmpeg -i assets/crossing/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1:LRA=11" -c:a aac -b:a 256k -movflags +faststart out/crossing-sample.mp4
+# kiểm: ảnh lưới 12 khung của thành phẩm
+ffmpeg -i out/crossing-sample.mp4 -vf "fps=12/31,scale=384:-1,tile=4x3" -frames:v 1 grid.jpg
+```
+
+Thời gian đo thật khi GPU rảnh: sinh 2 ảnh + 7 câu đọc khoảng 1 phút, render 31 giây mất 33 giây.
+
+## 5. Làm video mới từ khuôn này
+
+1. Chép `remotion/Crossing.tsx` thành `remotion/<Tên>.tsx`, chép script sinh tài sản thành `scripts/gen-<tên>.ts`.
+2. Viết `LINES` trước. Bên cạnh mỗi câu ghi **thứ gì thay đổi trên màn hình**. Câu nào không có thay đổi thì viết lại câu đó.
+3. Đổi prompt nền và đồ vật. Giữ nguyên đoạn đầu prompt phong cách.
+4. Sinh tài sản, tách nền, rồi sửa SVG và sự kiện trong component.
+5. Soát logic: bộ đếm, đồng hồ, luật có khớp với lời kể không.
+6. Render, xem ảnh lưới, rồi mới giao.
+
+## 6. Ràng buộc máy
+
+GPU 16 GB dùng chung với dự án subvideo và Ollama. Trước khi sinh ảnh hoặc render:
+
+- Tắt worker subvideo: comment dòng `TSUB_VPS_URL` trong `I:\subvideo\backend\.env.local`. Không cần khởi động lại.
+- Tắt Ollama.
+- Kiểm: `nvidia-smi --query-gpu=memory.free --format=csv`. Cần còn trống ít nhất 8 GB.
+
+## 7. Điểm yếu đã biết (vì sao là 9, chưa phải 10)
+
+1. Nhân vật vẽ bằng code còn thô, chênh với nền do Flux vẽ.
+2. Có quãng 4 đến 6 giây không có gì mới.
+3. Phụ đề chia theo số ký tự, chưa khớp đúng từng từ đang đọc. Muốn khớp thì dùng mốc từng từ từ nhận dạng giọng nói.
+4. Giọng TikTok `en_us_006` có thể nghe máy móc với truyện kinh dị. Chưa thử giọng khác.
+5. Thẻ kết đã bỏ ký tự "↓" vì font Arial Black không có. Muốn có mũi tên thì vẽ bằng SVG.

@@ -169,7 +169,7 @@ export function Crossing() {
         <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', background: `rgba(0,0,0,${0.6 * Math.min(1, endCard)})` }}>
           <div style={{ transform: `scale(${endCard})`, background: '#f2ead8', borderRadius: 18, padding: '30px 46px', textAlign: 'center', fontFamily: 'Arial Black, Arial' }}>
             <div style={{ fontSize: 56, color: '#1b1b1b' }}>Which rule would you break first?</div>
-            <div style={{ fontSize: 30, marginTop: 10, color: '#b3261e' }}>Tell me in the comments ↓</div>
+            <div style={{ fontSize: 30, marginTop: 10, color: '#b3261e' }}>Tell me in the comments</div>
           </div>
         </AbsoluteFill>
       )}
