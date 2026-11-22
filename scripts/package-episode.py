@@ -14,6 +14,9 @@ out = Path('out') / slug
 out.mkdir(parents=True, exist_ok=True)
 
 shutil.move(video, out / 'video.mp4') if Path(video).resolve() != (out / 'video.mp4').resolve() else None
+# Bản xem 720p nhẹ (~95 MB/18 phút) cho dashboard qua mạng; nén NVENC trên GPU, khoảng 1 phút. Không dùng để đăng.
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-hwaccel', 'cuda', '-i', str(out / 'video.mp4'), '-vf', 'scale=-2:720', '-c:v', 'h264_nvenc', '-preset', 'p6',
+                '-b:v', '550k', '-maxrate', '900k', '-bufsize', '1800k', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', str(out / 'preview.mp4')], check=True)
 # Thumbnail: JPG chất lượng cao, hạ dần nếu quá 2 MB.
 for q in (2, 4, 6, 8):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', thumb, '-vf', 'scale=1280:720', '-q:v', str(q), str(out / 'thumbnail.jpg')], check=True)
