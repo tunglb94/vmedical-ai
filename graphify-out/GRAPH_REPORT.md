@@ -1,7 +1,7 @@
 # Graph Report - youtube  (2026-11-22)
 
 ## Corpus Check
-- 52 files · ~99,357 words
+- 52 files · ~100,727 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 6 file(s) not represented in the graph (top: (none) 2, .woff2 2, .example 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6a0a1d17`
+- Built from commit: `396a6a00`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -35,8 +35,8 @@
 6. `Label()` - 18 edges
 7. `remotion` - 17 edges
 8. `compilerOptions` - 13 edges
-9. `Case1Episode()` - 10 edges
-10. `generateFluxImage()` - 10 edges
+9. `generateFluxImage()` - 10 edges
+10. `Case1Episode()` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Explainer()` --indirect_call--> `A()`  [INFERRED]
@@ -45,10 +45,10 @@
   remotion/Explainer.tsx → remotion/EfisheryC1.tsx
 - `TrainWorld()` --calls--> `asset()`  [EXTRACTED]
   remotion/Case1.tsx → remotion/asset.ts
-- `case1Metadata()` --calls--> `asset()`  [EXTRACTED]
-  remotion/Case1.tsx → remotion/asset.ts
-- `Overlay()` --calls--> `A()`  [EXTRACTED]
-  remotion/Case1.tsx → remotion/EfisheryC1.tsx
+- `speak()` --calls--> `audioDuration()`  [EXTRACTED]
+  src/tts.ts → src/proc.ts
+- `speak()` --calls--> `ffmpeg()`  [EXTRACTED]
+  src/tts.ts → src/proc.ts
 
 ## Import Cycles
 - None detected.
