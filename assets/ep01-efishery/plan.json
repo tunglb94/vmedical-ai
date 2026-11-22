@@ -11,7 +11,8 @@
     "label": "SALES CLAIMED, JAN TO SEP 2024"
    },
    "vo": "ep01-efishery/vo/b0.mp3",
-   "dur": 4.584
+   "dur": 4.1,
+   "broll": []
   },
   {
    "text": "It claimed seven hundred and fifty-two million dollars in sales in nine months.",
@@ -23,7 +24,8 @@
     "hold": true
    },
    "vo": "ep01-efishery/vo/b1.mp3",
-   "dur": 6.168
+   "dur": 5.275,
+   "broll": []
   },
   {
    "text": "So where did six hundred million of that come from?",
@@ -34,7 +36,8 @@
     "label": "WHAT WAS REAL"
    },
    "vo": "ep01-efishery/vo/b2.mp3",
-   "dur": 3.768
+   "dur": 3.375,
+   "broll": []
   },
   {
    "ch": "Promise",
@@ -44,8 +47,12 @@
     "prompt": "aerial view at dawn of rows of rectangular fish ponds in West Java, Indonesia, mist over the water, palm trees, golden light",
     "move": "push"
    },
+   "broll": [
+    "ep01-efishery/img/b3_0.png",
+    "ep01-efishery/img/b3_1.png"
+   ],
    "vo": "ep01-efishery/vo/b3.mp3",
-   "dur": 15.288,
+   "dur": 11.85,
    "img": "ep01-efishery/img/b3.png"
   },
   {
@@ -68,8 +75,11 @@
     ],
     "hot": 1
    },
+   "broll": [
+    "ep01-efishery/img/b4_0.png"
+   ],
    "vo": "ep01-efishery/vo/b4.mp3",
-   "dur": 12.12
+   "dur": 9.45
   },
   {
    "ch": "1. The catfish student",
@@ -81,8 +91,9 @@
     "label": "BANDUNG, WEST JAVA"
    },
    "vo": "ep01-efishery/vo/b5.mp3",
-   "dur": 8.088,
-   "img": "ep01-efishery/img/b5.png"
+   "dur": 7.05,
+   "img": "ep01-efishery/img/b5.png",
+   "broll": []
   },
   {
    "text": "He learned quickly where the money went. By one account, feed made up seventy to ninety percent of a fish farmer's costs.",
@@ -92,8 +103,11 @@
     "label": "FEED AS A SHARE OF FARM COSTS",
     "note": "70 to 90 percent, by one account"
    },
+   "broll": [
+    "ep01-efishery/img/b6_0.png"
+   ],
    "vo": "ep01-efishery/vo/b6.mp3",
-   "dur": 9.528
+   "dur": 7.475
   },
   {
    "text": "Farmers fed their fish by hand and by guesswork, and a lot of that feed simply sank to the bottom of the pond.",
@@ -103,8 +117,11 @@
     "move": "drift",
     "particles": "sink"
    },
+   "broll": [
+    "ep01-efishery/img/b7_0.png"
+   ],
    "vo": "ep01-efishery/vo/b7.mp3",
-   "dur": 8.376,
+   "dur": 7.1,
    "img": "ep01-efishery/img/b7.png"
   },
   {
@@ -115,8 +132,12 @@
     "move": "push",
     "label": "THE FIRST FEEDER, 2012"
    },
+   "broll": [
+    "ep01-efishery/img/b8_0.png",
+    "ep01-efishery/img/b8_1.png"
+   ],
    "vo": "ep01-efishery/vo/b8.mp3",
-   "dur": 17.976,
+   "dur": 13.725,
    "img": "ep01-efishery/img/b8.png"
   },
   {
@@ -126,8 +147,11 @@
     "prompt": "Indonesian fish farmers working at ponds in the morning, nets, feeders on wooden stands, busy and hopeful scene",
     "move": "pan"
    },
+   "broll": [
+    "ep01-efishery/img/b9_0.png"
+   ],
    "vo": "ep01-efishery/vo/b9.mp3",
-   "dur": 9.936,
+   "dur": 7.775,
    "img": "ep01-efishery/img/b9.png"
   },
   {
@@ -143,8 +167,12 @@
      "Loans"
     ]
    },
+   "broll": [
+    "ep01-efishery/img/b10_0.png",
+    "ep01-efishery/img/b10_1.png"
+   ],
    "vo": "ep01-efishery/vo/b10.mp3",
-   "dur": 14.808
+   "dur": 11.375
   },
   {
    "text": "In November 2018 it announced a four million dollar Series A.",
@@ -155,7 +183,8 @@
     "amount": "$4M"
    },
    "vo": "ep01-efishery/vo/b11.mp3",
-   "dur": 5.52
+   "dur": 4.85,
+   "broll": []
   },
   {
    "text": "In 2020 came twenty million dollars more.",
@@ -166,7 +195,8 @@
     "amount": "$20M"
    },
    "vo": "ep01-efishery/vo/b12.mp3",
-   "dur": 4.032
+   "dur": 3.65,
+   "broll": []
   },
   {
    "text": "In January 2022, ninety million, co-led by Temasek, Singapore's state investor, SoftBank's Vision Fund 2, and Sequoia Capital India.",
@@ -181,8 +211,12 @@
      "Sequoia Capital India"
     ]
    },
+   "broll": [
+    "ep01-efishery/img/b13_0.png",
+    "ep01-efishery/img/b13_1.png"
+   ],
    "vo": "ep01-efishery/vo/b13.mp3",
-   "dur": 14.64
+   "dur": 10.575
   },
   {
    "text": "Banks lent to it as well. In October 2022 it took a short-term loan of five hundred billion rupiah, about thirty-three million dollars, from DBS Bank Indonesia.",
@@ -196,8 +230,12 @@
      "~$33M"
     ]
    },
+   "broll": [
+    "ep01-efishery/img/b14_0.png",
+    "ep01-efishery/img/b14_1.png"
+   ],
    "vo": "ep01-efishery/vo/b14.mp3",
-   "dur": 14.232
+   "dur": 11.75
   },
   {
    "text": "And in July 2023, two hundred million dollars, led by 42XFund from Abu Dhabi. Malaysia's public pension fund, KWAP, was in the round too.",
@@ -213,8 +251,12 @@
      "SoftBank"
     ]
    },
+   "broll": [
+    "ep01-efishery/img/b15_0.png",
+    "ep01-efishery/img/b15_1.png"
+   ],
    "vo": "ep01-efishery/vo/b15.mp3",
-   "dur": 15.864
+   "dur": 12.05
   },
   {
    "text": "That round valued eFishery at around one point three billion dollars. A fish feeding company from West Java was now a unicorn.",
@@ -224,8 +266,11 @@
     "move": "push",
     "label": "VALUATION: ~$1.33 BILLION"
    },
+   "broll": [
+    "ep01-efishery/img/b16_0.png"
+   ],
    "vo": "ep01-efishery/vo/b16.mp3",
-   "dur": 11.232,
+   "dur": 8.975,
    "img": "ep01-efishery/img/b16.png"
   },
   {
@@ -234,8 +279,12 @@
     "type": "pie",
     "label": "A SLICE SETS THE PRICE OF THE WHOLE"
    },
+   "broll": [
+    "ep01-efishery/img/b17_0.png",
+    "ep01-efishery/img/b17_1.png"
+   ],
    "vo": "ep01-efishery/vo/b17.mp3",
-   "dur": 16.368
+   "dur": 12.45
   },
   {
    "text": "And the price of a fast-growing startup depends, more than anything, on two numbers: how fast its sales are growing, and whether it can make money. If either of those numbers is wrong, the valuation is wrong too.",
@@ -246,8 +295,12 @@
      "Can it make money?"
     ]
    },
+   "broll": [
+    "ep01-efishery/img/b18_0.png",
+    "ep01-efishery/img/b18_1.png"
+   ],
    "vo": "ep01-efishery/vo/b18.mp3",
-   "dur": 17.832
+   "dur": 13.025
   },
   {
    "text": "Keep that in mind, because those are exactly the two numbers that were wrong.",
@@ -256,7 +309,8 @@
     "text": "BOTH WRONG"
    },
    "vo": "ep01-efishery/vo/b19.mp3",
-   "dur": 5.736
+   "dur": 4.8,
+   "broll": []
   },
   {
    "ch": "3. The praise",
@@ -268,8 +322,12 @@
     "title": "\"The Indonesian App That Can Grow More Fish\"",
     "sub": "Bloomberg Originals, Oct 2022"
    },
+   "broll": [
+    "ep01-efishery/img/b20_0.png",
+    "ep01-efishery/img/b20_1.png"
+   ],
    "vo": "ep01-efishery/vo/b20.mp3",
-   "dur": 15.12
+   "dur": 12.3
   },
   {
    "text": "In March 2023, CNBC published Gibran's tips on running a profitable start-up.",
@@ -279,8 +337,11 @@
     "source": "CNBC, March 2023",
     "hl": "profitable"
    },
+   "broll": [
+    "ep01-efishery/img/b21_0.png"
+   ],
    "vo": "ep01-efishery/vo/b21.mp3",
-   "dur": 8.544
+   "dur": 6.7
   },
   {
    "text": "Remember that word. Profitable. We'll come back to it.",
@@ -289,7 +350,8 @@
     "text": "PROFITABLE"
    },
    "vo": "ep01-efishery/vo/b22.mp3",
-   "dur": 4.128
+   "dur": 3.95,
+   "broll": []
   },
   {
    "ch": "4. Late 2018",
@@ -298,8 +360,12 @@
     "type": "cash",
     "label": "CASH IN THE BANK, LATE 2018"
    },
+   "broll": [
+    "ep01-efishery/img/b23_0.png",
+    "ep01-efishery/img/b23_1.png"
+   ],
    "vo": "ep01-efishery/vo/b23.mp3",
-   "dur": 17.424
+   "dur": 12.85
   },
   {
    "text": "Years later he told Bloomberg what he did next. He prepared two versions of the company's financial report.",
@@ -307,8 +373,11 @@
     "type": "ledgers",
     "stage": 1
    },
+   "broll": [
+    "ep01-efishery/img/b24_0.png"
+   ],
    "vo": "ep01-efishery/vo/b24.mp3",
-   "dur": 8.472
+   "dur": 7.075
   },
   {
    "text": "One was for the internal team. The other, with bigger numbers, was for investors.",
@@ -317,15 +386,19 @@
     "stage": 2
    },
    "vo": "ep01-efishery/vo/b25.mp3",
-   "dur": 6.288
+   "dur": 5.55,
+   "broll": []
   },
   {
    "text": "According to the investigation, the fraud started as the company was raising that first Series A, and shell companies were used to make its income look larger than it was.",
    "scene": {
     "type": "shells"
    },
+   "broll": [
+    "ep01-efishery/img/b26_0.png"
+   ],
    "vo": "ep01-efishery/vo/b26.mp3",
-   "dur": 12.84
+   "dur": 10.475
   },
   {
    "text": "Reports on the investigation describe how it was propped up. Shell companies issued invoices that were not real, and eFishery paid them. On paper, money was moving and business was happening.",
@@ -333,8 +406,12 @@
     "type": "shells",
     "magnify": true
    },
+   "broll": [
+    "ep01-efishery/img/b27_0.png",
+    "ep01-efishery/img/b27_1.png"
+   ],
    "vo": "ep01-efishery/vo/b27.mp3",
-   "dur": 15.696
+   "dur": 12.025958
   },
   {
    "text": "A fake sale on its own is easy to spot, because no cash ever arrives. Money moving through a chain of companies is harder. It leaves a trail that looks like trade.",
@@ -348,8 +425,11 @@
      "Revenue"
     ]
    },
+   "broll": [
+    "ep01-efishery/img/b28_0.png"
+   ],
    "vo": "ep01-efishery/vo/b28.mp3",
-   "dur": 13.536
+   "dur": 10.6
   },
   {
    "text": "His explanation, in a 2025 interview, was short.",
@@ -359,8 +439,9 @@
     "move": "push"
    },
    "vo": "ep01-efishery/vo/b29.mp3",
-   "dur": 5.136,
-   "img": "ep01-efishery/img/b29.png"
+   "dur": 4.325,
+   "img": "ep01-efishery/img/b29.png",
+   "broll": []
   },
   {
    "text": "I did it to survive.",
@@ -370,7 +451,8 @@
     "source": "Gibran Huzaifah, 2025"
    },
    "vo": "ep01-efishery/vo/b30.mp3",
-   "dur": 2.28
+   "dur": 2.025,
+   "broll": []
   },
   {
    "text": "The problem with a second set of books is that you can't stop. Every new funding round needs the numbers to keep growing, so the fake numbers have to keep growing too.",
@@ -378,8 +460,11 @@
     "type": "ledgers",
     "stage": 3
    },
+   "broll": [
+    "ep01-efishery/img/b31_0.png"
+   ],
    "vo": "ep01-efishery/vo/b31.mp3",
-   "dur": 12.552
+   "dur": 10.325
   },
   {
    "ch": "5. Six hundred million",
@@ -390,8 +475,12 @@
     "move": "push",
     "label": "DRAFT INVESTIGATION, JAN 2025"
    },
+   "broll": [
+    "ep01-efishery/img/b32_0.png",
+    "ep01-efishery/img/b32_1.png"
+   ],
    "vo": "ep01-efishery/vo/b32.mp3",
-   "dur": 17.856,
+   "dur": 13.2,
    "img": "ep01-efishery/img/b32.png"
   },
   {
@@ -404,8 +493,11 @@
     "lb": "Actual",
     "unit": "$M"
    },
+   "broll": [
+    "ep01-efishery/img/b33_0.png"
+   ],
    "vo": "ep01-efishery/vo/b33.mp3",
-   "dur": 11.016
+   "dur": 9.525
   },
   {
    "text": "Roughly four out of every five dollars of sales did not exist.",
@@ -415,7 +507,8 @@
     "fake": 4
    },
    "vo": "ep01-efishery/vo/b34.mp3",
-   "dur": 4.968
+   "dur": 4.525,
+   "broll": []
   },
   {
    "text": "Remember profitable? For the same period, eFishery reported a profit of about sixteen million dollars. The investigation estimated an actual loss of about thirty-five million.",
@@ -425,8 +518,12 @@
     "to": "-$35M",
     "label": "PROFIT, JAN TO SEP 2024"
    },
+   "broll": [
+    "ep01-efishery/img/b35_0.png",
+    "ep01-efishery/img/b35_1.png"
+   ],
    "vo": "ep01-efishery/vo/b35.mp3",
-   "dur": 13.92
+   "dur": 11.825
   },
   {
    "text": "Then there were the machines. eFishery said more than four hundred thousand of its feeders were in use. The first estimates from the investigation put the real number at about twenty-four thousand.",
@@ -437,8 +534,12 @@
     "la": "Claimed: 400,000+",
     "lb": "Estimated: ~24,000"
    },
+   "broll": [
+    "ep01-efishery/img/b36_0.png",
+    "ep01-efishery/img/b36_1.png"
+   ],
    "vo": "ep01-efishery/vo/b36.mp3",
-   "dur": 13.848
+   "dur": 11.5
   },
   {
    "text": "Different outlets report slightly different figures, because they come from a draft. But the founder has admitted the basic picture. The books investors saw were not the real books.",
@@ -446,8 +547,11 @@
     "type": "ledgers",
     "stage": 2
    },
+   "broll": [
+    "ep01-efishery/img/b37_0.png"
+   ],
    "vo": "ep01-efishery/vo/b37.mp3",
-   "dur": 13.344
+   "dur": 10.7
   },
   {
    "ch": "6. Why nobody saw it",
@@ -457,8 +561,12 @@
     "prompt": "a glass boardroom high above a city at night, long table covered in thick documents, empty chairs, city lights below",
     "move": "pan"
    },
+   "broll": [
+    "ep01-efishery/img/b38_0.png",
+    "ep01-efishery/img/b38_1.png"
+   ],
    "vo": "ep01-efishery/vo/b38.mp3",
-   "dur": 14.592,
+   "dur": 11.875,
    "img": "ep01-efishery/img/b38.png"
   },
   {
@@ -471,8 +579,11 @@
      "Grant Thornton audit"
     ]
    },
+   "broll": [
+    "ep01-efishery/img/b39_0.png"
+   ],
    "vo": "ep01-efishery/vo/b39.mp3",
-   "dur": 8.832
+   "dur": 6.875
   },
   {
    "text": "An investor mostly sees what a company chooses to show. If the company keeps a separate set of numbers for investors, and moves money through companies that look independent, the paperwork can line up.",
@@ -480,8 +591,12 @@
     "type": "shells",
     "magnify": true
    },
+   "broll": [
+    "ep01-efishery/img/b40_0.png",
+    "ep01-efishery/img/b40_1.png"
+   ],
    "vo": "ep01-efishery/vo/b40.mp3",
-   "dur": 15.624
+   "dur": 12.2
   },
   {
    "text": "There was also a simpler reason. The story was easy to believe. A young founder who had farmed catfish himself, a real product, a huge market, and glowing coverage. Nobody wanted to be the investor who missed Indonesia's next big thing.",
@@ -490,8 +605,13 @@
     "prompt": "a collage of torn newspaper clippings and magazine covers pinned on a dark wall, blurred unreadable headlines, a spotlight",
     "move": "drift"
    },
+   "broll": [
+    "ep01-efishery/img/b41_0.png",
+    "ep01-efishery/img/b41_1.png",
+    "ep01-efishery/img/b41_2.png"
+   ],
    "vo": "ep01-efishery/vo/b41.mp3",
-   "dur": 20.808,
+   "dur": 15.125,
    "img": "ep01-efishery/img/b41.png"
   },
   {
@@ -501,7 +621,8 @@
     "text": "WHO?"
    },
    "vo": "ep01-efishery/vo/b42.mp3",
-   "dur": 5.88
+   "dur": 4.175,
+   "broll": []
   },
   {
    "ch": "7. The whistleblower",
@@ -511,8 +632,11 @@
     "prompt": "a dark office corridor at night, one lit computer screen at the end, a silhouette of a person holding a folder walking toward a closed boardroom door",
     "move": "push"
    },
+   "broll": [
+    "ep01-efishery/img/b43_0.png"
+   ],
    "vo": "ep01-efishery/vo/b43.mp3",
-   "dur": 12.024,
+   "dur": 9.675,
    "img": "ep01-efishery/img/b43.png"
   },
   {
@@ -533,8 +657,13 @@
     ],
     "hot": 2
    },
+   "broll": [
+    "ep01-efishery/img/b44_0.png",
+    "ep01-efishery/img/b44_1.png",
+    "ep01-efishery/img/b44_2.png"
+   ],
    "vo": "ep01-efishery/vo/b44.mp3",
-   "dur": 19.368
+   "dur": 14.85
   },
   {
    "text": "Within weeks, the first numbers leaked to the press, and the unicorn started to come apart.",
@@ -544,8 +673,9 @@
     "move": "push"
    },
    "vo": "ep01-efishery/vo/b45.mp3",
-   "dur": 7.344,
-   "img": "ep01-efishery/img/b45.png"
+   "dur": 5.875,
+   "img": "ep01-efishery/img/b45.png",
+   "broll": []
   },
   {
    "ch": "8. The fallout",
@@ -556,8 +686,11 @@
     "cut": 90,
     "label": "ABOUT 90% OF THE WORKFORCE CUT"
    },
+   "broll": [
+    "ep01-efishery/img/b46_0.png"
+   ],
    "vo": "ep01-efishery/vo/b46.mp3",
-   "dur": 12.624
+   "dur": 9.425
   },
   {
    "text": "Before the cuts it had around eighteen hundred employees. A staff union pushed back, and a deputy minister urged the company to stop the layoffs, saying workers should not pay for management's alleged misconduct.",
@@ -566,8 +699,12 @@
     "prompt": "a group of office workers with ID lanyards standing outside a modern office building in Jakarta in the rain, holding cardboard boxes, seen from a distance",
     "move": "pan"
    },
+   "broll": [
+    "ep01-efishery/img/b47_0.png",
+    "ep01-efishery/img/b47_1.png"
+   ],
    "vo": "ep01-efishery/vo/b47.mp3",
-   "dur": 16.728,
+   "dur": 13,
    "img": "ep01-efishery/img/b47.png"
   },
   {
@@ -578,8 +715,12 @@
     "move": "drift",
     "particles": "dust"
    },
+   "broll": [
+    "ep01-efishery/img/b48_0.png",
+    "ep01-efishery/img/b48_1.png"
+   ],
    "vo": "ep01-efishery/vo/b48.mp3",
-   "dur": 16.656,
+   "dur": 12.175,
    "img": "ep01-efishery/img/b48.png"
   },
   {
@@ -590,8 +731,11 @@
     "prefix": "~$",
     "label": "REPORTED INVESTOR LOSSES"
    },
+   "broll": [
+    "ep01-efishery/img/b49_0.png"
+   ],
    "vo": "ep01-efishery/vo/b49.mp3",
-   "dur": 10.248
+   "dur": 8.6
   },
   {
    "ch": "9. His side",
@@ -604,8 +748,12 @@
      "Denied stealing money"
     ]
    },
+   "broll": [
+    "ep01-efishery/img/b50_0.png",
+    "ep01-efishery/img/b50_1.png"
+   ],
    "vo": "ep01-efishery/vo/b50.mp3",
-   "dur": 18.552
+   "dur": 13.875
   },
   {
    "text": "He also suggested that he was not the only founder in Indonesia doing this. That claim caused an uproar, and he offered no proof of it.",
@@ -614,8 +762,11 @@
     "prompt": "Jakarta skyline at night seen through a rain-streaked window, many office towers with lit windows, moody",
     "move": "pan"
    },
+   "broll": [
+    "ep01-efishery/img/b51_0.png"
+   ],
    "vo": "ep01-efishery/vo/b51.mp3",
-   "dur": 11.592,
+   "dur": 8.7,
    "img": "ep01-efishery/img/b51.png"
   },
   {
@@ -626,8 +777,11 @@
     "prompt": "a long dim police station corridor, three figures seen from behind walking between officers, harsh fluorescent light",
     "move": "push"
    },
+   "broll": [
+    "ep01-efishery/img/b52_0.png"
+   ],
    "vo": "ep01-efishery/vo/b52.mp3",
-   "dur": 8.808,
+   "dur": 6.875,
    "img": "ep01-efishery/img/b52.png"
   },
   {
@@ -638,8 +792,11 @@
     "move": "push",
     "label": "BANDUNG DISTRICT COURT"
    },
+   "broll": [
+    "ep01-efishery/img/b53_0.png"
+   ],
    "vo": "ep01-efishery/vo/b53.mp3",
-   "dur": 9.288,
+   "dur": 7.05,
    "img": "ep01-efishery/img/b53.png"
   },
   {
@@ -652,8 +809,13 @@
     "lb": "Losses in the charges",
     "unit": "$M"
    },
+   "broll": [
+    "ep01-efishery/img/b54_0.png",
+    "ep01-efishery/img/b54_1.png",
+    "ep01-efishery/img/b54_2.png"
+   ],
    "vo": "ep01-efishery/vo/b54.mp3",
-   "dur": 22.944
+   "dur": 17.4
   },
   {
    "text": "That's how these cases often go. Proving to a court that someone took money for themselves is more straightforward than putting a price on a lie told to investors.",
@@ -663,8 +825,11 @@
     "move": "drift",
     "particles": "dust"
    },
+   "broll": [
+    "ep01-efishery/img/b55_0.png"
+   ],
    "vo": "ep01-efishery/vo/b55.mp3",
-   "dur": 11.712,
+   "dur": 10.15,
    "img": "ep01-efishery/img/b55.png"
   },
   {
@@ -674,8 +839,11 @@
     "big": "9 YEARS",
     "sub": "Bandung District Court, 29 April 2026"
    },
+   "broll": [
+    "ep01-efishery/img/b56_0.png"
+   ],
    "vo": "ep01-efishery/vo/b56.mp3",
-   "dur": 12.984
+   "dur": 10.95
   },
   {
    "text": "He appealed. On the seventh of July 2026, the Bandung High Court cut his sentence to six years, and raised the fines on him and the two former managers to two billion rupiah each.",
@@ -685,8 +853,12 @@
     "sub": "Bandung High Court, on appeal, 7 July 2026",
     "strike": "9 YEARS"
    },
+   "broll": [
+    "ep01-efishery/img/b57_0.png",
+    "ep01-efishery/img/b57_1.png"
+   ],
    "vo": "ep01-efishery/vo/b57.mp3",
-   "dur": 15.216
+   "dur": 12.45
   },
   {
    "text": "The man who once gave tips on running a profitable start-up had been running one that lost money, while showing investors a profit.",
@@ -696,8 +868,11 @@
     "to": "LOSS-MAKING",
     "label": ""
    },
+   "broll": [
+    "ep01-efishery/img/b58_0.png"
+   ],
    "vo": "ep01-efishery/vo/b58.mp3",
-   "dur": 10.248
+   "dur": 8.125
   },
   {
    "ch": "11. Paper tiger",
@@ -706,7 +881,8 @@
     "type": "tiger"
    },
    "vo": "ep01-efishery/vo/b59.mp3",
-   "dur": 6.912
+   "dur": 5.65,
+   "broll": []
   },
   {
    "text": "The real eFishery existed. Real farmers used real feeders. A company with a hundred and fifty-seven million dollars of sales in nine months would still have been a serious business. The tragedy is how much of the tiger was paper.",
@@ -718,8 +894,12 @@
     "lb": "The real business",
     "unit": "$M"
    },
+   "broll": [
+    "ep01-efishery/img/b60_0.png",
+    "ep01-efishery/img/b60_1.png"
+   ],
    "vo": "ep01-efishery/vo/b60.mp3",
-   "dur": 18.048
+   "dur": 14.625
   },
   {
    "text": "The lesson for investors is old and boring. Count the machines. Visit the ponds. Read the documents nobody wants to read.",
@@ -729,8 +909,11 @@
     "move": "pan",
     "particles": "dust"
    },
+   "broll": [
+    "ep01-efishery/img/b61_0.png"
+   ],
    "vo": "ep01-efishery/vo/b61.mp3",
-   "dur": 10.608,
+   "dur": 8.15,
    "img": "ep01-efishery/img/b61.png"
   },
   {
@@ -745,8 +928,12 @@
      "Jakarta"
     ]
    },
+   "broll": [
+    "ep01-efishery/img/b62_0.png",
+    "ep01-efishery/img/b62_1.png"
+   ],
    "vo": "ep01-efishery/vo/b62.mp3",
-   "dur": 16.44
+   "dur": 11.875
   },
   {
    "text": "The next one starts in Manila, with almost two billion euros that were supposed to be sitting in Philippine banks. Subscribe if you want to see it. This has been Paper Tigers.",
@@ -754,8 +941,12 @@
     "type": "end",
     "next": "The money that was never in Manila"
    },
+   "broll": [
+    "ep01-efishery/img/b63_0.png",
+    "ep01-efishery/img/b63_1.png"
+   ],
    "vo": "ep01-efishery/vo/b63.mp3",
-   "dur": 14.184
+   "dur": 10.625
   }
  ]
 }
