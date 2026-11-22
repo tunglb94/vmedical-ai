@@ -4,6 +4,11 @@ Repo dựng video cho 3 kênh YouTube tiếng Anh, làm 100% tại máy. Trả l
 
 ## Luật bắt buộc
 
+0. **CỔNG KIỂM TRƯỚC KHI RENDER, BẮT BUỘC VỚI MỌI MODEL (Claude, DeepSeek, GPT hay bất kỳ ai):**
+   `python scripts/qa-episode.py <ep>` phải in **ĐẠT** thì mới được render một tập. In **KHÔNG ĐẠT** thì sửa kịch bản hoặc cảnh rồi chạy lại.
+   Không được tắt, sửa ngưỡng hay bỏ qua cổng này để cho qua. Ngưỡng lấy từ số đo thật của đối thủ: `docs/16-mo-xe-video-doi-thu.md` mục 7.
+   Trước khi viết kịch bản một tập, đọc `docs/16-mo-xe-video-doi-thu.md` và `docs/RULES-CHU-DE-KICH-BAN.md`.
+   Trước khi sửa code, hỏi graphify: `graphify query "..."` (graph ở `graphify-out/`). Sửa xong chạy `graphify update .`.
 1. **Mọi thứ liên quan đồ hoạ phải chạy bằng GPU.** CPU vẽ chậm và chất lượng kém. `remotion.config.ts` đặt WebGL dùng `vulkan`, không được bỏ dòng đó. Chi tiết và số đo: `docs/GPU-RENDER.md`.
 2. **Làm video thì đọc case study đúng với kênh trước tiên:**
 
