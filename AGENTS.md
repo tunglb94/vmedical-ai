@@ -1,9 +1,20 @@
 # Hướng dẫn cho mọi AI agent làm việc trong repo này
 
-Repo dựng video cho 3 kênh YouTube tiếng Anh, 100% tại máy. Trả lời người dùng bằng tiếng Việt.
+Repo dựng video cho 3 kênh YouTube tiếng Anh, làm 100% tại máy. Trả lời người dùng bằng tiếng Việt.
 
-1. **Làm video thì đọc `docs/CASE-STUDY.md` trước tiên.** Đó là khuôn chuẩn được chấm 9/10, có đủ luật, kiến trúc và lệnh chạy.
-2. Bối cảnh dự án và quyết định chọn kênh: `docs/00-ket-luan.md`. Chủ đề từng kênh: `data/youtube/board.json`.
-3. Tái dùng code sẵn có: `src/comfyui.ts` (`generateFluxImage`), `src/tts.ts` (`speak`), `src/proc.ts` (ffmpeg), `scripts/cutout.py`. Không viết lại.
-4. Trước khi sinh ảnh hay render: GPU phải rảnh (xem mục 6 trong case study).
-5. Không nói "xong" khi chưa xuất ảnh lưới thành phẩm và tự soát chữ, bố cục, logic truyện. Âm thanh thì nói rõ là chưa nghe được.
+## Luật bắt buộc
+
+1. **Mọi thứ liên quan đồ hoạ phải chạy bằng GPU.** CPU vẽ chậm và chất lượng kém. `remotion.config.ts` đặt WebGL dùng `vulkan`, không được bỏ dòng đó. Chi tiết và số đo: `docs/GPU-RENDER.md`.
+2. **Làm video thì đọc case study đúng với kênh trước tiên:**
+
+| Kênh | Chủ đề mở màn | Case mẫu |
+|---|---|---|
+| 1. Lừa đảo và sụp đổ doanh nghiệp | eFishery, kỳ lân Indonesia dựng doanh thu ảo | `docs/CASE-2-GIAI-THICH.md` (video giải thích, cảnh 3D sống động) |
+| 2. Truyện kinh dị gốc | I'm a Border Guard at a Crossing That Only Opens at Night. We Have Five Rules. | `docs/CASE-1-MAT-CAT-NGANG.md` (một bối cảnh cắt ngang) |
+| 3. Thử và so sánh phần mềm AI | Veo vs Kling vs Seedance cùng một prompt, 10 cảnh: cái nào giữ được nhân vật | `docs/CASE-1-MAT-CAT-NGANG.md` |
+
+3. Tái dùng code sẵn có: `src/comfyui.ts` (`generateFluxImage`), `src/tts.ts` (`speak`), `src/proc.ts` (ffmpeg), `scripts/cutout.py`, `scripts/bench-render.py`. Không viết lại.
+4. Trước khi sinh ảnh hay render, GPU phải rảnh. Tắt worker subvideo và Ollama (xem mục 6 của Case 1).
+5. Không nói "xong" khi chưa xuất ảnh lưới thành phẩm và tự soát chữ, bố cục và logic truyện. Âm thanh thì nói rõ là chưa nghe được.
+
+Bối cảnh dự án: `docs/00-ket-luan.md`. Toàn bộ 60 chủ đề: `data/youtube/board.json`.

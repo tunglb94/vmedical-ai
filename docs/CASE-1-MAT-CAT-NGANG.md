@@ -1,4 +1,6 @@
-# Case study chuẩn: video mẫu "The Night Crossing"
+# Case 1: mặt cắt ngang một bối cảnh ("The Night Crossing")
+
+**Áp dụng cho:** kênh 2 (truyện kinh dị gốc) và kênh 3 (thử và so sánh phần mềm AI).
 
 Video mẫu dài 31 giây, người dùng chấm **9/10** (22/11/2026). Đây là khuôn cho mọi video sau.
 Bất kỳ model nào (Claude, DeepSeek, GPT...) làm video cho repo này phải đọc hết file này trước.
@@ -24,6 +26,7 @@ Nó chép đúng công thức của một video TikTok 2D cắt ngang có 45 ngh
 
 | Luật | Vì sao |
 |---|---|
+| **Mọi thứ đồ hoạ phải vẽ bằng GPU** (`remotion.config.ts` đặt `vulkan`, xem `docs/GPU-RENDER.md`) | CPU vẽ chậm gấp 3 và chất lượng kém hơn |
 | Một bối cảnh chính cho cả video, chỉ thêm và bớt chi tiết | Rẻ, nhất quán, người xem không bị lạc |
 | Không có quãng nào quá 3 giây mà màn hình không có thay đổi mới | Video mẫu thay đổi mỗi 2 đến 3 giây. Bản này còn quãng 4 đến 6 giây, là điểm trừ |
 | Mọi chuyển động phải tính từ `useCurrentFrame()` | Remotion render từng khung, không dùng `setTimeout` hay CSS animation |
@@ -113,48 +116,3 @@ GPU 16 GB dùng chung với dự án subvideo và Ollama. Trước khi sinh ản
 3. Phụ đề chia theo số ký tự, chưa khớp đúng từng từ đang đọc. Muốn khớp thì dùng mốc từng từ từ nhận dạng giọng nói.
 4. Giọng TikTok `en_us_006` có thể nghe máy móc với truyện kinh dị. Chưa thử giọng khác.
 5. Thẻ kết đã bỏ ký tự "↓" vì font Arial Black không có. Muốn có mũi tên thì vẽ bằng SVG.
-
-## 8. Dạng thứ hai: video giải thích (bài thử 22/11/2026)
-
-Lấy mẫu từ video quảng cáo FishMap của MarineConnect (3 phút). Mã: `remotion/Explainer.tsx`, ảnh: `scripts/gen-explainer.ts`.
-Thành phẩm thử: `out/explainer-test.mp4`, 15 giây, render mất 25 giây.
-
-- **Cảnh ảnh thật + chú thích động:** Flux sinh ảnh nhìn từ trên xuống (prompt có `aerial top-down drone photo ... realistic`).
-  Đường dòng chảy là `<path pathLength={1}>` vẽ dần bằng `strokeDashoffset` từ 1 về 0. Vạch chạy dọc đường là `strokeDasharray="0.03 0.09"`
-  với offset giảm theo frame. Nhãn bật ra bằng spring. Phải xem ảnh trước để lấy toạ độ vật chính (biến `RX`, `RY`).
-- **Khối nước 3D cắt ngang:** `BoxGeometry` dùng mảng 6 vật liệu, **nắp trên (vị trí 2) để ẩn**. Nếu không ẩn, nắp sẽ che mặt nước lõm.
-  Thành hộp tô gradient theo độ sâu bằng shader. Mặt nước là `PlaneGeometry` 160x160 ô, lõm theo `exp(-r²)`, vân xoáy là
-  `sin(góc*3 + r*5 - t)`. Mũi tên là `TubeGeometry` cong cộng một hình nón, cả cụm quay theo thời gian.
-- Dạng này tốn công hơn dạng một bối cảnh: mỗi ý cần một cảnh riêng. Hợp với kênh 1 và kênh 3.
-
-### 8.1 Bản 2: làm cho nước "sống" (người dùng chê bản 1 còn phẳng như 2D)
-
-Bản 1 chỉ có lớp chú thích chuyển động trên ảnh tĩnh. Thứ làm video tham chiếu sống động là **bản thân nước chuyển động**:
-
-- **Ảnh sông chạy qua shader dòng chảy** (`riverFrag` trong `Explainer.tsx`). Vận tốc lấy theo công thức dòng chảy quanh vật tròn,
-  ảnh được lấy mẫu lệch theo vận tốc với hai pha đan nhau (kỹ thuật flow map), thêm gợn sáng tối và ánh lấp lánh bằng fbm.
-  Chỉ áp lên điểm ảnh màu nước (`g - r` lớn) và bọt quanh đá, đá và bờ giữ nguyên.
-- **Vật sống trong nước:** cá SVG quẫy đuôi trong vùng nước êm, vệt mũi tên chạy xuôi dòng.
-- **Khối nước:** mặt trên có pháp tuyến tính từ nhiễu nên có phản sáng và gợn. Thành khối có vân ánh sáng (caustics) ở lớp trên,
-  tia sáng, đường ranh tầng nước lượn sóng, hạt trôi lên (minh hoạ nước lạnh trồi lên).
-- **Bẫy đã gặp:** `ThreeCanvas` chỉ vẽ khi đổi khung. Texture tải xong muộn thì khung đó ra đen. Cách sửa: khi texture sẵn sàng thì gọi
-  `gl.render(scene, camera)` rồi mới `continueRender` (xem `RiverPlane`).
-- Ánh lấp lánh dùng `vn()` ngưỡng cao sẽ ra ô vuông thô, phải dùng `fbm()`.
-- Render 15 giây mất 62 giây (gấp hơn 2 lần bản 1 vì shader).
-
-## 9. Đo tài nguyên render (22/11/2026, `scripts/bench-render.py`)
-
-RTX 5060 Ti 16 GB, 4 luồng song song. "Giây/giây video" là số giây render cho mỗi giây thành phẩm.
-
-| Clip | Dài | Render | Giây/giây video | CPU tb / đỉnh | RAM đỉnh | VRAM thêm |
-|---|---|---|---|---|---|---|
-| Crossing (2D, SVG) | 31 s | 32 s | 1,05 | 55 / 78 % | 2,3 GB | 0,3 GB |
-| Explainer bản 1 (ảnh + 3D phẳng), WebGL bằng CPU | 15 s | 27 s | 1,82 | 65 / 92 % | 2,9 GB | 0,1 GB |
-| Explainer bản 2 (shader nước), WebGL bằng CPU | 15 s | 64 s | 4,24 | 81 / 100 % | 2,8 GB | 0,1 GB |
-| Explainer bản 2, `--gl=angle` | 15 s | 24 s | 1,57 | 55 / 79 % | 2,4 GB | 1,1 GB |
-| Explainer bản 2, `--gl=vulkan` | 15 s | 21 s | 1,42 | 52 / 85 % | 2,2 GB | 0,9 GB |
-
-Kết luận:
-- Chrome mặc định vẽ WebGL bằng CPU (SwiftShader). Đó là lý do bản 2 chậm. **`remotion.config.ts` giờ đặt `vulkan`**, nhanh gấp 3.
-- Dù đã dùng GPU, card chỉ bận khoảng 5 %. Điểm nghẽn còn lại là CPU (chụp khung và mã hoá). Vì vậy 3D nặng hơn (ánh sáng, bóng đổ, hậu kỳ) gần như không làm chậm thêm, cho tới khi GPU thật sự bận.
-- Ước tính video 10 phút: kiểu Crossing khoảng 11 phút render, kiểu Explainer bản 2 khoảng 14 phút (trước khi bật GPU là 42 phút).
