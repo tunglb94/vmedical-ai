@@ -1,0 +1,9 @@
+# Dữ liệu/tài sản, không phải code: bỏ khỏi graph cho query gọn
+assets/
+episodes/
+out/
+data/
+.venv*/
+tsconfig*.json
+package-lock.json
+*.log
