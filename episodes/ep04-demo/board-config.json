@@ -1,0 +1,1 @@
+{"gap": 0.15, "music": "music.mp3", "map": "map-ea.json", "maps": {"ea": "map-ea.json"}, "colors": {"sea": "#93dcef", "JPN": "#f6a4a0", "CHN": "#f3d98b", "TWN": "#f3d98b", "KOR": "#bfe0a0", "PRK": "#bfe0a0", "RUS": "#cdbdea", "MNG": "#ecc6a2", "USA": "#c7d9f2", "land": "#efe6cf"}, "poster": {"codes": ["KOR", "PRK"], "label": "KOREA", "view": [121.5, 43.5, 13, 30.5]}}

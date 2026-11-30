@@ -1,0 +1,657 @@
+[
+ {
+  "beat": 0,
+  "img": "bobahand",
+  "move": [
+   [
+    0.5,
+    0.6,
+    1.04
+   ],
+   [
+    0.5,
+    0.55,
+    1.14
+   ]
+  ],
+  "headline": "MỖI NGÀY MỘT LY"
+ },
+ {
+  "beat": 2,
+  "stat": {
+   "value": 25,
+   "unit": "%",
+   "line": "nguy cơ tiểu đường type 2 cao hơn · gộp nhiều nghiên cứu"
+  }
+ },
+ {
+  "beat": 3,
+  "stat": {
+   "value": 24,
+   "unit": "%",
+   "line": "nguy cơ tử vong vì tim mạch cao hơn (từ 2 ly/ngày)"
+  }
+ },
+ {
+  "beat": 4,
+  "img": "bobahand",
+  "move": [
+   [
+    0.5,
+    0.55,
+    1.2
+   ],
+   [
+    0.45,
+    0.5,
+    1.5
+   ]
+  ],
+  "tag": {
+   "text": "Gộp từ hơn 1 triệu người"
+  }
+ },
+ {
+  "beat": 5,
+  "img": "mirror",
+  "move": [
+   [
+    0.55,
+    0.45,
+    1.05
+   ],
+   [
+    0.62,
+    0.4,
+    1.3
+   ]
+  ]
+ },
+ {
+  "beat": 7,
+  "img": "mirror",
+  "move": [
+   [
+    0.62,
+    0.4,
+    1.3
+   ],
+   [
+    0.66,
+    0.38,
+    1.55
+   ]
+  ],
+  "tag": {
+   "text": "Cái giá bạn thấy sớm nhất",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 8,
+  "mascot": true
+ },
+ {
+  "beat": 9,
+  "promise": [
+   {
+    "text": "Vì sao đường làm da già nhanh",
+    "at": 0.2,
+    "icon": "circle-help"
+   },
+   {
+    "text": "Vì sao nó gây mụn",
+    "at": 1.4,
+    "icon": "sun"
+   }
+  ]
+ },
+ {
+  "beat": 10,
+  "img": "rating",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.5,
+    0.45,
+    1.15
+   ]
+  ],
+  "headline": "NGƯỜI LẠ CHẤM ẢNH"
+ },
+ {
+  "beat": 11,
+  "img": "rating",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.15
+   ],
+   [
+    0.4,
+    0.42,
+    1.45
+   ]
+  ]
+ },
+ {
+  "beat": 12,
+  "img": "rating",
+  "move": [
+   [
+    0.6,
+    0.42,
+    1.3
+   ],
+   [
+    0.62,
+    0.42,
+    1.55
+   ]
+  ],
+  "tag": {
+   "text": "Khẩu phần vẫn dính tới điểm số",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 13,
+  "img": "mirror",
+  "move": [
+   [
+    0.6,
+    0.4,
+    1.2
+   ],
+   [
+    0.62,
+    0.4,
+    1.45
+   ]
+  ],
+  "tag": {
+   "text": "Khuôn mặt bạn khai hết"
+  }
+ },
+ {
+  "beat": 14,
+  "img": "skinsprings",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.5,
+    0.5,
+    1.2
+   ]
+  ],
+  "headline": "LÒ XO COLLAGEN"
+ },
+ {
+  "beat": 16,
+  "img": "glue",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.05
+   ],
+   [
+    0.5,
+    0.5,
+    1.3
+   ]
+  ]
+ },
+ {
+  "beat": 17,
+  "img": "glue",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.3
+   ],
+   [
+    0.52,
+    0.55,
+    1.65
+   ]
+  ],
+  "tag": {
+   "text": "Đường hoá: keo hàn lò xo",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 18,
+  "img": "stucksprings",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.5,
+    0.5,
+    1.25
+   ]
+  ]
+ },
+ {
+  "beat": 20,
+  "img": "stucksprings",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.25
+   ],
+   [
+    0.5,
+    0.52,
+    1.55
+   ]
+  ],
+  "tag": {
+   "icon": "clock",
+   "text": "Cơ thể phân huỷ chậm hơn hẳn",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 21,
+  "img": "jawline",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.1
+   ],
+   [
+    0.5,
+    0.45,
+    1.3
+   ]
+  ],
+  "tag": {
+   "text": "Mặt bạn giữ lại rất lâu",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 22,
+  "img": "oilgland",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.05
+   ],
+   [
+    0.5,
+    0.45,
+    1.15
+   ]
+  ],
+  "headline": "CÒN MỤN THÌ SAO?"
+ },
+ {
+  "beat": 23,
+  "img": "oilgland",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.15
+   ],
+   [
+    0.5,
+    0.5,
+    1.4
+   ]
+  ],
+  "tag": {
+   "text": "Tuyến dầu tăng ca"
+  },
+  "at": 0.5
+ },
+ {
+  "beat": 24,
+  "img": "oilgland",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.4
+   ],
+   [
+    0.55,
+    0.35,
+    1.7
+   ]
+  ],
+  "tag": {
+   "text": "Lỗ chân lông bít lại",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 25,
+  "bars": {
+   "unit": "",
+   "title": "Số tổn thương mụn giảm sau 12 tuần",
+   "items": [
+    {
+     "label": "Ăn như cũ",
+     "value": 12,
+     "color": "#8FA6B8",
+     "at": 1.8
+    }
+   ]
+  }
+ },
+ {
+  "beat": 27,
+  "bars": {
+   "unit": "",
+   "title": "Số tổn thương mụn giảm sau 12 tuần",
+   "items": [
+    {
+     "label": "Ăn như cũ",
+     "value": 12,
+     "color": "#8FA6B8",
+     "at": -9
+    },
+    {
+     "label": "Ít đường huyết",
+     "value": 23.5,
+     "color": "#C8203A",
+     "at": 0.2
+    }
+   ]
+  }
+ },
+ {
+  "beat": 28,
+  "img": "jawline",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.1
+   ],
+   [
+    0.5,
+    0.42,
+    1.3
+   ]
+  ],
+  "tag": {
+   "icon": "check",
+   "text": "Gần gấp đôi, chỉ nhờ đổi bữa ăn"
+  }
+ },
+ {
+  "beat": 30,
+  "img": "halfsugar",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.5,
+    0.5,
+    1.2
+   ]
+  ],
+  "headline": "NỬA ĐƯỜNG CÓ CỨU ĐƯỢC BẠN?"
+ },
+ {
+  "beat": 31,
+  "img": "halfsugar",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.2
+   ],
+   [
+    0.5,
+    0.55,
+    1.5
+   ]
+  ]
+ },
+ {
+  "beat": 31,
+  "at": 0.5,
+  "stat": {
+   "value": 6,
+   "unit": "/10",
+   "line": "ly ghi \"nửa đường\" vẫn vượt mức đường WHO khuyên cho cả ngày"
+  }
+ },
+ {
+  "beat": 32,
+  "img": "halfsugar",
+  "move": [
+   [
+    0.5,
+    0.42,
+    1.3
+   ],
+   [
+    0.5,
+    0.42,
+    1.55
+   ]
+  ],
+  "tag": {
+   "text": "Nhãn không làm ly nước bớt ngọt",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 33,
+  "mascot": true
+ },
+ {
+  "beat": 36,
+  "img": "nosugar",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.45,
+    0.5,
+    1.25
+   ]
+  ],
+  "tag": {
+   "icon": "check",
+   "text": "Gọi không đường, nhạt thì tự thêm"
+  }
+ },
+ {
+  "beat": 37,
+  "img": "bobahand",
+  "move": [
+   [
+    0.5,
+    0.6,
+    1.1
+   ],
+   [
+    0.5,
+    0.7,
+    1.45
+   ]
+  ],
+  "strike": [
+   {
+    "text": "Topping ngọt",
+    "at": 0.8
+   }
+  ]
+ },
+ {
+  "beat": 38,
+  "img": "nosugar",
+  "move": [
+   [
+    0.45,
+    0.5,
+    1.25
+   ],
+   [
+    0.5,
+    0.45,
+    1.45
+   ]
+  ],
+  "tag": {
+   "icon": "clock",
+   "text": "Mỗi tuần một ly"
+  }
+ },
+ {
+  "beat": 39,
+  "img": "jawline",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.05
+   ],
+   [
+    0.5,
+    0.42,
+    1.25
+   ]
+  ],
+  "tag": {
+   "icon": "check",
+   "text": "12 tuần đã thấy đổi"
+  }
+ },
+ {
+  "beat": 40,
+  "img": "stucksprings",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.2
+   ],
+   [
+    0.5,
+    0.5,
+    1.45
+   ]
+  ],
+  "tag": {
+   "text": "Chỗ đã hàn thì không gỡ lại được",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 41,
+  "img": "nosugar",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.1
+   ],
+   [
+    0.5,
+    0.45,
+    1.3
+   ]
+  ],
+  "tag": {
+   "icon": "check",
+   "text": "Bắt đầu sớm, giữ được nhiều"
+  }
+ },
+ {
+  "beat": 42,
+  "img": "doctorultra",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.05
+   ],
+   [
+    0.5,
+    0.45,
+    1.25
+   ]
+  ],
+  "headline": "KHI NÀO ĐI KHÁM?"
+ },
+ {
+  "beat": 43,
+  "img": "doctorultra",
+  "move": [
+   [
+    0.45,
+    0.45,
+    1.25
+   ],
+   [
+    0.5,
+    0.45,
+    1.45
+   ]
+  ],
+  "tag": {
+   "text": "Đừng tự mua thuốc theo mạng",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 44,
+  "promise": [
+   {
+    "text": "0 đến 1 ly",
+    "at": 0.1,
+    "icon": "check"
+   },
+   {
+    "text": "2 đến 4 ly",
+    "at": 0.6,
+    "icon": "circle-help"
+   },
+   {
+    "text": "Gần như mỗi ngày",
+    "at": 1.1,
+    "icon": "x"
+   }
+  ]
+ },
+ {
+  "beat": 46,
+  "disclaimer": true
+ },
+ {
+  "beat": 47,
+  "mascot": true
+ }
+]

@@ -1,0 +1,1348 @@
+{
+ "title": "Vì sao ánh nắng làm da bạn già nhanh | V Medical",
+ "profile": "vmed",
+ "lang": "vi",
+ "voice_vn": "Ngọc Huyền",
+ "speed": 1.15,
+ "temp": 0.9,
+ "aspect": "9:16",
+ "disclaimer": true,
+ "mascot": "rose",
+ "script": "docs/scripts/vmed-nang-lao-hoa-da.md",
+ "sources": "docs/scripts/vmed-nang-lao-hoa-da.md",
+ "beats": [
+  {
+   "text": "Dừng lại một giây.",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1.0,
+   "seg": 1,
+   "ch": "Mở đầu",
+   "visual": "Góc nhìn người xem bên cửa sổ, nắng xiên qua kính (`window`). Chữ to: \"GẦN BẠN CÓ CỬA SỔ KHÔNG?\". Rose `peek`.",
+   "pose": "peek",
+   "hook": true,
+   "source": "S4: Gordon JRS, Brieva JC, N Engl J Med 2012, PMID 22512500; S7: Maverakis E. và cs., J Autoimmun 2010, PMID 20018479",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Gordon JRS, Brieva JC, N Engl J Med 2012, PMID 22512500 · Maverakis E. và cs., J Autoimmun 2010, PMID 20018479"
+    }
+   ]
+  },
+  {
+   "text": "Gần bạn có cửa sổ không?",
+   "pause": 0.06
+  },
+  {
+   "text": "Nắng có rọi qua tấm kính đó không?",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Nếu có, thì nửa mặt phía ấy đang già nhanh hơn nửa kia.",
+   "pause": 0.16,
+   "pitch": -1.0,
+   "speed": 0.9
+  },
+  {
+   "text": "Mà bạn có thấy nóng đâu.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "seg": 2,
+   "visual": "Gạch \"Nóng / Đỏ / Rát\" trên gương mặt cô gái (`woman`), rồi xe tải (`road`, `truck`), cabin đếm 28 năm (`cabin`), rồi chân dung chia đôi (`face`). Rose `cry`.",
+   "pose": "cry",
+   "source": "S4: Gordon JRS, Brieva JC, N Engl J Med 2012, PMID 22512500",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Gordon JRS, Brieva JC, N Engl J Med 2012, PMID 22512500"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Không đỏ, không rát.",
+   "pause": 0.06
+  },
+  {
+   "text": "Nó cứ lặng lẽ vậy, mỗi ngày.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Lặng tới mức này nè: có ông tài xế giao hàng, hai mươi tám năm ngồi cạnh cửa kính.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Nửa mặt phía cửa sổ già hơn hẳn nửa kia.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Sao lại ra nông nỗi đó?",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 3,
+   "visual": "Rose `sparkle` ra giữa khung, rồi số lớn \"80%\" kèm dòng \"nghiên cứu trên 298 phụ nữ da trắng\".",
+   "pose": "sparkle",
+   "source": "S1: Flament F. và cs., Clin Cosmet Investig Dermatol 2013, PMID 24101874",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Flament F. và cs., Clin Cosmet Investig Dermatol 2013, PMID 24101874"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "sub": "Mình là Rose của V Medical."
+  },
+  {
+   "text": "Hai phút tới mình kể bạn nghe thứ gì lọt qua tấm kính ấy.",
+   "pause": 0.06
+  },
+  {
+   "text": "Mà nói trước cho sợ: khoảng tám mươi phần trăm dấu hiệu lão hoá trên mặt là do nắng.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Nắng mang theo hai loại tia bạn không nhìn thấy.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 4,
+   "ch": "Tia A và tia B",
+   "visual": "Tấm kính dựng đứng (`glassab`): tia cam đập vào kính bật ra. Thẻ \"B = Burn: bỏng\". Rose `megaphone`.",
+   "pose": "megaphone",
+   "minihook": true,
+   "source": "S7: Maverakis E. và cs., J Autoimmun 2010, PMID 20018479",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Maverakis E. và cs., J Autoimmun 2010, PMID 20018479"
+    }
+   ]
+  },
+  {
+   "text": "Tia B, B là Bơn, làm bỏng.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Nó làm bạn cháy nắng, rát đỏ.",
+   "pause": 0.06
+  },
+  {
+   "text": "Mà tấm kính chặn gần hết nó rồi.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Còn tia A, A là Ây-dinh, làm già.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 5,
+   "visual": "Tia tím xuyên qua kính chạm má cô gái. Thẻ \"A = Aging: già\". Số \"95%\". Rose `skeptical`.",
+   "pose": "skeptical",
+   "source": "S7: Maverakis E. và cs., J Autoimmun 2010, PMID 20018479",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Maverakis E. và cs., J Autoimmun 2010, PMID 20018479"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Tia này chả nóng, chả rát.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Nó xuyên thẳng qua kính.",
+   "pause": 0.06
+  },
+  {
+   "text": "Bạn chẳng biết mình đang bị chiếu.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Mà nó chiếm tới chín mươi lăm phần trăm tia cực tím chạm mặt đất.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Tia A làm gì mà ghê vậy?",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 6,
+   "ch": "Lò xo collagen",
+   "visual": "Nệm bổ đôi thấy lò xo (`mattress`), rồi khối da có lò xo bên trong (`skinsprings`). Nhãn \"Lò xo = collagen\". Rose `arms-crossed`.",
+   "pose": "arms-crossed",
+   "minihook": true,
+   "source": "S9: Fisher GJ. và cs., N Engl J Med 1997, DOI 10.1056/NEJM199711133372003",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Fisher GJ. và cs., N Engl J Med 1997, DOI 10.1056/NEJM199711133372003"
+    }
+   ]
+  },
+  {
+   "text": "Cứ hình dung da bạn là một chiếc nệm.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Lớp vải bọc ở trên.",
+   "pause": 0.06
+  },
+  {
+   "text": "Bên trong là vô số lò xo, chính là cô la gien.",
+   "pause": 0.16,
+   "pitch": -1.0,
+   "sub": "Bên trong là vô số lò xo, chính là collagen."
+  },
+  {
+   "text": "Lò xo đó mới là thứ tia A nhắm tới.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 7,
+   "visual": "Mặt cắt da (`skin`) với `depth`: mũi tên B dừng lớp trên, mũi tên A cắm sâu.",
+   "source": "S7: Maverakis E. và cs., J Autoimmun 2010, PMID 20018479",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Maverakis E. và cs., J Autoimmun 2010, PMID 20018479"
+    }
+   ]
+  },
+  {
+   "text": "Tia B dừng lại ở lớp vải, còn tia A chui xuống tận nơi.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Thế nên nó mới là thủ phạm của nếp nhăn.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Xuống tới đó, nó khiến da tự sinh ra những chiếc kéo tí hon.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "seg": 8,
+   "visual": "Kéo tí hon cắt lò xo (`springcut`). Đồng hồ \"vài giờ\". Rose `skeptical`.",
+   "pose": "skeptical",
+   "source": "S5: Fisher GJ. và cs., Nature 1996, DOI 10.1038/379335a0; S9: Fisher GJ. và cs., N Engl J Med 1997, DOI 10.1056/NEJM199711133372003",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Fisher GJ. và cs., Nature 1996, DOI 10.1038/379335a0 · Fisher GJ. và cs., N Engl J Med 1997, DOI 10.1056/NEJM199711133372003"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Kéo đó cắt đứt lò xo.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Mà chỉ vài giờ sau một lần phơi nắng là kéo đã nhiều lên rồi.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Lò xo đứt, mà lò xo mới làm ra thì chậm.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 9,
+   "visual": "Nệm lún, lò xo gãy (`sagging`); rồi chân dung nửa mặt chùng (`face`). Rose `cry`.",
+   "pose": "cry",
+   "source": "S9: Fisher GJ. và cs., N Engl J Med 1997, DOI 10.1056/NEJM199711133372003",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Fisher GJ. và cs., N Engl J Med 1997, DOI 10.1056/NEJM199711133372003"
+    }
+   ]
+  },
+  {
+   "text": "Thế là nệm lún.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Nệm cũ có hỏng trong một đêm đâu.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Nó lún dần, năm này qua năm khác.",
+   "pause": 0.16
+  },
+  {
+   "text": "Đến đây chắc bạn nghĩ: vào nhà là xong chứ gì.",
+   "pause": 0.06,
+   "speed": 1.08,
+   "seg": 10,
+   "ch": "Vào nhà là xong?",
+   "visual": "Phòng tối (`night`), đồng hồ chạy 0 tới 3 giờ; rồi than hồng âm ỉ (`embers`). Chữ: \"3 GIỜ SAU KHI HẾT NẮNG\". Rose `cry`.",
+   "pose": "cry",
+   "minihook": true,
+   "source": "S3: Premi S. và cs., Science 2015, PMID 25700512",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Premi S. và cs., Science 2015, PMID 25700512"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "[thở dài] Có một phát hiện làm mình rợn.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "speed": 0.9,
+   "sub": "Có một phát hiện làm mình rợn."
+  },
+  {
+   "text": "Trong thí nghiệm, da vẫn hỏng thêm ít nhất ba tiếng sau khi đã tắt nắng.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Như than hồng ấy.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Tắt lửa rồi vẫn âm ỉ.",
+   "pause": 0.16
+  },
+  {
+   "text": "Giờ bạn hiểu ông tài xế rồi đó.",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 11,
+   "visual": "Cabin (`cabin`), chân dung chia đôi (`face`), rồi quay về góc nhìn bàn cạnh cửa sổ (`window`). Chữ: \"CÓ THỂ LÀ BẠN\".",
+   "source": "S4: Gordon JRS, Brieva JC, N Engl J Med 2012, PMID 22512500; S7: Maverakis E. và cs., J Autoimmun 2010, PMID 20018479",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Gordon JRS, Brieva JC, N Engl J Med 2012, PMID 22512500 · Maverakis E. và cs., J Autoimmun 2010, PMID 20018479"
+    }
+   ]
+  },
+  {
+   "text": "Hai mươi tám năm, tia A lọt qua kính, ngày nào cũng cắt lò xo đúng nửa mặt ấy.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Mà bàn làm việc của bạn, kê sát cửa sổ không?",
+   "pause": 0.16,
+   "pitch": -1.0,
+   "speed": 0.9
+  },
+  {
+   "text": "[cười] Tin tốt là chặn được!",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "sub": "Tin tốt là chặn được!",
+   "seg": 12,
+   "ch": "Chặn được",
+   "visual": "Nhóm thử nghiệm (`trial`), rồi hai cột lão hoá, nhãn \"−24%\". Rose `celebrate`.",
+   "pose": "celebrate",
+   "source": "S2: Hughes MCB, Williams GM, Baker P, Green AC, Ann Intern Med 2013, PMID 23732711",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Hughes MCB, Williams GM, Baker P, Green AC, Ann Intern Med 2013, PMID 23732711"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Chặn thật chứ không phải nói suông đâu.",
+   "pause": 0.06,
+   "speed": 1.08
+  },
+  {
+   "text": "Bên Úc người ta theo dõi hơn chín trăm người suốt bốn năm rưỡi.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Nhóm bôi kem chống nắng mỗi sáng gần như không già thêm.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "So với nhóm thỉnh thoảng mới bôi, da họ lão hoá ít hơn một phần tư.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Một phần tư, chỉ nhờ một tuýp kem.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 13,
+   "ch": "Làm gì từ sáng mai",
+   "visual": "Tuýp kem chống nắng (`sunscreen`) cạnh bàn chải; rồi cửa sổ. 2 dấu tick. Rose `thumbs-up`.",
+   "pose": "thumbs-up",
+   "source": "S2: Hughes MCB, Williams GM, Baker P, Green AC, Ann Intern Med 2013, PMID 23732711; S4: Gordon JRS, Brieva JC, N Engl J Med 2012, PMID 22512500",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Hughes MCB, Williams GM, Baker P, Green AC, Ann Intern Med 2013, PMID 23732711 · Gordon JRS, Brieva JC, N Engl J Med 2012, PMID 22512500"
+    }
+   ]
+  },
+  {
+   "text": "Nên từ sáng mai nhé.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Chọn kem ghi phổ rộng, vì chữ đó nghĩa là chặn được cả tia A.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Bôi mỗi sáng như đánh răng, kể cả hôm bạn chỉ ngồi cạnh cửa kính.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Thấy đốm nâu mới mọc, đổi màu, đổi hình, hay chảy máu thì đi khám da liễu.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 14,
+   "visual": "Bác sĩ da liễu soi da (`doctor`), rồi 3 nút \"Cạnh cửa sổ / Giữa phòng / Không có cửa sổ\". Rose `magnifier` chuyển `peace`.",
+   "pose": "magnifier"
+  },
+  {
+   "text": "Còn bàn làm việc của bạn, kê ở đâu?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1.0
+  },
+  {
+   "text": "Gõ xuống cho Rô dơ!",
+   "pause": 0.16,
+   "sub": "Gõ xuống cho Rose!"
+  },
+  {
+   "text": "Nội dung này mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.",
+   "pause": 0.06,
+   "seg": 15,
+   "visual": "Thẻ disclaimer, thẻ kết. Rose `peace`.",
+   "pose": "peace"
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ, hẹn bạn ở tập sau.",
+   "pause": 0.16,
+   "sub": "Mình là Rose của V Medical, hẹn bạn ở tập sau."
+  }
+ ],
+ "scenes": [
+  {
+   "beat": 0,
+   "img": "window",
+   "move": [
+    [
+     0.5,
+     0.62,
+     1.04
+    ],
+    [
+     0.35,
+     0.5,
+     1.14
+    ]
+   ],
+   "rays": true,
+   "headline": "GẦN BẠN\nCÓ CỬA SỔ KHÔNG?"
+  },
+  {
+   "beat": 2,
+   "img": "window",
+   "move": [
+    [
+     0.35,
+     0.5,
+     1.2
+    ],
+    [
+     0.25,
+     0.45,
+     1.5
+    ]
+   ],
+   "rays": true
+  },
+  {
+   "beat": 3,
+   "img": "woman",
+   "move": [
+    [
+     0.55,
+     0.4,
+     1.05
+    ],
+    [
+     0.62,
+     0.38,
+     1.35
+    ]
+   ],
+   "flip": true,
+   "rays": true,
+   "tag": {
+    "text": "Nửa mặt phía cửa sổ",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 4,
+   "img": "woman",
+   "move": [
+    [
+     0.55,
+     0.4,
+     1.1
+    ],
+    [
+     0.55,
+     0.4,
+     1.18
+    ]
+   ],
+   "flip": true,
+   "strike": [
+    {
+     "text": "Nóng",
+     "at": 0.35
+    },
+    {
+     "text": "Đỏ",
+     "at": 1.2
+    },
+    {
+     "text": "Rát",
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "img": "woman",
+   "move": [
+    [
+     0.62,
+     0.38,
+     1.3
+    ],
+    [
+     0.66,
+     0.36,
+     1.6
+    ]
+   ],
+   "flip": true,
+   "rays": true,
+   "tag": {
+    "icon": "clock",
+    "text": "Mỗi ngày"
+   }
+  },
+  {
+   "beat": 7,
+   "road": "road",
+   "truck": "truck",
+   "headline": "28 NĂM BÊN CỬA KÍNH"
+  },
+  {
+   "beat": 7,
+   "img": "cabin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.6,
+     0.45,
+     1.25
+    ]
+   ],
+   "flip": true,
+   "rays": true,
+   "counter": {
+    "to": 28,
+    "unit": "năm"
+   },
+   "at": 0.45
+  },
+  {
+   "beat": 8,
+   "img": "face",
+   "move": [
+    [
+     0.5,
+     0.42,
+     1.08
+    ],
+    [
+     0.68,
+     0.42,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Nửa phía cửa sổ",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 9,
+   "img": "face",
+   "move": [
+    [
+     0.68,
+     0.42,
+     1.5
+    ],
+    [
+     0.5,
+     0.42,
+     1.2
+    ]
+   ],
+   "tag": {
+    "icon": "circle-help",
+    "text": "Sao lại thế?"
+   }
+  },
+  {
+   "beat": 10,
+   "mascot": true
+  },
+  {
+   "beat": 11,
+   "promise": [
+    {
+     "text": "Thứ gì lọt qua tấm kính",
+     "at": 0.3,
+     "icon": "sun"
+    },
+    {
+     "text": "Nó làm gì với da bạn",
+     "at": 1.5,
+     "icon": "circle-help"
+    }
+   ]
+  },
+  {
+   "beat": 12,
+   "stat": {
+    "value": 80,
+    "unit": "%",
+    "line": "dấu hiệu lão hoá trên mặt là do nắng · 298 phụ nữ da trắng"
+   }
+  },
+  {
+   "beat": 13,
+   "img": "glassab",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "headline": "HAI LOẠI TIA"
+  },
+  {
+   "beat": 14,
+   "img": "glassab",
+   "move": [
+    [
+     0.35,
+     0.45,
+     1.25
+    ],
+    [
+     0.3,
+     0.45,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "B = Burn: làm bỏng",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 16,
+   "img": "glassab",
+   "move": [
+    [
+     0.3,
+     0.45,
+     1.5
+    ],
+    [
+     0.4,
+     0.5,
+     1.3
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "Kính chặn gần hết tia B"
+   }
+  },
+  {
+   "beat": 17,
+   "img": "glassab",
+   "move": [
+    [
+     0.6,
+     0.45,
+     1.3
+    ],
+    [
+     0.68,
+     0.42,
+     1.6
+    ]
+   ],
+   "tag": {
+    "text": "A = Aging: làm già",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 19,
+   "img": "glassab",
+   "move": [
+    [
+     0.68,
+     0.42,
+     1.6
+    ],
+    [
+     0.72,
+     0.4,
+     1.85
+    ]
+   ],
+   "tag": {
+    "text": "Xuyên thẳng qua kính",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 21,
+   "donut": [
+    {
+     "label": "tia A",
+     "value": 95,
+     "color": "#8E5BD0"
+    },
+    {
+     "label": "tia B",
+     "value": 5,
+     "color": "#6B3FA0"
+    }
+   ]
+  },
+  {
+   "beat": 22,
+   "img": "mattress",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.45,
+     0.55,
+     1.3
+    ]
+   ],
+   "headline": "DA BẠN LÀ MỘT CHIẾC NỆM"
+  },
+  {
+   "beat": 24,
+   "img": "mattress",
+   "move": [
+    [
+     0.45,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.15
+    ]
+   ],
+   "tag": {
+    "text": "Lớp vải bọc ở trên"
+   }
+  },
+  {
+   "beat": 25,
+   "img": "skinsprings",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.55,
+     1.4
+    ]
+   ],
+   "tag": {
+    "text": "Lò xo = collagen"
+   }
+  },
+  {
+   "beat": 26,
+   "img": "skinsprings",
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.15
+    ]
+   ],
+   "tag": {
+    "text": "Tia A nhắm vào đây",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 27,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "depth": true,
+   "depthArrows": [
+    {
+     "label": "tia B",
+     "len": 250,
+     "at": 0.15,
+     "color": "#E0893C"
+    },
+    {
+     "label": "tia A",
+     "len": 620,
+     "at": 0.9,
+     "color": "#8E5BD0"
+    }
+   ]
+  },
+  {
+   "beat": 28,
+   "img": "face",
+   "move": [
+    [
+     0.6,
+     0.42,
+     1.25
+    ],
+    [
+     0.68,
+     0.42,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Thủ phạm của nếp nhăn",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 29,
+   "img": "springcut",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "headline": "KÉO TÍ HON"
+  },
+  {
+   "beat": 30,
+   "img": "springcut",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     0.55,
+     0.5,
+     1.55
+    ]
+   ]
+  },
+  {
+   "beat": 31,
+   "img": "springcut",
+   "move": [
+    [
+     0.45,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.7
+    ]
+   ],
+   "tag": {
+    "icon": "clock",
+    "text": "Chỉ vài giờ sau một lần phơi nắng",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 32,
+   "img": "sagging",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ]
+  },
+  {
+   "beat": 34,
+   "img": "sagging",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.55,
+     1.45
+    ]
+   ],
+   "tag": {
+    "text": "Lún dần, năm này qua năm khác"
+   }
+  },
+  {
+   "beat": 35,
+   "img": "face",
+   "move": [
+    [
+     0.5,
+     0.42,
+     1.2
+    ],
+    [
+     0.7,
+     0.42,
+     1.6
+    ]
+   ],
+   "tag": {
+    "text": "Da mỏng, chùng, nhăn",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 36,
+   "img": "window",
+   "move": [
+    [
+     0.4,
+     0.5,
+     1.1
+    ],
+    [
+     0.3,
+     0.45,
+     1.3
+    ]
+   ],
+   "rays": true,
+   "headline": "VÀO NHÀ LÀ XONG?"
+  },
+  {
+   "beat": 37,
+   "img": "night",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ]
+  },
+  {
+   "beat": 38,
+   "img": "night",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.5,
+     0.4,
+     1.4
+    ]
+   ],
+   "counter": {
+    "to": 3,
+    "unit": "giờ"
+   }
+  },
+  {
+   "beat": 38,
+   "img": "dimer",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "dim": true,
+   "tag": {
+    "text": "3 giờ sau khi hết nắng",
+    "tone": "warn"
+   },
+   "at": 0.55
+  },
+  {
+   "beat": 39,
+   "img": "embers",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "dim": true,
+   "tag": {
+    "text": "Tắt lửa rồi vẫn âm ỉ"
+   }
+  },
+  {
+   "beat": 41,
+   "img": "cabin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.65,
+     0.45,
+     1.35
+    ]
+   ],
+   "flip": true,
+   "rays": true
+  },
+  {
+   "beat": 42,
+   "img": "face",
+   "move": [
+    [
+     0.5,
+     0.42,
+     1.1
+    ],
+    [
+     0.68,
+     0.42,
+     1.5
+    ]
+   ],
+   "headline": "28 NĂM. CHỈ MỘT BÊN."
+  },
+  {
+   "beat": 43,
+   "img": "window",
+   "move": [
+    [
+     0.5,
+     0.6,
+     1.05
+    ],
+    [
+     0.3,
+     0.45,
+     1.3
+    ]
+   ],
+   "rays": true,
+   "headline": "CÓ THỂ LÀ BẠN"
+  },
+  {
+   "beat": 44,
+   "mascot": true
+  },
+  {
+   "beat": 46,
+   "img": "trial",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "tag": {
+    "text": "900 người · 4,5 năm"
+   }
+  },
+  {
+   "beat": 47,
+   "img": "sunscreen",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.45,
+     0.5,
+     1.25
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "Bôi mỗi sáng"
+   }
+  },
+  {
+   "beat": 48,
+   "bars": {
+    "unit": "",
+    "title": "Mức lão hoá da sau 4,5 năm",
+    "items": [
+     {
+      "label": "Bôi tuỳ hứng",
+      "value": 1.0,
+      "color": "#8FA6B8",
+      "at": 0.1
+     },
+     {
+      "label": "Bôi mỗi ngày",
+      "value": 0.76,
+      "color": "#C8203A",
+      "at": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "beat": 49,
+   "stat": {
+    "value": 24,
+    "unit": "%",
+    "line": "lão hoá ít hơn, chỉ nhờ một tuýp kem"
+   }
+  },
+  {
+   "beat": 50,
+   "img": "sunscreen",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "headline": "TỪ SÁNG MAI"
+  },
+  {
+   "beat": 51,
+   "img": "broad",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "Chọn loại ghi \"phổ rộng\""
+   }
+  },
+  {
+   "beat": 52,
+   "img": "window",
+   "move": [
+    [
+     0.5,
+     0.6,
+     1.05
+    ],
+    [
+     0.4,
+     0.5,
+     1.25
+    ]
+   ],
+   "rays": true,
+   "tag": {
+    "icon": "check",
+    "text": "Cả hôm chỉ ngồi cạnh cửa kính"
+   }
+  },
+  {
+   "beat": 53,
+   "img": "doctor",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "headline": "KHI NÀO ĐI KHÁM?"
+  },
+  {
+   "beat": 54,
+   "promise": [
+    {
+     "text": "Cạnh cửa sổ",
+     "at": 0.1,
+     "icon": "sun"
+    },
+    {
+     "text": "Giữa phòng",
+     "at": 0.5,
+     "icon": "circle-help"
+    },
+    {
+     "text": "Không có cửa sổ",
+     "at": 0.9,
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "beat": 56,
+   "disclaimer": true
+  },
+  {
+   "beat": 57,
+   "mascot": true
+  }
+ ],
+ "voice_ref": "assets/vmed/voice-ref/goc.mp3",
+ "description": "Gần bạn có cửa sổ không?\n\nNếu nắng rọi qua tấm kính đó, nửa mặt phía ấy của bạn đang già nhanh hơn nửa kia. Mà bạn chẳng thấy nóng, chẳng thấy rát.\n\nRose của V Medical kể bạn nghe thứ gì lọt qua tấm kính: tia A, loại tia không làm bỏng nhưng chui xuống tận lớp collagen và cắt đứt nó. Có cả một phát hiện khiến da vẫn hỏng thêm ít nhất ba tiếng sau khi đã tắt nắng.\n\nTin tốt là chặn được, và có thử nghiệm trên hơn 900 người chứng minh.\n\nNội dung mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.\nHình ảnh và giọng đọc tạo bằng AI (nội dung tổng hợp).\n\nNguồn chính:\n- Gordon JRS, Brieva JC, N Engl J Med 2012 (PMID 22512500)\n- Flament F và cs., Clin Cosmet Investig Dermatol 2013 (PMID 24101874)\n- Maverakis E và cs., J Autoimmun 2010 (PMID 20018479)\n- Premi S và cs., Science 2015 (PMID 25700512)\n- Fisher GJ và cs., Nature 1996 (DOI 10.1038/379335a0)\n- Hughes MCB và cs., Ann Intern Med 2013 (PMID 23732711)",
+ "title_alt": "Tấm kính chặn được cháy nắng, nhưng không chặn được nếp nhăn",
+ "tags": [
+  "chống nắng",
+  "lão hoá da",
+  "tia UVA",
+  "collagen",
+  "da liễu",
+  "v medical",
+  "nếp nhăn",
+  "chăm sóc da"
+ ],
+ "playlist": "V Medical giải thích da liễu"
+}

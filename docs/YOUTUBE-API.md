@@ -8,13 +8,13 @@ Nối từ 22/11/2026.
 | Việc | Lệnh / chỗ |
 |---|---|
 | Đăng nhập một kênh | `python scripts/yt.py auth` (mở trình duyệt, người dùng chọn kênh; mỗi kênh chạy 1 lần) |
+| Gắn phụ đề | `python scripts/yt.py captions <slug> <videoId>`; `upload` cũng tự gắn nếu token có quyền `youtube.force-ssl` (thêm vào SCOPES ngày 23/11/2026; token cũ cần chạy lại `auth`) |
 | Kéo chỉ số mọi kênh đã nối | `python scripts/yt.py stats` |
 | Kết quả | `data/youtube/analytics/<channelId>.json` |
 | Xem trên dashboard | https://dca.chayadsgiare.com/#youtube, mục "Chỉ số kênh", nút "Cập nhật" |
 | API dashboard | `GET /api/youtube/analytics` (đọc file), `POST /api/youtube/analytics/refresh` (chạy `stats`, 1 lần/phút) — code ở `I:\DCA\fanpage-agent\src\routes\youtube.ts` |
 
-Kênh đã nối: **Paper Tigers** (`UCOEFl1SzFjispZ_JR_9Q5Qg`), **Late Shift Logs** (`UCWALU7AmY56SmKNPkiguN6A`).
-**Side By Side AI chưa nối.** Cần thì nhờ người dùng chạy `auth` và chọn đúng kênh đó.
+Kênh đã nối: **Paper Tigers** (`UCOEFl1SzFjispZ_JR_9Q5Qg`), **Late Shift Logs** (`UCWALU7AmY56SmKNPkiguN6A`), **History in a Hoodie** (`UCkr4sZtuOVXy8nR0Mf14TYQ`, nối 23/11/2026).
 
 Mỗi file JSON chứa:
 - `channel`: id, title, subscriberCount, viewCount, videoCount (số trực tiếp).

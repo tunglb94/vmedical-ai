@@ -1,0 +1,1156 @@
+{
+ "title": "Mỗi đêm lướt điện thoại, da bạn mất một tiếng sửa chữa. Bạn buông máy lúc mấy giờ? | V Medical",
+ "profile": "vmed",
+ "lang": "vi",
+ "voice_ref": "assets/vmed/voice-ref/goc.mp3",
+ "voice_vn": "Ngọc Huyền",
+ "speed": 1.15,
+ "temp": 0.9,
+ "aspect": "9:16",
+ "disclaimer": true,
+ "mascot": "rose",
+ "script": "docs/scripts/vmed-dien-thoai-da.md",
+ "sources": "docs/scripts/vmed-dien-thoai-da.md",
+ "beats": [
+  {
+   "text": "Kem chống ánh sáng xanh.",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1.0,
+   "seg": 1,
+   "ch": "Mở đầu",
+   "visual": "Tuýp kem ghi \"BLUE LIGHT\" trên kệ, ánh xanh hắt lên mặt. Chữ to: \"KEM CHỐNG ÁNH SÁNG XANH?\". Rose `phone`.",
+   "pose": "phone",
+   "hook": true
+  },
+  {
+   "text": "Bạn vừa mua đúng không?",
+   "pause": 0.06
+  },
+  {
+   "text": "Nghe Rô dơ nói xong, có khi bạn muốn đập hộp.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "pitch": -1.0,
+   "sub": "Nghe Rose nói xong, có khi bạn muốn đập hộp."
+  },
+  {
+   "text": "Quảng cáo bảo màn hình đốt da bạn.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Nám lên, già đi, mua ngay.",
+   "pause": 0.06
+  },
+  {
+   "text": "Nghe ghê thật.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Mà có ai kiểm chứng đâu.",
+   "pause": 0.16
+  },
+  {
+   "text": "Người ta vừa gom hết nghiên cứu về ánh sáng xanh từ màn hình.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "speed": 0.9,
+   "seg": 2,
+   "visual": "Dấu X đỏ gạch lên tuýp kem. Thẻ \"Tổng quan hệ thống: không đủ bằng chứng\". Rose `skeptical`.",
+   "pose": "skeptical",
+   "source": "P1: Tổng quan hệ thống ánh sáng xanh từ thiết bị điện tử, PMID 36245016",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Tổng quan hệ thống ánh sáng xanh từ thiết bị điện tử, PMID 36245016"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Rà một lượt.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Không đủ bằng chứng nói nó làm da bạn sạm, đỏ, hay nám nặng thêm.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Tức là tiền đó, bạn đang đốt.",
+   "pause": 0.16,
+   "speed": 1.08,
+   "pitch": -1.0
+  },
+  {
+   "text": "Thế điện thoại vô hại à?",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 3,
+   "visual": "Điện thoại sáng trong phòng tối. Rose `sparkle`.",
+   "pose": "sparkle"
+  },
+  {
+   "text": "Không hề.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "speed": 0.9
+  },
+  {
+   "text": "Nó hại da bạn thật, mà hại theo đường khác.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Đường đó chẳng ai nói cho bạn.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Tối qua bạn buông máy lúc mấy giờ?",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "seg": 4,
+   "ch": "Thức khuya lấy mất gì",
+   "visual": "Người nằm giường, mặt sáng xanh vì điện thoại, đồng hồ chỉ 1 giờ sáng. Chữ: \"TỐI QUA MẤY GIỜ?\". Rose `phone`.",
+   "pose": "phone",
+   "minihook": true,
+   "source": "P4: Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Hỏi thật đấy.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Có nghiên cứu theo dõi sáu mươi phụ nữ.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Ngủ kém kéo dài, da lão hoá rõ hơn hẳn.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Hàng rào da yếu đi.",
+   "pause": 0.16
+  },
+  {
+   "text": "Yếu tới mức nào?",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 5,
+   "visual": "Số lớn \"+30%\" với dòng \"hồi phục hàng rào da sau 72 giờ\". Rose `celebrate` chuyển `skeptical`.",
+   "pose": "skeptical",
+   "source": "P4: Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Người ngủ ngon hồi phục da nhanh hơn ba mươi phần trăm.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Cùng một vết xước.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Người ngủ kém chậm hơn hẳn.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Mà ban đêm da mới làm việc.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 6,
+   "visual": "Khối da ban đêm, chấm sáng nhỏ đang vá bề mặt; mờ dần khi điện thoại sáng lên. Rose `arms-crossed`.",
+   "pose": "arms-crossed",
+   "source": "P4: Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053"
+    }
+   ]
+  },
+  {
+   "text": "Vá chỗ hỏng, dựng lại hàng rào.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Bạn lướt thêm một tiếng, cắt mất đúng một tiếng sửa chữa đó.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "speed": 0.9
+  },
+  {
+   "text": "Đêm đó da không được sửa.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Mà thức khuya, mấy ai thức vì việc.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 7,
+   "visual": "Đồng hồ nhảy từ 11 giờ sang 1 giờ, điện thoại vẫn sáng. Rose `cry`.",
+   "pose": "cry",
+   "source": "P5: Thức khuya đều đặn và da, PMC9188400",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Thức khuya đều đặn và da, PMC9188400"
+    }
+   ]
+  },
+  {
+   "text": "Toàn \"lướt thêm một tí\".",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Một tí đó thành một tiếng.",
+   "pause": 0.06,
+   "speed": 1.08
+  },
+  {
+   "text": "Rồi thành thói quen.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Đêm nào cũng thế.",
+   "pause": 0.16
+  },
+  {
+   "text": "Còn một chỗ, soi gương bạn không thấy.",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 8,
+   "ch": "Còn cổ thì sao",
+   "visual": "Người ngồi cúi cổ nhìn điện thoại, nhìn nghiêng; đường hằn ngang cổ sáng lên. Chữ: \"CÒN CỔ THÌ SAO?\". Rose `magnifier`.",
+   "pose": "magnifier",
+   "minihook": true
+  },
+  {
+   "text": "Cổ.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "pitch": -1.0
+  },
+  {
+   "text": "Ngày nào cũng cúi nhìn màn hình vài tiếng.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Da cổ mỏng.",
+   "pause": 0.06
+  },
+  {
+   "text": "Gấp đi gấp lại mãi thì hằn.",
+   "pause": 0.06
+  },
+  {
+   "text": "Hằn rồi thì khó gỡ.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Chỗ này Rô dơ nói thẳng nhé: đây mới là quan sát của bác sĩ.",
+   "pause": 0.06,
+   "speed": 1.08,
+   "sub": "Chỗ này Rose nói thẳng nhé: đây mới là quan sát của bác sĩ.",
+   "seg": 9,
+   "visual": "Thẻ \"Quan sát lâm sàng · chưa có nghiên cứu đối chứng\". Rose `arms-crossed`.",
+   "pose": "arms-crossed"
+  },
+  {
+   "text": "Chưa có nghiên cứu đối chứng hẳn hoi đâu.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Giờ tới chỗ ngược đời nhất.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "speed": 0.9,
+   "seg": 10,
+   "ch": "Ánh sáng nào mới làm sạm",
+   "visual": "Màn hình mờ đi, một chùm sáng trắng rọi vào khối da. Chữ to: \"ÁNH SÁNG NÀO MỚI SẠM?\". Rose `skeptical`.",
+   "pose": "skeptical",
+   "minihook": true,
+   "source": "P3: Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914"
+    }
+   ]
+  },
+  {
+   "text": "Ánh sáng nhìn thấy làm da sạm.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Cái đó có thật.",
+   "pause": 0.06
+  },
+  {
+   "text": "Nhưng không phải ánh sáng từ màn hình bạn đang cầm.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Người ta chiếu ánh sáng nhìn thấy lên da hai mươi người.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 11,
+   "visual": "Hai vệt da: một vệt UVA nhạt, một vệt ánh sáng nhìn thấy đậm hơn. Rose `cry`.",
+   "pose": "cry",
+   "source": "P3: Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Da sạm thật.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Mà sạm đậm hơn, lâu hơn cả tia u vê a.",
+   "pause": 0.16,
+   "pitch": 1.0,
+   "sub": "Mà sạm đậm hơn, lâu hơn cả tia UVA."
+  },
+  {
+   "text": "Da càng sẫm thì sạm càng rõ.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "seg": 12,
+   "visual": "Thang màu da, nhóm type IV–VI sáng lên. Rose `skeptical`.",
+   "pose": "skeptical",
+   "source": "P3: Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914"
+    }
+   ]
+  },
+  {
+   "text": "Da người Việt mình nằm đúng nhóm đó.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Vậy ánh sáng đó ở đâu ra?",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 13,
+   "visual": "Góc nhìn người xem bên cửa sổ, nắng xiên vào bàn. Rose `megaphone`.",
+   "pose": "megaphone",
+   "source": "P2: Ánh sáng xanh và nám, PMC10315449; P3: Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Ánh sáng xanh và nám, PMC10315449 · Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914"
+    }
+   ]
+  },
+  {
+   "text": "Mặt trời.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "pitch": -1.0
+  },
+  {
+   "text": "Mạnh hơn cái màn hình trong tay bạn nhiều lần.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Ngồi cạnh cửa sổ cả ngày đáng lo hơn lướt điện thoại cả ngày.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Nên làm gì?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "seg": 14,
+   "ch": "Nên làm gì",
+   "visual": "Tuýp kem \"BLUE LIGHT\" bị gạch, bên cạnh kem chống nắng có màu được tick. Rose `thumbs-up`.",
+   "pose": "thumbs-up",
+   "minihook": true,
+   "source": "P3: Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Mahmoud BH và cs., J Invest Dermatol 2010, PMID 20410914"
+    }
+   ]
+  },
+  {
+   "text": "Tiền định mua kem chống ánh sáng xanh, giữ lại.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Mua kem chống nắng phổ rộng loại có màu, vì nó chắn được cả ánh sáng nhìn thấy.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Rồi đặt cho mình một giờ buông máy.",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 15,
+   "visual": "Điện thoại nâng ngang tầm mắt, cổ thẳng; cạnh đó là báo thức \"22:30\". Rose `peace`.",
+   "pose": "peace"
+  },
+  {
+   "text": "Cầm điện thoại lên ngang mắt, đừng cúi gằm xuống.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Nói gọn lại nhé.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 16,
+   "ch": "Chốt lại",
+   "visual": "2 thẻ chốt, rồi 3 nút \"Trước 11 giờ / 11 tới 1 giờ / Không nhớ nổi\". Rose `peace`.",
+   "pose": "peace",
+   "source": "P1: Tổng quan hệ thống ánh sáng xanh từ thiết bị điện tử, PMID 36245016; P4: Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Tổng quan hệ thống ánh sáng xanh từ thiết bị điện tử, PMID 36245016 · Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053"
+    }
+   ]
+  },
+  {
+   "text": "Màn hình không làm bạn sạm.",
+   "pause": 0.06
+  },
+  {
+   "text": "Nhưng nó ăn mất giờ ngủ.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Mà ngủ mới là lúc da tự sửa.",
+   "pause": 0.06
+  },
+  {
+   "text": "Tối qua bạn buông máy lúc mấy giờ?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1.0
+  },
+  {
+   "text": "Gõ xuống cho Rô dơ, mình không phán xét đâu!",
+   "pause": 0.16,
+   "sub": "Gõ xuống cho Rose, mình không phán xét đâu!"
+  },
+  {
+   "text": "Nội dung này mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.",
+   "pause": 0.06,
+   "seg": 17,
+   "visual": "Thẻ disclaimer, thẻ kết. Rose `peace`.",
+   "pose": "peace"
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ, hẹn bạn ở tập sau.",
+   "pause": 0.16,
+   "sub": "Mình là Rose của V Medical, hẹn bạn ở tập sau."
+  }
+ ],
+ "scenes": [
+  {
+   "beat": 0,
+   "img": "bluetube",
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "headline": "KEM CHỐNG ÁNH SÁNG XANH?"
+  },
+  {
+   "beat": 2,
+   "img": "bluetube",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.55,
+     0.52,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Quảng cáo nói ghê lắm",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 3,
+   "img": "phonehand",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "headline": "MÀN HÌNH ĐỐT DA?"
+  },
+  {
+   "beat": 5,
+   "img": "bluetube",
+   "move": [
+    [
+     0.55,
+     0.52,
+     1.3
+    ],
+    [
+     0.5,
+     0.55,
+     1.45
+    ]
+   ],
+   "dim": true
+  },
+  {
+   "beat": 7,
+   "img": "bluetube",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "tag": {
+    "text": "Gom hết nghiên cứu về ánh sáng xanh"
+   }
+  },
+  {
+   "beat": 9,
+   "img": "bluetube",
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.6,
+     1.35
+    ]
+   ],
+   "strike": [
+    {
+     "text": "Kem chống ánh sáng xanh",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "beat": 10,
+   "img": "bluetube",
+   "move": [
+    [
+     0.5,
+     0.6,
+     1.35
+    ],
+    [
+     0.5,
+     0.65,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Có khi đang vứt tiền",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 11,
+   "mascot": true
+  },
+  {
+   "beat": 13,
+   "img": "phonehand",
+   "move": [
+    [
+     0.45,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "dim": true
+  },
+  {
+   "beat": 15,
+   "img": "bedphone",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.55,
+     0.45,
+     1.2
+    ]
+   ],
+   "headline": "TỐI QUA MẤY GIỜ?"
+  },
+  {
+   "beat": 17,
+   "img": "bedphone",
+   "move": [
+    [
+     0.55,
+     0.45,
+     1.2
+    ],
+    [
+     0.5,
+     0.4,
+     1.35
+    ]
+   ],
+   "tag": {
+    "text": "60 phụ nữ · theo dõi nhiều năm"
+   }
+  },
+  {
+   "beat": 19,
+   "img": "bedphone",
+   "move": [
+    [
+     0.5,
+     0.4,
+     1.35
+    ],
+    [
+     0.5,
+     0.42,
+     1.5
+    ]
+   ],
+   "dim": true
+  },
+  {
+   "beat": 20,
+   "stat": {
+    "value": 30,
+    "unit": "%",
+    "line": "hồi phục hàng rào da tốt hơn sau 72 giờ"
+   }
+  },
+  {
+   "beat": 23,
+   "mascot": true
+  },
+  {
+   "beat": 24,
+   "img": "repair",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "headline": "BAN ĐÊM DA TỰ SỬA"
+  },
+  {
+   "beat": 26,
+   "img": "repair",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.35,
+     1.4
+    ]
+   ]
+  },
+  {
+   "beat": 28,
+   "img": "night",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "tag": {
+    "text": "Lướt thêm một tí",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 30,
+   "img": "night",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.45,
+     0.5,
+     1.35
+    ]
+   ],
+   "headline": "11 GIỜ → 1 GIỜ"
+  },
+  {
+   "beat": 33,
+   "img": "neck",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.42,
+     1.2
+    ]
+   ],
+   "headline": "CÒN CỔ THÌ SAO?"
+  },
+  {
+   "beat": 35,
+   "img": "neck",
+   "move": [
+    [
+     0.5,
+     0.42,
+     1.2
+    ],
+    [
+     0.5,
+     0.35,
+     1.45
+    ]
+   ]
+  },
+  {
+   "beat": 37,
+   "img": "neck",
+   "move": [
+    [
+     0.5,
+     0.35,
+     1.45
+    ],
+    [
+     0.5,
+     0.33,
+     1.6
+    ]
+   ],
+   "tag": {
+    "text": "Hằn rồi thì khó gỡ",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 39,
+   "img": "neck",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "tag": {
+    "icon": "circle-help",
+    "text": "Quan sát lâm sàng · chưa có đối chứng",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 41,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "headline": "ÁNH SÁNG NÀO MỚI SẠM?"
+  },
+  {
+   "beat": 42,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "rays": true
+  },
+  {
+   "beat": 44,
+   "img": "phonehand",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     0.5,
+     0.55,
+     1.45
+    ]
+   ],
+   "dim": true
+  },
+  {
+   "beat": 45,
+   "compare": {
+    "yes": {
+     "title": "Ánh sáng nhìn thấy",
+     "items": [
+      "Sạm đậm hơn",
+      "Lâu hơn tia UVA1"
+     ]
+    },
+    "no": {
+     "title": "Tia UVA1",
+     "items": [
+      "Sạm nhạt hơn",
+      "Hết sạm nhanh hơn"
+     ]
+    }
+   }
+  },
+  {
+   "beat": 47,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.55,
+     1.3
+    ]
+   ],
+   "rays": true
+  },
+  {
+   "beat": 48,
+   "promise": [
+    {
+     "text": "Da type I–II: không sạm",
+     "at": 0.2,
+     "icon": "check"
+    },
+    {
+     "text": "Da type IV–VI: sạm đậm, lâu",
+     "at": 1.2,
+     "icon": "x"
+    }
+   ]
+  },
+  {
+   "beat": 50,
+   "img": "window",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.55,
+     0.45,
+     1.25
+    ]
+   ],
+   "rays": true
+  },
+  {
+   "beat": 52,
+   "img": "window",
+   "move": [
+    [
+     0.55,
+     0.45,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.4
+    ]
+   ],
+   "tag": {
+    "text": "Nắng cửa sổ mạnh hơn màn hình nhiều lần",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 53,
+   "at": 0.5,
+   "img": "window",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.55
+    ]
+   ]
+  },
+  {
+   "beat": 54,
+   "img": "bluetube",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.55,
+     1.35
+    ]
+   ],
+   "strike": [
+    {
+     "text": "Kem chống ánh sáng xanh",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "beat": 56,
+   "img": "bluetube",
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.35
+    ],
+    [
+     0.5,
+     0.6,
+     1.5
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "Kem chống nắng có màu"
+   }
+  },
+  {
+   "beat": 57,
+   "img": "eyelevel",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "headline": "22:30 · BUÔNG MÁY"
+  },
+  {
+   "beat": 59,
+   "promise": [
+    {
+     "text": "Màn hình không làm bạn sạm",
+     "at": 0.1,
+     "icon": "check"
+    },
+    {
+     "text": "Nó ăn mất giờ ngủ",
+     "at": 0.9,
+     "icon": "clock"
+    },
+    {
+     "text": "Ngủ là lúc da tự sửa",
+     "at": 1.7,
+     "icon": "circle-help"
+    }
+   ]
+  },
+  {
+   "beat": 61,
+   "mascot": true
+  },
+  {
+   "beat": 63,
+   "img": "bedphone",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "headline": "TỐI QUA MẤY GIỜ?"
+  },
+  {
+   "beat": 65,
+   "disclaimer": true
+  },
+  {
+   "beat": 66,
+   "mascot": true
+  },
+  {
+   "beat": 39,
+   "at": 0.879,
+   "img": "neck",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.25
+    ],
+    [
+     0.5,
+     0.425,
+     1.325
+    ]
+   ]
+  }
+ ],
+ "description": "Tối qua mấy giờ bạn buông điện thoại?\n\nKem chống ánh sáng xanh: bạn vừa mua đúng không? Tổng quan hệ thống gom hết nghiên cứu lại, không đủ bằng chứng nói ánh sáng xanh từ màn hình làm da sạm, đỏ hay nám nặng thêm. Tiền đó đang bị đốt.\n\nNhưng điện thoại vẫn hại da bạn thật, bằng đường khác: nó ăn mất giấc ngủ. Nghiên cứu trên 60 phụ nữ: ngủ kém kéo dài, da lão hoá rõ hơn, hàng rào da yếu hơn; người ngủ tốt hồi phục nhanh hơn 30% sau 72 giờ. Thêm cái cổ cúi nhìn màn hình vài tiếng mỗi ngày.\n\nCòn ánh sáng làm sạm da thật thì không ở trong tay bạn. Nó ở cửa sổ.\n\nNội dung mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.\nHình ảnh và giọng đọc tạo bằng AI (nội dung tổng hợp).\n\nNguồn chính:\n- Tổng quan hệ thống ánh sáng xanh từ thiết bị điện tử (PMID 36245016)\n- Ánh sáng xanh và nám (PMC10315449)\n- Mahmoud BH và cs., J Invest Dermatol 2010 (PMID 20410914)\n- Oyetakin-White P và cs., Clin Exp Dermatol 2015 (PMID 25266053)\n- Thức khuya đều đặn và da (PMC9188400)",
+ "title_alt": "Kem chống ánh sáng xanh không cứu được da bạn. Thứ đang hại da là giấc ngủ",
+ "tags": [
+  "ánh sáng xanh",
+  "điện thoại",
+  "da liễu",
+  "lão hoá da",
+  "giấc ngủ",
+  "tech neck",
+  "kem chống nắng",
+  "v medical",
+  "chăm sóc da",
+  "thức khuya"
+ ],
+ "playlist": "V Medical giải thích da liễu"
+}

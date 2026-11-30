@@ -1,0 +1,8 @@
+[
+ {"id": "couplebed", "seed": 501, "w": 1024, "h": 1280, "prompt": "two adults lying asleep under a thick duvet in a dim bedroom, only their heads and shoulders above the blanket, faces calm and turned toward each other, warm bedside lamp glow, cozy tasteful composition, no nudity"},
+ {"id": "hands", "seed": 502, "w": 1024, "h": 1280, "prompt": "two adult hands gently holding each other on a soft pillow, warm golden light from a lamp, shallow depth of field, tender and tasteful"},
+ {"id": "heal", "seed": 503, "w": 1024, "h": 1280, "prompt": "cutaway block of skin with a small shallow wound on the surface being closed by tiny warm golden glowing dots and soft light, healing concept, educational diorama"},
+ {"id": "stressdesk", "seed": 504, "w": 1024, "h": 1280, "prompt": "young woman sitting at a desk at night surrounded by books and a laptop, shoulders tense, hand pressed to her forehead, warm desk lamp, moody"},
+ {"id": "sleepwell", "seed": 505, "w": 1024, "h": 1280, "prompt": "young woman sleeping peacefully in bed under a soft blanket, early morning warm sunlight slipping through curtains onto her face, serene and calm"},
+ {"id": "horizon", "seed": 506, "w": 1024, "h": 1280, "prompt": "two adult silhouettes sitting close together on the edge of a bed in a warm lit room, seen from behind, quiet company, tasteful and gentle mood"}
+]

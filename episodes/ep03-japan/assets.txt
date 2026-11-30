@@ -1,0 +1,165 @@
+# c|tên|mô tả nhân vật|tư thế 2   (bảng 2 tư thế)   s|tên|mô tả (1 hình người)   p|tên|đạo cụ   b|tên|nền
+c|jomon|prehistoric Jomon man with fur vest, bead necklace and messy hair|holding up a clay pot proudly
+c|yayoi|Yayoi rice farmer in simple hemp tunic and straw hat|holding a bundle of rice stalks happily
+c|iyo|13-year-old ancient Japanese girl queen with small gold crown and white robe|waving shyly
+c|villager|ancient Japanese villager man in plain hemp tunic|raising a wooden club angrily
+c|yamato|ancient Yamato chieftain with iron helmet, iron plate armor and green magatama necklace|pointing up at the sky proudly
+c|baekje|ancient Korean Baekje king in red robe and gold crown|offering a small golden Buddha statue with both hands
+c|soga|Soga clan noble in purple ancient court robe and tall black cap|hands on hips confident
+c|mononobe|Mononobe clan noble in dark green ancient court robe and cap, grumpy|arms crossed angry
+c|shotoku|Prince Shotoku in ancient court robe and tall black cap holding a flat wooden scepter|holding up an open scroll letter
+c|sui|Chinese Sui dynasty emperor in yellow dragon robe and flat crown with bead strings|reading a letter and frowning angrily
+c|iruka|Soga no Iruka arrogant noble in red ancient court robe|shocked scared face with hands up
+c|nakanooe|young Prince Naka no Oe in ancient court robe|raising a sword determined
+c|kamatari|Nakatomi no Kamatari clever man in grey ancient court robe|whispering with a hand beside his mouth
+c|empress|ancient Japanese empress in layered robes with gold hair ornament|covering her mouth shocked
+c|shomu|Emperor Shomu in white ancient imperial robe and tall crown|hands pressed together praying
+c|monk|Buddhist monk with shaved head and orange robe holding prayer beads|bowing politely
+c|dokyo|sly Buddhist monk Dokyo with shaved head in fancy purple robe|grinning sneakily rubbing his hands
+c|kiyomaro|honest court official Wake no Kiyomaro in green ancient robe and black cap|shaking his head with one hand raised saying no
+c|kammu|Emperor Kammu in black court robe and tall crown|pointing to the side decisively
+c|heianlady|Heian court noblewoman in colorful twelve-layer kimono with floor-length black hair holding a fan|hiding her face behind the fan giggling
+c|heiannoble|Heian court nobleman in black court robe and tall black lacquered hat|reading a poem scroll dreamily
+c|murasaki|Murasaki Shikibu Heian lady writer with long black hair in purple layered robes holding a brush|writing on a long paper scroll
+c|sei|Sei Shonagon Heian lady writer with long black hair in red and orange layered robes holding a fan|nose in the air with a smug face
+c|michinaga|Fujiwara no Michinaga plump smug Heian nobleman in black court robe and tall hat|raising a sake cup proudly
+c|michizane|Sugawara no Michizane scholar with a thin beard in black court robe|as an angry pale ghost floating with lightning around him
+c|samurai|early samurai warrior in simple red-laced armor with bow and quiver|drawing his sword
+c|kiyomori|Taira no Kiyomori bald older lord in red monk robe|holding a tiny baby wearing a crown
+c|yoritomo|Minamoto no Yoritomo stern lord in black court robe and tall hat|narrowing his eyes suspiciously
+c|yoshitsune|Minamoto no Yoshitsune young handsome samurai general in white-laced armor|pointing forward with his sword
+c|benkei|Benkei huge warrior monk with white hood, black robe and long naginata|standing firm with many arrows stuck in him, arms wide
+c|hojo|Hojo regent official in grey robe and black cap|holding puppet strings and smiling
+c|kublai|Kublai Khan in Mongol fur hat and golden robe with beard|pointing forward commanding
+c|mongol|Mongol soldier with fur hat, leather armor and bow|holding a round black bomb with a lit fuse
+c|godaigo|Emperor Go-Daigo with beard in imperial robe and crown|rolling up his sleeves determined
+c|takauji|Ashikaga Takauji samurai lord in armor with crescent helmet|turning away and smirking
+c|yoshimitsu|shogun Ashikaga Yoshimitsu with shaved head in golden robe|arms open proudly
+c|yoshimasa|shogun Ashikaga Yoshimasa in light robe holding a tea bowl, sleepy face|whisking tea calmly with eyes closed
+c|daimyo|Sengoku warlord in full armor with a big golden helmet crest|pointing a war fan forward
+c|ashigaru|Sengoku foot soldier with conical hat and long spear|charging forward shouting
+c|portuguese|16th century Portuguese trader with feathered hat, beard and puffy pants|holding up a matchlock musket
+c|xavier|Jesuit priest Francis Xavier in black robe with a cross necklace|arms open friendly
+c|takeda|Takeda Shingen big warlord in red armor and horned helmet with white mane|holding a war fan
+c|uesugi|Uesugi Kenshin warlord in armor with white monk hood|holding out a bag of salt
+c|imagawa|Imagawa Yoshimoto chubby noble warlord with white face makeup in fancy armor|shocked with mouth open
+c|nobunagateen|teenage Oda Nobunaga in messy clothes with a rope belt and wild hair|throwing a handful of incense
+c|nobunaga|Oda Nobunaga warlord with sharp eyes in black and red armor with a red European cape|arms crossed smirking
+c|mitsuhide|Akechi Mitsuhide serious samurai general in armor|drawing his sword and pointing
+c|hideyoshiyoung|young Hideyoshi, small monkey-faced servant in simple clothes|hugging straw sandals to his chest
+c|hideyoshi|Toyotomi Hideyoshi small monkey-faced man in golden robe and tall cap|laughing proudly
+c|rikyu|Sen no Rikyu old bald tea master in black robe|holding a rough clay tea bowl, annoyed
+c|farmer|Japanese peasant farmer in straw hat and patched clothes|handing over a sword reluctantly
+c|yisunsin|Korean admiral Yi Sun-sin in Joseon armor and helmet|pointing forward commanding
+c|ieyasu|Tokugawa Ieyasu plump calm warlord in dark armor|sipping tea with eyes closed
+c|kobayakawa|Kobayakawa Hideaki young nervous samurai general in armor|sweating and pointing the other way
+c|hideyori|Toyotomi Hideyori tall young lord in fancy robe|worried face
+c|amakusa|Amakusa Shiro teenage rebel leader in white robe|raising a flag with a cross
+c|tsunayoshi|shogun Tokugawa Tsunayoshi in robe and tall hat|hugging a small happy dog
+c|asano|young lord Asano in formal kamishimo outfit|drawing his sword angrily
+c|kira|old official Kira in formal robe and tall hat|running away holding his head
+c|ronin|ronin samurai in black coat with white zigzag pattern and white headband|holding a spear ready
+c|basho|poet Matsuo Basho in monk robe with straw hat and walking stick|looking down at a small frog
+c|merchant|fat Edo merchant in brown kimono with an abacus|counting gold coins greedily
+c|poorsamurai|thin poor samurai in patched robe with two swords|bowing and asking for money
+c|perry|Commodore Matthew Perry, American naval officer in 1850s dark blue uniform with gold epaulettes|holding out a sealed letter
+c|official|Edo samurai official in formal kamishimo with two swords|sweating and looking surprised
+c|ryoma|Sakamoto Ryoma in kimono with Western leather boots and messy hair|holding a revolver and grinning
+c|shinsengumi|Shinsengumi swordsman in light blue haori with white zigzag sleeves|drawing his sword
+c|yoshinobu|last shogun Tokugawa Yoshinobu in formal robe|smiling and holding an old box camera
+c|meiji|young Emperor Meiji in Western military uniform with medals|raising one hand
+c|iwakura|Meiji official in black Western suit and top hat with mustache|taking notes in a notebook
+c|saigo|Saigo Takamori big burly man with thick eyebrows in simple kimono|walking a small dog on a leash
+c|conscript|Meiji conscript soldier in dark blue Western uniform with rifle|aiming his rifle
+c|togo|Admiral Togo in navy uniform with beard|looking through binoculars
+c|moga|Taisho modern girl with bob haircut, cloche hat and Western dress|waving happily
+c|officer|Japanese army officer in 1930s khaki uniform with sword|pointing sternly
+c|yamamoto|Admiral Yamamoto in white navy uniform|worried with hand on chin
+c|pilot|young pilot with flight cap, goggles and white scarf|saluting sadly
+c|onoda|thin soldier in ragged uniform with a rifle|looking surprised
+c|macarthur|General MacArthur tall with sunglasses and corn cob pipe in khaki uniform|hands on hips relaxed
+c|hirohito|Emperor Hirohito in black morning coat with round glasses|standing stiffly
+c|ando|Momofuku Ando old man with glasses|proudly holding up an instant noodle cup
+c|salaryman|1980s Japanese salaryman in grey suit and tie|throwing banknotes happily
+c|salarymansad|1980s Japanese salaryman in grey suit and tie, sad|holding his head in despair
+c|akihito|elderly Emperor Akihito in dark suit|waving gently
+c|naruhito|Emperor Naruhito in dark suit|waving politely
+s|family|a Japanese family of four from 1945 kneeling around an old wooden radio with heads bowed, chibi
+p|jomonpot|one tall Jomon clay pot with rope pattern and flame-like rim
+p|dogu|one Jomon dogu clay figurine with huge goggle eyes
+p|rice|one small green rice paddy field patch with rice plants
+p|kofun|one keyhole-shaped ancient burial mound covered with green trees seen from above, surrounded by a blue moat
+p|sun|one bright cartoon sun with rays
+p|buddha|one small golden Buddha statue sitting on a lotus
+p|scroll|one rolled paper scroll letter with a red ribbon
+p|greatbuddha|one huge bronze seated Buddha statue
+p|throne|one ancient Japanese imperial throne with a canopy
+p|moon|one big full moon
+p|lightning|one yellow lightning bolt
+p|redflag|one red samurai war banner flag
+p|whiteflag|one white samurai war banner flag
+p|wall|one long low stone defensive wall
+p|kinkaku|one golden pavilion temple covered in gold leaf by a pond
+p|ginkaku|one plain dark wooden two-story pavilion temple with a sand garden
+p|fire|one cluster of big orange cartoon flames
+p|musket|one Japanese matchlock musket gun
+p|saltbag|one straw bag of salt
+p|castle|one white Japanese castle with layered roofs on stone walls
+p|temple|one Japanese wooden Buddhist temple hall
+p|teabowl|one rough brown clay tea bowl with green tea
+p|goldroom|one small tea room made entirely of gold, walls and floor shining gold
+p|swords|one big pile of katana swords and spears
+p|turtleship|one Korean turtle ship with a spiked roof and dragon head
+p|bell|one large bronze temple bell
+p|dog|one small happy shiba dog
+p|sushi|one plate of nigiri sushi
+p|wave|one big stylized ocean wave curling in ukiyo-e style
+p|abacus|one wooden abacus
+p|blackship|one black 1850s steam warship with paddle wheel and smoke
+p|toytrain|one small toy steam locomotive with one carriage
+p|revolver|one old revolver pistol
+p|camera|one old wooden box camera on a tripod
+p|locomotive|one 1870s steam locomotive train
+p|factory|one red brick factory with tall smoking chimneys
+p|constitution|one open scroll document with a seal
+p|battleship|one grey early 1900s battleship with smoke
+p|radio|one old wooden radio
+p|plane|one 1940s propeller fighter plane
+p|carrier|one 1940s aircraft carrier ship
+p|noodle|one instant noodle cup
+p|walkman|one 1980s cassette walkman with headphones
+p|console|one retro video game console with controller
+p|car|one small 1960s compact car
+p|loom|one old wooden weaving loom
+p|cards|a few hanafuda playing cards with flowers
+p|bullettrain|one 1964 Shinkansen bullet train with round blue and white nose
+p|money|one stack of banknotes
+p|tsunami|one huge dark blue tsunami wave
+p|diapers|one pack of adult diapers
+p|crown|one small ancient gold crown
+p|seal|one small gold seal stamp
+p|bomb|one round black cartoon bomb with lit fuse
+p|letter|one sealed envelope letter
+p|chart|one blank chart board on an easel
+b|parchment|plain old parchment paper texture, warm beige, slightly mottled, empty, nothing drawn on it
+b|jomoncamp|forest clearing with thatched pit houses and a campfire, green trees
+b|ricefield|green rice paddies with low hills and a blue sky with white clouds
+b|hill|grassy green hill and blue sky with big white clouds, simple
+b|palace|ancient East Asian palace hall interior with red pillars, wooden floor and a raised throne platform at the back, empty
+b|temple|courtyard in front of a big wooden Buddhist temple, stone path, pine trees, empty
+b|heiangarden|Heian palace garden with a pond, a curved red bridge and cherry blossom trees, empty
+b|night|Japanese garden at night with a big full moon, dark blue sky, empty
+b|beach|sandy beach with calm blue sea and sky, empty
+b|field|open battlefield plain with green grass and distant mountains, empty
+b|castle|courtyard in front of a big white Japanese castle, empty
+b|tearoom|small minimalist tatami tea room with sliding paper doors, empty
+b|edostreet|busy-looking Edo period street with wooden shops, lanterns and shop curtains, but no people
+b|snow|snowy night in front of a Japanese mansion gate, falling snow, empty
+b|harbor|Edo bay shoreline with pine trees and calm sea, empty
+b|europe|19th century European city street with brick buildings and gas lamps, empty
+b|ginza|1920s Tokyo Ginza street with Western-style brick buildings and a tram line, empty
+b|jungle|dense green tropical jungle, empty
+b|livingroom|simple 1940s Japanese living room with tatami floor, empty
+b|tokyo|modern Tokyo skyline with Tokyo Tower and Mount Fuji far behind, daytime, empty
+b|office|1980s Japanese office room with desks and big windows, empty
+b|stage|plain light lavender studio background with a soft floor line, empty

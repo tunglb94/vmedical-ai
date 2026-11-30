@@ -1,0 +1,4678 @@
+[
+ {
+  "ch": 1,
+  "chTitle": "Intro (K34, K35, K36)",
+  "tag": "MAP: bán đảo Triều Tiên kẹp giữa Trung Quốc, Nhật, Nga",
+  "paras": [
+   "Korea. A small peninsula stuck between China, Japan and Russia. Basically the middle seat on a very long flight. [chuckle]",
+   "It got invaded more times than I can count, it got split in half, and somehow it ended up giving the world Samsung phones, K-pop and Squid Game."
+  ],
+  "id": 0,
+  "sents": [
+   {
+    "t": "Korea.",
+    "end": false
+   },
+   {
+    "t": "A small peninsula stuck between China, Japan and Russia.",
+    "end": false
+   },
+   {
+    "t": "Basically the middle seat on a very long flight. [chuckle]",
+    "end": true
+   },
+   {
+    "t": "It got invaded more times than I can count, it got split in half, and somehow it ended up giving the world Samsung phones, K-pop and Squid Game.",
+    "end": true
+   }
+  ],
+  "b0": 0,
+  "b1": 3
+ },
+ {
+  "ch": 1,
+  "chTitle": "Intro (K34, K35, K36)",
+  "tag": "DESK",
+  "paras": [
+   "Today we're doing the whole thing. Bears, kings, admirals, one very angry alphabet inventor, and a guy dancing like he's riding an invisible horse.",
+   "I'll try to keep it short. [chuckle] We both know I won't. Go get some snacks. Maybe fried chicken. You'll understand later.",
+   "Quick note: this is for fun, not for your exam. I used the official histories and some of the legends, and I'll tell you which is which. If I mess something up, tell me in the comments. Nicely. [laugh] Okay. Let's go."
+  ],
+  "id": 1,
+  "sents": [
+   {
+    "t": "Today we're doing the whole thing.",
+    "end": false
+   },
+   {
+    "t": "Bears, kings, admirals, one very angry alphabet inventor, and a guy dancing like he's riding an invisible horse.",
+    "end": true
+   },
+   {
+    "t": "I'll try to keep it short. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "We both know I won't.",
+    "end": false
+   },
+   {
+    "t": "Go get some snacks.",
+    "end": false
+   },
+   {
+    "t": "Maybe fried chicken.",
+    "end": false
+   },
+   {
+    "t": "You'll understand later.",
+    "end": true
+   },
+   {
+    "t": "Quick note: this is for fun, not for your exam.",
+    "end": false
+   },
+   {
+    "t": "I used the official histories and some of the legends, and I'll tell you which is which.",
+    "end": false
+   },
+   {
+    "t": "If I mess something up, tell me in the comments.",
+    "end": false
+   },
+   {
+    "t": "Nicely. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Okay.",
+    "end": false
+   },
+   {
+    "t": "Let's go.",
+    "end": true
+   }
+  ],
+  "b0": 4,
+  "b1": 16
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic (K01, K02)",
+  "tag": "SCENE: hang đá, gấu và hổ trước thần Hwanung",
+  "paras": [
+   "Legend says a bear and a tiger walked up to a god and said: we want to be human.",
+   "The god said, sure. Stay in this cave, out of the sunlight, for a hundred days, and eat nothing but garlic and mugwort.",
+   "The tiger couldn't take it and ran out."
+  ],
+  "id": 2,
+  "sents": [
+   {
+    "t": "Legend says a bear and a tiger walked up to a god and said: we want to be human.",
+    "end": true
+   },
+   {
+    "t": "The god said, sure.",
+    "end": false
+   },
+   {
+    "t": "Stay in this cave, out of the sunlight, for a hundred days, and eat nothing but garlic and mugwort.",
+    "end": true
+   },
+   {
+    "t": "The tiger couldn't take it and ran out.",
+    "end": true
+   }
+  ],
+  "b0": 17,
+  "b1": 20
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic (K01, K02)",
+  "tag": "DESK",
+  "paras": [
+   "Rage quit. [laugh] Honestly, same."
+  ],
+  "id": 3,
+  "sents": [
+   {
+    "t": "Rage quit. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Honestly, same.",
+    "end": true
+   }
+  ],
+  "b0": 21,
+  "b1": 22
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic (K01, K02)",
+  "tag": "SCENE: gấu hoá thành cô gái, cưới thần, sinh Dangun",
+  "paras": [
+   "The bear stuck with it, and after twenty-one days she turned into a woman. Probably smelling very strongly of garlic. [chuckle]",
+   "She married the god, and their son Dangun founded the first Korean kingdom, called Gojoseon, in twenty-three thirty-three BC, according to the legend.",
+   "Historians can't confirm the bear part. [chuckle] They can't confirm the date either. But Koreans still celebrate National Foundation Day every October, so the bear won."
+  ],
+  "id": 4,
+  "sents": [
+   {
+    "t": "The bear stuck with it, and after twenty-one days she turned into a woman.",
+    "end": false
+   },
+   {
+    "t": "Probably smelling very strongly of garlic. [chuckle]",
+    "end": true
+   },
+   {
+    "t": "She married the god, and their son Dangun founded the first Korean kingdom, called Gojoseon, in twenty-three thirty-three BC, according to the legend.",
+    "end": true
+   },
+   {
+    "t": "Historians can't confirm the bear part. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "They can't confirm the date either.",
+    "end": false
+   },
+   {
+    "t": "But Koreans still celebrate National Foundation Day every October, so the bear won.",
+    "end": true
+   }
+  ],
+  "b0": 23,
+  "b1": 28
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic (K01, K02)",
+  "tag": "MAP: Cổ Triều Tiên ở phía Bắc, quân Hán tràn vào năm 108 TCN",
+  "paras": [
+   "What we do know is that a real state called Gojoseon existed in the north, and in 108 BC the Chinese Han dynasty showed up and took it apart. And this is the first time you'll hear \"China invaded Korea\" in this video. [chuckle] Get comfortable. It won't be the last."
+  ],
+  "id": 5,
+  "sents": [
+   {
+    "t": "What we do know is that a real state called Gojoseon existed in the north, and in 108 BC the Chinese Han dynasty showed up and took it apart.",
+    "end": false
+   },
+   {
+    "t": "And this is the first time you'll hear \"China invaded Korea\" in this video. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Get comfortable.",
+    "end": false
+   },
+   {
+    "t": "It won't be the last.",
+    "end": true
+   }
+  ],
+  "b0": 29,
+  "b1": 32
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic (K01, K02)",
+  "tag": "SCENE: bảng đá khắc 3 điều luật, người dân đọc",
+  "paras": [
+   "Chinese records say Gojoseon had eight basic laws, and three of them survive. If you killed someone, you were killed. If you injured someone, you paid them in grain. And if you stole from someone, you became their servant. [chuckle]"
+  ],
+  "id": 6,
+  "sents": [
+   {
+    "t": "Chinese records say Gojoseon had eight basic laws, and three of them survive.",
+    "end": false
+   },
+   {
+    "t": "If you killed someone, you were killed.",
+    "end": false
+   },
+   {
+    "t": "If you injured someone, you paid them in grain.",
+    "end": false
+   },
+   {
+    "t": "And if you stole from someone, you became their servant. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 33,
+  "b1": 36
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic (K01, K02)",
+  "tag": "DESK",
+  "paras": [
+   "Steal a chicken, now you work for the chicken owner. Forever. [laugh] Very effective anti-theft system. No police needed."
+  ],
+  "id": 7,
+  "sents": [
+   {
+    "t": "Steal a chicken, now you work for the chicken owner.",
+    "end": false
+   },
+   {
+    "t": "Forever. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Very effective anti-theft system.",
+    "end": false
+   },
+   {
+    "t": "No police needed.",
+    "end": true
+   }
+  ],
+  "b0": 37,
+  "b1": 40
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic (K01, K02)",
+  "tag": "SCENE: Dangun già, râu dài tới đất, ngồi trên ngai, xung quanh là bánh sinh nhật",
+  "paras": [
+   "The same old book also says that Dangun ruled for fifteen hundred years, and then retired to become a mountain god at the age of one thousand nine hundred and eight. [laugh]"
+  ],
+  "id": 8,
+  "sents": [
+   {
+    "t": "The same old book also says that Dangun ruled for fifteen hundred years, and then retired to become a mountain god at the age of one thousand nine hundred and eight. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 41,
+  "b1": 41
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic (K01, K02)",
+  "tag": "DESK",
+  "paras": [
+   "One thousand nine hundred and eight. [chuckle] That's a lot of birthday cakes. Like I said, legend."
+  ],
+  "id": 9,
+  "sents": [
+   {
+    "t": "One thousand nine hundred and eight. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "That's a lot of birthday cakes.",
+    "end": false
+   },
+   {
+    "t": "Like I said, legend.",
+    "end": true
+   }
+  ],
+  "b0": 42,
+  "b1": 44
+ },
+ {
+  "ch": 3,
+  "chTitle": "Three kingdoms, zero chill (K03, K04)",
+  "tag": "MAP: ba vương quốc Goguryeo (Bắc), Baekje (Tây Nam), Silla (Đông Nam), mỗi nước một màu",
+  "paras": [
+   "After that, Korea split into three kingdoms. Goguryeo up north, Baekje in the southwest, and Silla in the southeast. Historians call this the Three Kingdoms period, which sounds like a fantasy series, and honestly it kind of was."
+  ],
+  "id": 10,
+  "sents": [
+   {
+    "t": "After that, Korea split into three kingdoms.",
+    "end": false
+   },
+   {
+    "t": "Goguryeo up north, Baekje in the southwest, and Silla in the southeast.",
+    "end": false
+   },
+   {
+    "t": "Historians call this the Three Kingdoms period, which sounds like a fantasy series, and honestly it kind of was.",
+    "end": true
+   }
+  ],
+  "b0": 45,
+  "b1": 47
+ },
+ {
+  "ch": 3,
+  "chTitle": "Three kingdoms, zero chill (K03, K04)",
+  "tag": "SCENE: ba vị vua đứng ba góc, lườm nhau",
+  "paras": [
+   "Picture three roommates sharing one small apartment, and all three want the big bedroom. For about seven hundred years. [laugh]",
+   "Goguryeo was the tough one. Cold mountains, horses, archers, a lot of fighting with China. Baekje was the artsy one, great at Buddhist temples and pottery, and good friends with Japan. Silla was the small quiet one in the corner that nobody took seriously.",
+   "Remember that last one. The quiet roommate always wins. [chuckle]"
+  ],
+  "id": 11,
+  "sents": [
+   {
+    "t": "Picture three roommates sharing one small apartment, and all three want the big bedroom.",
+    "end": false
+   },
+   {
+    "t": "For about seven hundred years. [laugh]",
+    "end": true
+   },
+   {
+    "t": "Goguryeo was the tough one.",
+    "end": false
+   },
+   {
+    "t": "Cold mountains, horses, archers, a lot of fighting with China.",
+    "end": false
+   },
+   {
+    "t": "Baekje was the artsy one, great at Buddhist temples and pottery, and good friends with Japan.",
+    "end": false
+   },
+   {
+    "t": "Silla was the small quiet one in the corner that nobody took seriously.",
+    "end": true
+   },
+   {
+    "t": "Remember that last one.",
+    "end": false
+   },
+   {
+    "t": "The quiet roommate always wins. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 48,
+  "b1": 55
+ },
+ {
+  "ch": 3,
+  "chTitle": "Three kingdoms, zero chill (K03, K04)",
+  "tag": "SCENE: vua Gwanggaeto cưỡi ngựa, giơ kiếm, sau lưng là bia đá khổng lồ",
+  "paras": [
+   "Goguryeo's big star was King Gwanggaeto, which literally means \"the king who greatly expanded the territory\". Imagine having a name that's just your resume. [laugh]",
+   "He ruled from 391 to 413 and grabbed land in every direction, up into what's now China. His son put up a stone monument for him, more than six meters tall, listing his wins. Basically the world's oldest LinkedIn post. [chuckle]"
+  ],
+  "id": 12,
+  "sents": [
+   {
+    "t": "Goguryeo's big star was King Gwanggaeto, which literally means \"the king who greatly expanded the territory\".",
+    "end": false
+   },
+   {
+    "t": "Imagine having a name that's just your resume. [laugh]",
+    "end": true
+   },
+   {
+    "t": "He ruled from 391 to 413 and grabbed land in every direction, up into what's now China.",
+    "end": false
+   },
+   {
+    "t": "His son put up a stone monument for him, more than six meters tall, listing his wins.",
+    "end": false
+   },
+   {
+    "t": "Basically the world's oldest LinkedIn post. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 56,
+  "b1": 60
+ },
+ {
+  "ch": 3,
+  "chTitle": "Three kingdoms, zero chill (K03, K04)",
+  "tag": "SCENE: vua Baekje trao thanh kiếm bảy nhánh cho sứ giả Nhật",
+  "paras": [
+   "Baekje deserves a little more love, by the way. Remember the Japan episode, when Buddhism arrived in Japan as a diplomatic gift? That came from Baekje. Baekje sent Japan Buddhist monks, scholars, builders and craftsmen. There's even a strange iron sword with seven branches, a gift from Baekje, that's still kept at a shrine in Japan."
+  ],
+  "id": 13,
+  "sents": [
+   {
+    "t": "Baekje deserves a little more love, by the way.",
+    "end": false
+   },
+   {
+    "t": "Remember the Japan episode, when Buddhism arrived in Japan as a diplomatic gift?",
+    "end": false
+   },
+   {
+    "t": "That came from Baekje.",
+    "end": false
+   },
+   {
+    "t": "Baekje sent Japan Buddhist monks, scholars, builders and craftsmen.",
+    "end": false
+   },
+   {
+    "t": "There's even a strange iron sword with seven branches, a gift from Baekje, that's still kept at a shrine in Japan.",
+    "end": true
+   }
+  ],
+  "b0": 61,
+  "b1": 65
+ },
+ {
+  "ch": 3,
+  "chTitle": "Three kingdoms, zero chill (K03, K04)",
+  "tag": "DESK",
+  "paras": [
+   "So Japan learned a lot from Baekje. [chuckle] Japan does not always bring this up. Neither do I in the Japan episode, so, sorry about that."
+  ],
+  "id": 14,
+  "sents": [
+   {
+    "t": "So Japan learned a lot from Baekje. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Japan does not always bring this up.",
+    "end": false
+   },
+   {
+    "t": "Neither do I in the Japan episode, so, sorry about that.",
+    "end": true
+   }
+  ],
+  "b0": 66,
+  "b1": 68
+ },
+ {
+  "ch": 3,
+  "chTitle": "Three kingdoms, zero chill (K03, K04)",
+  "tag": "SCENE: các chàng hwarang trẻ, áo đẹp, cài hoa, cầm kiếm và cuộn thơ",
+  "paras": [
+   "And Silla had something called the hwarang, which translates as \"flower youths\". These were teenage boys from noble families, trained in martial arts, poetry, music and Buddhist values, and the old records say they dressed up and wore makeup. [chuckle]"
+  ],
+  "id": 15,
+  "sents": [
+   {
+    "t": "And Silla had something called the hwarang, which translates as \"flower youths\".",
+    "end": false
+   },
+   {
+    "t": "These were teenage boys from noble families, trained in martial arts, poetry, music and Buddhist values, and the old records say they dressed up and wore makeup. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 69,
+  "b1": 70
+ },
+ {
+  "ch": 3,
+  "chTitle": "Three kingdoms, zero chill (K03, K04)",
+  "tag": "DESK",
+  "paras": [
+   "Pretty boys who sing, dance, write poems and also fight in wars. [laugh] Korea invented the idol group about fourteen hundred years early. I'm only half joking."
+  ],
+  "id": 16,
+  "sents": [
+   {
+    "t": "Pretty boys who sing, dance, write poems and also fight in wars. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Korea invented the idol group about fourteen hundred years early.",
+    "end": false
+   },
+   {
+    "t": "I'm only half joking.",
+    "end": true
+   }
+  ],
+  "b0": 71,
+  "b1": 73
+ },
+ {
+  "ch": 3,
+  "chTitle": "Three kingdoms, zero chill (K03, K04)",
+  "tag": "SCENE: vương miện vàng Silla hình cành cây, đeo ngọc hình dấu phẩy",
+  "paras": [
+   "Silla was also very, very into gold. Their kings and queens were buried with tall gold crowns shaped like trees and antlers, covered in little gold leaves and green jade. When you see them in the museum in Gyeongju, they still look brand new. That's the energy of a kingdom that wants to be remembered."
+  ],
+  "id": 17,
+  "sents": [
+   {
+    "t": "Silla was also very, very into gold.",
+    "end": false
+   },
+   {
+    "t": "Their kings and queens were buried with tall gold crowns shaped like trees and antlers, covered in little gold leaves and green jade.",
+    "end": false
+   },
+   {
+    "t": "When you see them in the museum in Gyeongju, they still look brand new.",
+    "end": false
+   },
+   {
+    "t": "That's the energy of a kingdom that wants to be remembered.",
+    "end": true
+   }
+  ],
+  "b0": 74,
+  "b1": 77
+ },
+ {
+  "ch": 3,
+  "chTitle": "Three kingdoms, zero chill (K03, K04)",
+  "tag": "SCENE: tranh tường lăng mộ Goguryeo: hai người đấu vật, thợ săn cưỡi ngựa",
+  "paras": [
+   "We actually know a lot about how Goguryeo people lived, because they painted the inside of their tombs. Hunters on horseback, dancers, cooks, and two guys wrestling, in a style very close to ssireum, the traditional Korean wrestling that people still do today. [chuckle] So when you see Korean wrestling on TV, it's basically a sixteen hundred year old sport."
+  ],
+  "id": 18,
+  "sents": [
+   {
+    "t": "We actually know a lot about how Goguryeo people lived, because they painted the inside of their tombs.",
+    "end": false
+   },
+   {
+    "t": "Hunters on horseback, dancers, cooks, and two guys wrestling, in a style very close to ssireum, the traditional Korean wrestling that people still do today. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "So when you see Korean wrestling on TV, it's basically a sixteen hundred year old sport.",
+    "end": true
+   }
+  ],
+  "b0": 78,
+  "b1": 80
+ },
+ {
+  "ch": 4,
+  "chTitle": "A million soldiers went in. 2,700 came out. (K05)",
+  "tag": "MAP: quân Tùy khổng lồ từ Trung Quốc tràn xuống Goguryeo",
+  "paras": [
+   "Around 600, China was reunited under the Sui dynasty, and the Sui emperor looked at Goguryeo and thought: that's annoying. Let's fix it.",
+   "In 612 he sent what the Chinese records claim was more than a million soldiers. A million. That's not an army, that's a city going on a field trip. [laugh]"
+  ],
+  "id": 19,
+  "sents": [
+   {
+    "t": "Around 600, China was reunited under the Sui dynasty, and the Sui emperor looked at Goguryeo and thought: that's annoying.",
+    "end": false
+   },
+   {
+    "t": "Let's fix it.",
+    "end": true
+   },
+   {
+    "t": "In 612 he sent what the Chinese records claim was more than a million soldiers.",
+    "end": false
+   },
+   {
+    "t": "A million.",
+    "end": false
+   },
+   {
+    "t": "That's not an army, that's a city going on a field trip. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 81,
+  "b1": 85
+ },
+ {
+  "ch": 4,
+  "chTitle": "A million soldiers went in. 2,700 came out. (K05)",
+  "tag": "SCENE: tướng Eulji Mundeok đứng bên sông, mỉm cười bí hiểm",
+  "paras": [
+   "The Goguryeo general Eulji Mundeok didn't fight them head on. He kept retreating, pulling the Chinese deeper and deeper into the country, until they were tired, hungry and very far from home.",
+   "He even sent the Chinese general a little poem that basically said: you've already won so much, why not just go home? [chuckle] Passive aggressive poetry. Respect."
+  ],
+  "id": 20,
+  "sents": [
+   {
+    "t": "The Goguryeo general Eulji Mundeok didn't fight them head on.",
+    "end": false
+   },
+   {
+    "t": "He kept retreating, pulling the Chinese deeper and deeper into the country, until they were tired, hungry and very far from home.",
+    "end": true
+   },
+   {
+    "t": "He even sent the Chinese general a little poem that basically said: you've already won so much, why not just go home? [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Passive aggressive poetry.",
+    "end": false
+   },
+   {
+    "t": "Respect.",
+    "end": true
+   }
+  ],
+  "b0": 86,
+  "b1": 90
+ },
+ {
+  "ch": 4,
+  "chTitle": "A million soldiers went in. 2,700 came out. (K05)",
+  "tag": "MAP: sông Salsu, quân Tùy bị đánh khi đang vượt sông",
+  "paras": [
+   "When the Sui army finally turned back and started crossing the Salsu River, Goguryeo attacked. According to the Chinese histories, about 305,000 men had crossed the river on the way in, and only about 2,700 made it back."
+  ],
+  "id": 21,
+  "sents": [
+   {
+    "t": "When the Sui army finally turned back and started crossing the Salsu River, Goguryeo attacked.",
+    "end": false
+   },
+   {
+    "t": "According to the Chinese histories, about 305,000 men had crossed the river on the way in, and only about 2,700 made it back.",
+    "end": true
+   }
+  ],
+  "b0": 91,
+  "b1": 92
+ },
+ {
+  "ch": 4,
+  "chTitle": "A million soldiers went in. 2,700 came out. (K05)",
+  "tag": "DESK",
+  "paras": [
+   "Those numbers are probably exaggerated, ancient records love a big number. But even if they're off by a lot, that's one of the worst field trips in history. [laugh]",
+   "The Sui emperor kept attacking Goguryeo, kept losing, and the cost of those wars helped bring down his whole dynasty a few years later. So Goguryeo didn't just beat China. It kind of ended a version of China. [chuckle]"
+  ],
+  "id": 22,
+  "sents": [
+   {
+    "t": "Those numbers are probably exaggerated, ancient records love a big number.",
+    "end": false
+   },
+   {
+    "t": "But even if they're off by a lot, that's one of the worst field trips in history. [laugh]",
+    "end": true
+   },
+   {
+    "t": "The Sui emperor kept attacking Goguryeo, kept losing, and the cost of those wars helped bring down his whole dynasty a few years later.",
+    "end": false
+   },
+   {
+    "t": "So Goguryeo didn't just beat China.",
+    "end": false
+   },
+   {
+    "t": "It kind of ended a version of China. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 93,
+  "b1": 97
+ },
+ {
+  "ch": 4,
+  "chTitle": "A million soldiers went in. 2,700 came out. (K05)",
+  "tag": "MAP: quân Đường tấn công thành Ansi năm 645",
+  "paras": [
+   "China tried again. In 645 the Tang emperor Taizong, one of the most famous emperors in Chinese history, led a huge army into Goguryeo himself. He got stuck at a small fortress called Ansi for about two months, couldn't take it, and went home as winter came.",
+   "Korean legend says the commander of the fortress shot the emperor in the eye with an arrow. [chuckle] Chinese records don't mention that, for some reason. Funny how that works."
+  ],
+  "id": 23,
+  "sents": [
+   {
+    "t": "China tried again.",
+    "end": false
+   },
+   {
+    "t": "In 645 the Tang emperor Taizong, one of the most famous emperors in Chinese history, led a huge army into Goguryeo himself.",
+    "end": false
+   },
+   {
+    "t": "He got stuck at a small fortress called Ansi for about two months, couldn't take it, and went home as winter came.",
+    "end": true
+   },
+   {
+    "t": "Korean legend says the commander of the fortress shot the emperor in the eye with an arrow. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Chinese records don't mention that, for some reason.",
+    "end": false
+   },
+   {
+    "t": "Funny how that works.",
+    "end": true
+   }
+  ],
+  "b0": 98,
+  "b1": 103
+ },
+ {
+  "ch": 4,
+  "chTitle": "A million soldiers went in. 2,700 came out. (K05)",
+  "tag": "SCENE: hai anh em con Yeon Gaesomun cãi nhau, mỗi người kéo một góc bản đồ",
+  "paras": [
+   "So how did mighty Goguryeo finally fall? Their strongman leader, Yeon Gaesomun, died in 666, and his sons immediately started fighting each other for power. One of them even ran over to the Tang side. Two years later, Goguryeo was gone."
+  ],
+  "id": 24,
+  "sents": [
+   {
+    "t": "So how did mighty Goguryeo finally fall?",
+    "end": false
+   },
+   {
+    "t": "Their strongman leader, Yeon Gaesomun, died in 666, and his sons immediately started fighting each other for power.",
+    "end": false
+   },
+   {
+    "t": "One of them even ran over to the Tang side.",
+    "end": false
+   },
+   {
+    "t": "Two years later, Goguryeo was gone.",
+    "end": true
+   }
+  ],
+  "b0": 104,
+  "b1": 107
+ },
+ {
+  "ch": 4,
+  "chTitle": "A million soldiers went in. 2,700 came out. (K05)",
+  "tag": "DESK",
+  "paras": [
+   "Seven hundred years of beating China, ended by a sibling fight. [laugh] Every family with brothers understands this chapter."
+  ],
+  "id": 25,
+  "sents": [
+   {
+    "t": "Seven hundred years of beating China, ended by a sibling fight. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Every family with brothers understands this chapter.",
+    "end": true
+   }
+  ],
+  "b0": 108,
+  "b1": 109
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "SCENE: nữ vương Seondeok đứng cạnh đài thiên văn Cheomseongdae",
+  "paras": [
+   "Meanwhile, in the quiet corner, Silla had a queen. Queen Seondeok ruled from 632 to 647, and during her reign they built Cheomseongdae, a stone observatory that's still standing today. It's often called the oldest surviving observatory in East Asia.",
+   "The Tang emperor in China once sent her a painting of peonies with no bees in it, as a joke that she had no husband. She looked at it and said the flowers must have no smell. [chuckle] Okay, that's a legend too, but it's a good one."
+  ],
+  "id": 26,
+  "sents": [
+   {
+    "t": "Meanwhile, in the quiet corner, Silla had a queen.",
+    "end": false
+   },
+   {
+    "t": "Queen Seondeok ruled from 632 to 647, and during her reign they built Cheomseongdae, a stone observatory that's still standing today.",
+    "end": false
+   },
+   {
+    "t": "It's often called the oldest surviving observatory in East Asia.",
+    "end": true
+   },
+   {
+    "t": "The Tang emperor in China once sent her a painting of peonies with no bees in it, as a joke that she had no husband.",
+    "end": false
+   },
+   {
+    "t": "She looked at it and said the flowers must have no smell. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Okay, that's a legend too, but it's a good one.",
+    "end": true
+   }
+  ],
+  "b0": 110,
+  "b1": 115
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "SCENE: người Silla xếp hàng theo cấp \"xương\", nhà to nhỏ khác nhau",
+  "paras": [
+   "Silla also had a very strict class system called the bone rank. Your rank depended on your family blood, and it decided everything: which jobs you could get, what clothes you wore, and even how big your house was allowed to be."
+  ],
+  "id": 27,
+  "sents": [
+   {
+    "t": "Silla also had a very strict class system called the bone rank.",
+    "end": false
+   },
+   {
+    "t": "Your rank depended on your family blood, and it decided everything: which jobs you could get, what clothes you wore, and even how big your house was allowed to be.",
+    "end": true
+   }
+  ],
+  "b0": 116,
+  "b1": 117
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "DESK",
+  "paras": [
+   "Imagine applying for a job and they ask for your bones. [laugh] \"Sorry, we're looking for someone more true-bone.\" That's a real thing. True bone was an actual rank."
+  ],
+  "id": 28,
+  "sents": [
+   {
+    "t": "Imagine applying for a job and they ask for your bones. [laugh]",
+    "end": false
+   },
+   {
+    "t": "\"Sorry, we're looking for someone more true-bone.\" That's a real thing.",
+    "end": false
+   },
+   {
+    "t": "True bone was an actual rank.",
+    "end": true
+   }
+  ],
+  "b0": 118,
+  "b1": 120
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "MAP: Silla bắt tay nhà Đường, mũi tên đánh Baekje (660) rồi Goguryeo (668)",
+  "paras": [
+   "Then Silla made a deal with Tang China. Together they destroyed Baekje in 660 and Goguryeo in 668. Classic group project. You team up with the strongest kid in class to get rid of the other two. [chuckle]",
+   "And then the strong kid tries to take your grade."
+  ],
+  "id": 29,
+  "sents": [
+   {
+    "t": "Then Silla made a deal with Tang China.",
+    "end": false
+   },
+   {
+    "t": "Together they destroyed Baekje in 660 and Goguryeo in 668.",
+    "end": false
+   },
+   {
+    "t": "Classic group project.",
+    "end": false
+   },
+   {
+    "t": "You team up with the strongest kid in class to get rid of the other two. [chuckle]",
+    "end": true
+   },
+   {
+    "t": "And then the strong kid tries to take your grade.",
+    "end": true
+   }
+  ],
+  "b0": 121,
+  "b1": 125
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "MAP: quân Đường bị Silla đẩy về phía Bắc, năm 676",
+  "paras": [
+   "Tang China wanted to keep the whole peninsula. So Silla turned around and fought its former ally, and by 676 the Tang troops were out. For the first time, most of the peninsula was under one Korean kingdom. The quiet roommate got the big bedroom. [laugh]",
+   "In the far north, survivors of Goguryeo set up a new kingdom called Balhae, which lasted until 926. So it wasn't one hundred percent unified. More like ninety percent and a strongly worded footnote. [chuckle]"
+  ],
+  "id": 30,
+  "sents": [
+   {
+    "t": "Tang China wanted to keep the whole peninsula.",
+    "end": false
+   },
+   {
+    "t": "So Silla turned around and fought its former ally, and by 676 the Tang troops were out.",
+    "end": false
+   },
+   {
+    "t": "For the first time, most of the peninsula was under one Korean kingdom.",
+    "end": false
+   },
+   {
+    "t": "The quiet roommate got the big bedroom. [laugh]",
+    "end": true
+   },
+   {
+    "t": "In the far north, survivors of Goguryeo set up a new kingdom called Balhae, which lasted until 926.",
+    "end": false
+   },
+   {
+    "t": "So it wasn't one hundred percent unified.",
+    "end": false
+   },
+   {
+    "t": "More like ninety percent and a strongly worded footnote. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 126,
+  "b1": 132
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "SCENE: chùa Bulguksa và tượng Phật đá trong hang Seokguram",
+  "paras": [
+   "Under unified Silla, the capital Gyeongju became one of the biggest cities in Asia. They built Bulguksa Temple and the Seokguram Grotto, a stone Buddha inside a man-made cave, both on the UNESCO list today. Gyeongju has so many old tombs and temples that people call it a museum without walls."
+  ],
+  "id": 31,
+  "sents": [
+   {
+    "t": "Under unified Silla, the capital Gyeongju became one of the biggest cities in Asia.",
+    "end": false
+   },
+   {
+    "t": "They built Bulguksa Temple and the Seokguram Grotto, a stone Buddha inside a man-made cave, both on the UNESCO list today.",
+    "end": false
+   },
+   {
+    "t": "Gyeongju has so many old tombs and temples that people call it a museum without walls.",
+    "end": true
+   }
+  ],
+  "b0": 133,
+  "b1": 135
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "SCENE: vua Munmu hoá rồng, bay trên biển, phía dưới là ngôi mộ dưới nước",
+  "paras": [
+   "And my favorite Silla king is King Munmu, who finished the unification. Before he died in 681, he asked to be buried at sea, so he could become a dragon and protect Korea from Japanese pirates. [chuckle] There's a rock islet off the coast that's traditionally said to be his underwater tomb."
+  ],
+  "id": 32,
+  "sents": [
+   {
+    "t": "And my favorite Silla king is King Munmu, who finished the unification.",
+    "end": false
+   },
+   {
+    "t": "Before he died in 681, he asked to be buried at sea, so he could become a dragon and protect Korea from Japanese pirates. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "There's a rock islet off the coast that's traditionally said to be his underwater tomb.",
+    "end": true
+   }
+  ],
+  "b0": 136,
+  "b1": 138
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "DESK",
+  "paras": [
+   "Most kings want a giant tomb. This guy wanted a sea dragon career. [laugh] That's dedication to the job."
+  ],
+  "id": 33,
+  "sents": [
+   {
+    "t": "Most kings want a giant tomb.",
+    "end": false
+   },
+   {
+    "t": "This guy wanted a sea dragon career. [laugh]",
+    "end": false
+   },
+   {
+    "t": "That's dedication to the job.",
+    "end": true
+   }
+  ],
+  "b0": 139,
+  "b1": 141
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "SCENE: tướng Kim Yu-sin rút kiếm trước con ngựa, phía sau là quán rượu có đèn lồng",
+  "paras": [
+   "Silla's great general was Kim Yu-sin, and there's a legend about him that's way too good to skip. When he was young, he spent a lot of time visiting a pretty entertainer at a drinking house. His mother scolded him, and he promised to stop.",
+   "One night he fell asleep on his horse on the way home, and the horse, out of habit, took him straight back to the drinking house. [laugh] Kim Yu-sin was so angry at himself that he cut off the horse's head."
+  ],
+  "id": 34,
+  "sents": [
+   {
+    "t": "Silla's great general was Kim Yu-sin, and there's a legend about him that's way too good to skip.",
+    "end": false
+   },
+   {
+    "t": "When he was young, he spent a lot of time visiting a pretty entertainer at a drinking house.",
+    "end": false
+   },
+   {
+    "t": "His mother scolded him, and he promised to stop.",
+    "end": true
+   },
+   {
+    "t": "One night he fell asleep on his horse on the way home, and the horse, out of habit, took him straight back to the drinking house. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Kim Yu-sin was so angry at himself that he cut off the horse's head.",
+    "end": true
+   }
+  ],
+  "b0": 142,
+  "b1": 146
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "DESK",
+  "paras": [
+   "Poor horse. The horse was just doing its job. That's like firing your GPS for remembering your favorite restaurant. [laugh]"
+  ],
+  "id": 35,
+  "sents": [
+   {
+    "t": "Poor horse.",
+    "end": false
+   },
+   {
+    "t": "The horse was just doing its job.",
+    "end": false
+   },
+   {
+    "t": "That's like firing your GPS for remembering your favorite restaurant. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 147,
+  "b1": 149
+ },
+ {
+  "ch": 5,
+  "chTitle": "Silla wins the group project (K06, K07, K08, K09)",
+  "tag": "SCENE: thương nhân Ả Rập trên thuyền buồm nhìn về phía Silla lấp lánh vàng",
+  "paras": [
+   "Silla was also famous much farther away than you'd think. Arab and Persian geographers in the ninth century wrote about a land at the far end of China called Silla, where there was so much gold that even the dog collars were made of it. [chuckle] Some of them said foreigners who went there never wanted to leave."
+  ],
+  "id": 36,
+  "sents": [
+   {
+    "t": "Silla was also famous much farther away than you'd think.",
+    "end": false
+   },
+   {
+    "t": "Arab and Persian geographers in the ninth century wrote about a land at the far end of China called Silla, where there was so much gold that even the dog collars were made of it. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Some of them said foreigners who went there never wanted to leave.",
+    "end": true
+   }
+  ],
+  "b0": 150,
+  "b1": 152
+ },
+ {
+  "ch": 6,
+  "chTitle": "Goryeo: the name that stuck (K10)",
+  "tag": "MAP: Silla suy yếu, ba nước mới nổi lên, rồi Goryeo thống nhất năm 936",
+  "paras": [
+   "Silla got old, the nobles started fighting, and the country fell apart into three again. Historians call it the Later Three Kingdoms. Korean history really likes a sequel. [laugh]"
+  ],
+  "id": 37,
+  "sents": [
+   {
+    "t": "Silla got old, the nobles started fighting, and the country fell apart into three again.",
+    "end": false
+   },
+   {
+    "t": "Historians call it the Later Three Kingdoms.",
+    "end": false
+   },
+   {
+    "t": "Korean history really likes a sequel. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 153,
+  "b1": 155
+ },
+ {
+  "ch": 6,
+  "chTitle": "Goryeo: the name that stuck (K10)",
+  "tag": "SCENE: Wang Geon đội mũ vua, cười hiền",
+  "paras": [
+   "The winner this time was a general named Wang Geon. He founded a kingdom in 918 and reunited the peninsula by 936. He called it Goryeo, a shorter version of Goguryeo, to say \"we're the old northern kingdom, back again\".",
+   "Funny enough, foreign traders heard \"Goryeo\", wrote it down badly, and that's where the English word \"Korea\" comes from. [chuckle] So the whole country's English name is basically a tenth century typo that stuck."
+  ],
+  "id": 38,
+  "sents": [
+   {
+    "t": "The winner this time was a general named Wang Geon.",
+    "end": false
+   },
+   {
+    "t": "He founded a kingdom in 918 and reunited the peninsula by 936.",
+    "end": false
+   },
+   {
+    "t": "He called it Goryeo, a shorter version of Goguryeo, to say \"we're the old northern kingdom, back again\".",
+    "end": true
+   },
+   {
+    "t": "Funny enough, foreign traders heard \"Goryeo\", wrote it down badly, and that's where the English word \"Korea\" comes from. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "So the whole country's English name is basically a tenth century typo that stuck.",
+    "end": true
+   }
+  ],
+  "b0": 156,
+  "b1": 160
+ },
+ {
+  "ch": 6,
+  "chTitle": "Goryeo: the name that stuck (K10)",
+  "tag": "SCENE: bình gốm men ngọc xanh Goryeo trên bàn, ánh lấp lánh",
+  "paras": [
+   "Goryeo was also famous for its pottery, especially a beautiful jade-green kind of ceramic called celadon. Even Chinese writers of the Song dynasty, who were very proud of their own porcelain, said Goryeo's celadon color was the best under heaven. And coming from China, that's a huge compliment. [chuckle]"
+  ],
+  "id": 39,
+  "sents": [
+   {
+    "t": "Goryeo was also famous for its pottery, especially a beautiful jade-green kind of ceramic called celadon.",
+    "end": false
+   },
+   {
+    "t": "Even Chinese writers of the Song dynasty, who were very proud of their own porcelain, said Goryeo's celadon color was the best under heaven.",
+    "end": false
+   },
+   {
+    "t": "And coming from China, that's a huge compliment. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 161,
+  "b1": 163
+ },
+ {
+  "ch": 6,
+  "chTitle": "Goryeo: the name that stuck (K10)",
+  "tag": "SCENE: viên quan văn cầm nến đốt râu ông tướng, ông tướng giận đỏ mặt",
+  "paras": [
+   "But Goryeo had one big problem: civil officials looked down on the military. And in 1170 it exploded, according to the old history, because of a beard.",
+   "At a royal party, a young civil official set fire to the beard of a respected general named Jeong Jung-bu, as a joke. [laugh] The general didn't find it funny. Years later, he and other officers launched a coup and killed a lot of civil officials."
+  ],
+  "id": 40,
+  "sents": [
+   {
+    "t": "But Goryeo had one big problem: civil officials looked down on the military.",
+    "end": false
+   },
+   {
+    "t": "And in 1170 it exploded, according to the old history, because of a beard.",
+    "end": true
+   },
+   {
+    "t": "At a royal party, a young civil official set fire to the beard of a respected general named Jeong Jung-bu, as a joke. [laugh]",
+    "end": false
+   },
+   {
+    "t": "The general didn't find it funny.",
+    "end": false
+   },
+   {
+    "t": "Years later, he and other officers launched a coup and killed a lot of civil officials.",
+    "end": true
+   }
+  ],
+  "b0": 164,
+  "b1": 168
+ },
+ {
+  "ch": 6,
+  "chTitle": "Goryeo: the name that stuck (K10)",
+  "tag": "DESK",
+  "paras": [
+   "Moral of the story: never touch a general's beard. [laugh] After that, military strongmen ran Goryeo for about a hundred years, and the kings were mostly decoration."
+  ],
+  "id": 41,
+  "sents": [
+   {
+    "t": "Moral of the story: never touch a general's beard. [laugh]",
+    "end": false
+   },
+   {
+    "t": "After that, military strongmen ran Goryeo for about a hundred years, and the kings were mostly decoration.",
+    "end": true
+   }
+  ],
+  "b0": 169,
+  "b1": 170
+ },
+ {
+  "ch": 7,
+  "chTitle": "Mongols vs an island (K11, K12, K13)",
+  "tag": "MAP: đế chế Mông Cổ phủ kín châu Á, mũi tên tràn vào Goryeo từ 1231",
+  "paras": [
+   "In 1231 the Mongols arrived. If you watched my Japan episode, you know these guys. They conquered most of Asia on horseback, and they didn't really do \"no\"."
+  ],
+  "id": 42,
+  "sents": [
+   {
+    "t": "In 1231 the Mongols arrived.",
+    "end": false
+   },
+   {
+    "t": "If you watched my Japan episode, you know these guys.",
+    "end": false
+   },
+   {
+    "t": "They conquered most of Asia on horseback, and they didn't really do \"no\".",
+    "end": true
+   }
+  ],
+  "b0": 171,
+  "b1": 173
+ },
+ {
+  "ch": 7,
+  "chTitle": "Mongols vs an island (K11, K12, K13)",
+  "tag": "SCENE: triều đình Goryeo chèo thuyền ra đảo Ganghwa, quân Mông Cổ đứng trên bờ cau có",
+  "paras": [
+   "The Goryeo court had a plan though. They packed up and moved to Ganghwa Island, just off the coast. Because the Mongols were the best horse army in the world, and horses can't swim very well. [laugh]",
+   "So for almost forty years, the government ran the country from an island, while the Mongols stood on the beach looking at the water like, come on. [chuckle]",
+   "The problem was that everyone not on the island, which was basically everyone, got hit really hard. The Mongols invaded again and again and the countryside suffered terribly."
+  ],
+  "id": 43,
+  "sents": [
+   {
+    "t": "The Goryeo court had a plan though.",
+    "end": false
+   },
+   {
+    "t": "They packed up and moved to Ganghwa Island, just off the coast.",
+    "end": false
+   },
+   {
+    "t": "Because the Mongols were the best horse army in the world, and horses can't swim very well. [laugh]",
+    "end": true
+   },
+   {
+    "t": "So for almost forty years, the government ran the country from an island, while the Mongols stood on the beach looking at the water like, come on. [chuckle]",
+    "end": true
+   },
+   {
+    "t": "The problem was that everyone not on the island, which was basically everyone, got hit really hard.",
+    "end": false
+   },
+   {
+    "t": "The Mongols invaded again and again and the countryside suffered terribly.",
+    "end": true
+   }
+  ],
+  "b0": 174,
+  "b1": 179
+ },
+ {
+  "ch": 7,
+  "chTitle": "Mongols vs an island (K11, K12, K13)",
+  "tag": "SCENE: các nhà sư khắc kinh trên hàng nghìn tấm gỗ",
+  "paras": [
+   "So the court tried another strategy: ask the Buddha for help. They carved the entire Buddhist scriptures onto wooden printing blocks. Eighty-one thousand two hundred fifty-eight of them. By hand. Over about twelve years."
+  ],
+  "id": 44,
+  "sents": [
+   {
+    "t": "So the court tried another strategy: ask the Buddha for help.",
+    "end": false
+   },
+   {
+    "t": "They carved the entire Buddhist scriptures onto wooden printing blocks.",
+    "end": false
+   },
+   {
+    "t": "Eighty-one thousand two hundred fifty-eight of them.",
+    "end": false
+   },
+   {
+    "t": "By hand.",
+    "end": false
+   },
+   {
+    "t": "Over about twelve years.",
+    "end": true
+   }
+  ],
+  "b0": 180,
+  "b1": 184
+ },
+ {
+  "ch": 7,
+  "chTitle": "Mongols vs an island (K11, K12, K13)",
+  "tag": "DESK",
+  "paras": [
+   "That's the most intense \"please help\" message ever written. [laugh] And it's still there, at Haeinsa Temple, in good shape, more than seven hundred years later. It's on the UNESCO list now."
+  ],
+  "id": 45,
+  "sents": [
+   {
+    "t": "That's the most intense \"please help\" message ever written. [laugh]",
+    "end": false
+   },
+   {
+    "t": "And it's still there, at Haeinsa Temple, in good shape, more than seven hundred years later.",
+    "end": false
+   },
+   {
+    "t": "It's on the UNESCO list now.",
+    "end": true
+   }
+  ],
+  "b0": 185,
+  "b1": 187
+ },
+ {
+  "ch": 7,
+  "chTitle": "Mongols vs an island (K11, K12, K13)",
+  "tag": "SCENE: vua Goryeo cưới công chúa Mông Cổ, vẻ mặt cam chịu",
+  "paras": [
+   "In the end Goryeo made peace with the Mongols, and the price was family. Goryeo kings had to marry Mongol princesses for generations. Your father-in-law is the Mongol emperor. Imagine those family dinners. [laugh]"
+  ],
+  "id": 46,
+  "sents": [
+   {
+    "t": "In the end Goryeo made peace with the Mongols, and the price was family.",
+    "end": false
+   },
+   {
+    "t": "Goryeo kings had to marry Mongol princesses for generations.",
+    "end": false
+   },
+   {
+    "t": "Your father-in-law is the Mongol emperor.",
+    "end": false
+   },
+   {
+    "t": "Imagine those family dinners. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 188,
+  "b1": 191
+ },
+ {
+  "ch": 7,
+  "chTitle": "Mongols vs an island (K11, K12, K13)",
+  "tag": "SCENE: hoàng tử Goryeo lớn lên ở Bắc Kinh, mặc đồ Mông Cổ, cầm bình rượu",
+  "paras": [
+   "The Mongol years also left souvenirs. Goryeo princes grew up at the Mongol court, Mongol clothes and hairstyles became fashionable, and many historians think the Mongols helped bring the technique of distilling alcohol to Korea. Which may be where soju comes from. [chuckle]"
+  ],
+  "id": 47,
+  "sents": [
+   {
+    "t": "The Mongol years also left souvenirs.",
+    "end": false
+   },
+   {
+    "t": "Goryeo princes grew up at the Mongol court, Mongol clothes and hairstyles became fashionable, and many historians think the Mongols helped bring the technique of distilling alcohol to Korea.",
+    "end": false
+   },
+   {
+    "t": "Which may be where soju comes from. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 192,
+  "b1": 194
+ },
+ {
+  "ch": 7,
+  "chTitle": "Mongols vs an island (K11, K12, K13)",
+  "tag": "DESK",
+  "paras": [
+   "So the next time you see someone drinking soju at a Korean barbecue, you can thank the Mongols. Or blame them. Depends on the next morning. [laugh]"
+  ],
+  "id": 48,
+  "sents": [
+   {
+    "t": "So the next time you see someone drinking soju at a Korean barbecue, you can thank the Mongols.",
+    "end": false
+   },
+   {
+    "t": "Or blame them.",
+    "end": false
+   },
+   {
+    "t": "Depends on the next morning. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 195,
+  "b1": 197
+ },
+ {
+  "ch": 7,
+  "chTitle": "Mongols vs an island (K11, K12, K13)",
+  "tag": "SCENE: đàn ngựa Mông Cổ trên đồng cỏ đảo Jeju, núi lửa Hallasan phía sau",
+  "paras": [
+   "The last Goryeo soldiers who refused to give up fled to Jeju Island and kept fighting until 1273. After the Mongols crushed them, they turned Jeju into a giant ranch for their war horses. [chuckle] Jeju is still known for its little horses today."
+  ],
+  "id": 49,
+  "sents": [
+   {
+    "t": "The last Goryeo soldiers who refused to give up fled to Jeju Island and kept fighting until 1273.",
+    "end": false
+   },
+   {
+    "t": "After the Mongols crushed them, they turned Jeju into a giant ranch for their war horses. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Jeju is still known for its little horses today.",
+    "end": true
+   }
+  ],
+  "b0": 198,
+  "b1": 200
+ },
+ {
+  "ch": 7,
+  "chTitle": "Mongols vs an island (K11, K12, K13)",
+  "tag": "DESK",
+  "paras": [
+   "So the Mongols couldn't get their horses across the water to the island in 1232, and forty years later the island was full of their horses. [laugh] They got there eventually."
+  ],
+  "id": 50,
+  "sents": [
+   {
+    "t": "So the Mongols couldn't get their horses across the water to the island in 1232, and forty years later the island was full of their horses. [laugh]",
+    "end": false
+   },
+   {
+    "t": "They got there eventually.",
+    "end": true
+   }
+  ],
+  "b0": 201,
+  "b1": 202
+ },
+ {
+  "ch": 8,
+  "chTitle": "Printed before Gutenberg (K14)",
+  "tag": "SCENE: nhà sư cầm khuôn chữ kim loại nhỏ, bên cạnh cuốn sách Jikji",
+  "paras": [
+   "Meanwhile, Goryeo was quietly inventing things. In 1377, Buddhist monks printed a book called Jikji using movable metal type. It's the oldest surviving book printed that way, about seventy-eight years before the Gutenberg Bible."
+  ],
+  "id": 51,
+  "sents": [
+   {
+    "t": "Meanwhile, Goryeo was quietly inventing things.",
+    "end": false
+   },
+   {
+    "t": "In 1377, Buddhist monks printed a book called Jikji using movable metal type.",
+    "end": false
+   },
+   {
+    "t": "It's the oldest surviving book printed that way, about seventy-eight years before the Gutenberg Bible.",
+    "end": true
+   }
+  ],
+  "b0": 203,
+  "b1": 205
+ },
+ {
+  "ch": 8,
+  "chTitle": "Printed before Gutenberg (K14)",
+  "tag": "DESK",
+  "paras": [
+   "So when someone tells you Gutenberg invented printing, you can be that annoying person at the party. [chuckle] \"Well, actually.\"",
+   "The only copy left today is in the National Library of France, in Paris. How it got there is a long story, and Korea would very much like it back. [chuckle] Let's leave that one there."
+  ],
+  "id": 52,
+  "sents": [
+   {
+    "t": "So when someone tells you Gutenberg invented printing, you can be that annoying person at the party. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "\"Well, actually.\"",
+    "end": true
+   },
+   {
+    "t": "The only copy left today is in the National Library of France, in Paris.",
+    "end": false
+   },
+   {
+    "t": "How it got there is a long story, and Korea would very much like it back. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Let's leave that one there.",
+    "end": true
+   }
+  ],
+  "b0": 206,
+  "b1": 210
+ },
+ {
+  "ch": 9,
+  "chTitle": "The general who turned around (K15)",
+  "tag": "SCENE: cướp biển Nhật cập bờ, dân làng bỏ chạy; tướng Yi Seong-gye giương cung",
+  "paras": [
+   "By the late 1300s, Goryeo had another problem: pirates. Gangs of Japanese pirates kept raiding the coasts, sometimes hundreds of ships at a time, stealing rice and kidnapping people.",
+   "The general who made his name fighting them was Yi Seong-gye. In 1380 he beat a big pirate army in the mountains of Hwangsan, and the story says he knocked the helmet off the pirate leader with one arrow, so his partner could shoot him with the next. [chuckle] A man that good with a bow is going to come back in this story. Very soon."
+  ],
+  "id": 53,
+  "sents": [
+   {
+    "t": "By the late 1300s, Goryeo had another problem: pirates.",
+    "end": false
+   },
+   {
+    "t": "Gangs of Japanese pirates kept raiding the coasts, sometimes hundreds of ships at a time, stealing rice and kidnapping people.",
+    "end": true
+   },
+   {
+    "t": "The general who made his name fighting them was Yi Seong-gye.",
+    "end": false
+   },
+   {
+    "t": "In 1380 he beat a big pirate army in the mountains of Hwangsan, and the story says he knocked the helmet off the pirate leader with one arrow, so his partner could shoot him with the next. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "A man that good with a bow is going to come back in this story.",
+    "end": false
+   },
+   {
+    "t": "Very soon.",
+    "end": true
+   }
+  ],
+  "b0": 211,
+  "b1": 216
+ },
+ {
+  "ch": 9,
+  "chTitle": "The general who turned around (K15)",
+  "tag": "MAP: quân Goryeo tiến về phía Bắc, dừng ở đảo Wihwa giữa sông Áp Lục, rồi quay ngược về kinh đô",
+  "paras": [
+   "By the late 1300s, the Mongol empire in China was collapsing, the new Ming dynasty was rising, and Goryeo's court decided this was the perfect moment to attack the Ming. [chuckle] Bold."
+  ],
+  "id": 54,
+  "sents": [
+   {
+    "t": "By the late 1300s, the Mongol empire in China was collapsing, the new Ming dynasty was rising, and Goryeo's court decided this was the perfect moment to attack the Ming. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Bold.",
+    "end": true
+   }
+  ],
+  "b0": 217,
+  "b1": 218
+ },
+ {
+  "ch": 9,
+  "chTitle": "The general who turned around (K15)",
+  "tag": "SCENE: tướng Yi Seong-gye đứng trên đảo giữa sông, trời mưa, nhìn bản đồ rồi chỉ ngược lại",
+  "paras": [
+   "They sent a general named Yi Seong-gye. In 1388 he marched his army north, reached an island in the middle of the Yalu River, looked at the rain, the floods and the giant Ming empire on the other side, and said: no.",
+   "Then he turned his whole army around, marched back to the capital, and took over the government instead. [laugh]"
+  ],
+  "id": 55,
+  "sents": [
+   {
+    "t": "They sent a general named Yi Seong-gye.",
+    "end": false
+   },
+   {
+    "t": "In 1388 he marched his army north, reached an island in the middle of the Yalu River, looked at the rain, the floods and the giant Ming empire on the other side, and said: no.",
+    "end": true
+   },
+   {
+    "t": "Then he turned his whole army around, marched back to the capital, and took over the government instead. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 219,
+  "b1": 221
+ },
+ {
+  "ch": 9,
+  "chTitle": "The general who turned around (K15)",
+  "tag": "DESK",
+  "paras": [
+   "That's the ultimate \"I'm not doing this project, I'm taking over the company\". [chuckle]"
+  ],
+  "id": 56,
+  "sents": [
+   {
+    "t": "That's the ultimate \"I'm not doing this project, I'm taking over the company\". [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 222,
+  "b1": 222
+ },
+ {
+  "ch": 9,
+  "chTitle": "The general who turned around (K15)",
+  "tag": "MAP: kinh đô mới Hanyang (Seoul) sáng lên năm 1392",
+  "paras": [
+   "In 1392 he made himself king and started a new dynasty called Joseon. He moved the capital to a city called Hanyang. You know it as Seoul. And Joseon lasted more than five hundred years, one of the longest-running dynasties anywhere."
+  ],
+  "id": 57,
+  "sents": [
+   {
+    "t": "In 1392 he made himself king and started a new dynasty called Joseon.",
+    "end": false
+   },
+   {
+    "t": "He moved the capital to a city called Hanyang.",
+    "end": false
+   },
+   {
+    "t": "You know it as Seoul.",
+    "end": false
+   },
+   {
+    "t": "And Joseon lasted more than five hundred years, one of the longest-running dynasties anywhere.",
+    "end": true
+   }
+  ],
+  "b0": 223,
+  "b1": 226
+ },
+ {
+  "ch": 9,
+  "chTitle": "The general who turned around (K15)",
+  "tag": "SCENE: Yi Bang-won rút kiếm trước các anh em; vua cha Yi Seong-gye bỏ đi lên phía Bắc",
+  "paras": [
+   "The new dynasty had drama on day one. Yi Seong-gye's sons fought over who would be the next king, and in 1398 his fifth son, Yi Bang-won, killed two of his half-brothers and their supporters. The old king was so disgusted that he gave up the throne and left for his old home in the north.",
+   "The new king kept sending messengers to beg his father to come back, and according to the legend, the angry old king kept killing or locking up the messengers. [chuckle] Koreans still have an expression, \"a messenger to Hamheung\", for someone you send off and who never comes back."
+  ],
+  "id": 58,
+  "sents": [
+   {
+    "t": "The new dynasty had drama on day one.",
+    "end": false
+   },
+   {
+    "t": "Yi Seong-gye's sons fought over who would be the next king, and in 1398 his fifth son, Yi Bang-won, killed two of his half-brothers and their supporters.",
+    "end": false
+   },
+   {
+    "t": "The old king was so disgusted that he gave up the throne and left for his old home in the north.",
+    "end": true
+   },
+   {
+    "t": "The new king kept sending messengers to beg his father to come back, and according to the legend, the angry old king kept killing or locking up the messengers. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Koreans still have an expression, \"a messenger to Hamheung\", for someone you send off and who never comes back.",
+    "end": true
+   }
+  ],
+  "b0": 227,
+  "b1": 231
+ },
+ {
+  "ch": 9,
+  "chTitle": "The general who turned around (K15)",
+  "tag": "DESK",
+  "paras": [
+   "That's the original \"left on read\", except with swords. [laugh] And by the way, the brother-killing son? He became a pretty good king. And he was Sejong's father. Hold on to that."
+  ],
+  "id": 59,
+  "sents": [
+   {
+    "t": "That's the original \"left on read\", except with swords. [laugh]",
+    "end": false
+   },
+   {
+    "t": "And by the way, the brother-killing son?",
+    "end": false
+   },
+   {
+    "t": "He became a pretty good king.",
+    "end": false
+   },
+   {
+    "t": "And he was Sejong's father.",
+    "end": false
+   },
+   {
+    "t": "Hold on to that.",
+    "end": true
+   }
+  ],
+  "b0": 232,
+  "b1": 236
+ },
+ {
+  "ch": 9,
+  "chTitle": "The general who turned around (K15)",
+  "tag": "SCENE: học giả Joseon đội mũ gat đen bằng lông ngựa, đủ kiểu mũ trên kệ",
+  "paras": [
+   "Joseon was built on strict Confucian rules: respect your parents, respect the king, study the classics, and know your place. The top class were the yangban, scholar-officials who studied for years to pass government exams.",
+   "And Joseon men loved hats. There were hats for officials, hats for scholars, hats for mourning, hats for weddings, tall black hats made of horsehair. Some Western visitors in the eighteen hundreds joked that Korea was a kingdom of hats. When a Korean zombie series on Netflix came out a few years ago, people around the world suddenly got obsessed with those hats. [laugh]"
+  ],
+  "id": 60,
+  "sents": [
+   {
+    "t": "Joseon was built on strict Confucian rules: respect your parents, respect the king, study the classics, and know your place.",
+    "end": false
+   },
+   {
+    "t": "The top class were the yangban, scholar-officials who studied for years to pass government exams.",
+    "end": true
+   },
+   {
+    "t": "And Joseon men loved hats.",
+    "end": false
+   },
+   {
+    "t": "There were hats for officials, hats for scholars, hats for mourning, hats for weddings, tall black hats made of horsehair.",
+    "end": false
+   },
+   {
+    "t": "Some Western visitors in the eighteen hundreds joked that Korea was a kingdom of hats.",
+    "end": false
+   },
+   {
+    "t": "When a Korean zombie series on Netflix came out a few years ago, people around the world suddenly got obsessed with those hats. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 237,
+  "b1": 242
+ },
+ {
+  "ch": 10,
+  "chTitle": "Sejong: the king who invented an alphabet (K16, K17)",
+  "tag": "SCENE: vua Sejong ngồi giữa các học giả, cầm cuộn giấy có chữ Hangul",
+  "paras": [
+   "And now we get to the most loved person in Korean history. King Sejong the Great, who ruled from 1418. He's on the ten thousand won bill, there's a giant statue of him in the middle of Seoul, and honestly, he earned it.",
+   "Back then, Koreans wrote with Chinese characters. And Chinese characters are amazing, but there are thousands of them, and learning them took years. So reading and writing was basically a VIP club for rich nobles. [chuckle]",
+   "Sejong thought that was unfair. So he and his scholars created a brand new alphabet, designed specifically for the Korean language. It was finished in 1443 and announced in 1446. Today we call it Hangul."
+  ],
+  "id": 61,
+  "sents": [
+   {
+    "t": "And now we get to the most loved person in Korean history.",
+    "end": false
+   },
+   {
+    "t": "King Sejong the Great, who ruled from 1418.",
+    "end": false
+   },
+   {
+    "t": "He's on the ten thousand won bill, there's a giant statue of him in the middle of Seoul, and honestly, he earned it.",
+    "end": true
+   },
+   {
+    "t": "Back then, Koreans wrote with Chinese characters.",
+    "end": false
+   },
+   {
+    "t": "And Chinese characters are amazing, but there are thousands of them, and learning them took years.",
+    "end": false
+   },
+   {
+    "t": "So reading and writing was basically a VIP club for rich nobles. [chuckle]",
+    "end": true
+   },
+   {
+    "t": "Sejong thought that was unfair.",
+    "end": false
+   },
+   {
+    "t": "So he and his scholars created a brand new alphabet, designed specifically for the Korean language.",
+    "end": false
+   },
+   {
+    "t": "It was finished in 1443 and announced in 1446.",
+    "end": false
+   },
+   {
+    "t": "Today we call it Hangul.",
+    "end": true
+   }
+  ],
+  "b0": 243,
+  "b1": 252
+ },
+ {
+  "ch": 10,
+  "chTitle": "Sejong: the king who invented an alphabet (K16, K17)",
+  "tag": "SCENE: chữ Hangul bay lên, mỗi chữ gắn với hình miệng và lưỡi",
+  "paras": [
+   "And it's clever. Some of the consonants are shaped like the mouth and tongue when you make that sound. The book that introduced it even says: a smart person can learn this before the morning is over, and a slow person can learn it in ten days. [laugh]"
+  ],
+  "id": 62,
+  "sents": [
+   {
+    "t": "And it's clever.",
+    "end": false
+   },
+   {
+    "t": "Some of the consonants are shaped like the mouth and tongue when you make that sound.",
+    "end": false
+   },
+   {
+    "t": "The book that introduced it even says: a smart person can learn this before the morning is over, and a slow person can learn it in ten days. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 253,
+  "b1": 255
+ },
+ {
+  "ch": 10,
+  "chTitle": "Sejong: the king who invented an alphabet (K16, K17)",
+  "tag": "DESK",
+  "paras": [
+   "That's a very confident product description. And kind of true. People online regularly say they learned to read Hangul in an afternoon. The talking part takes longer. Much longer. [laugh]"
+  ],
+  "id": 63,
+  "sents": [
+   {
+    "t": "That's a very confident product description.",
+    "end": false
+   },
+   {
+    "t": "And kind of true.",
+    "end": false
+   },
+   {
+    "t": "People online regularly say they learned to read Hangul in an afternoon.",
+    "end": false
+   },
+   {
+    "t": "The talking part takes longer.",
+    "end": false
+   },
+   {
+    "t": "Much longer. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 256,
+  "b1": 260
+ },
+ {
+  "ch": 10,
+  "chTitle": "Sejong: the king who invented an alphabet (K16, K17)",
+  "tag": "SCENE: các quan quý tộc khoanh tay, nhăn mặt nhìn chữ Hangul",
+  "paras": [
+   "Not everyone loved it. A lot of the scholar elite thought it was beneath them. If anyone can read, what's so special about us? [chuckle] So for centuries, Hangul was looked down on, used mostly by women, kids and ordinary people, while official business stayed in Chinese.",
+   "It only got official status in 1894, and became the everyday script in the twentieth century. Today Korea has one of the highest literacy rates in the world. Sejong won. It just took five hundred years to load. [laugh]"
+  ],
+  "id": 64,
+  "sents": [
+   {
+    "t": "Not everyone loved it.",
+    "end": false
+   },
+   {
+    "t": "A lot of the scholar elite thought it was beneath them.",
+    "end": false
+   },
+   {
+    "t": "If anyone can read, what's so special about us? [chuckle]",
+    "end": false
+   },
+   {
+    "t": "So for centuries, Hangul was looked down on, used mostly by women, kids and ordinary people, while official business stayed in Chinese.",
+    "end": true
+   },
+   {
+    "t": "It only got official status in 1894, and became the everyday script in the twentieth century.",
+    "end": false
+   },
+   {
+    "t": "Today Korea has one of the highest literacy rates in the world.",
+    "end": false
+   },
+   {
+    "t": "Sejong won.",
+    "end": false
+   },
+   {
+    "t": "It just took five hundred years to load. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 261,
+  "b1": 268
+ },
+ {
+  "ch": 10,
+  "chTitle": "Sejong: the king who invented an alphabet (K16, K17)",
+  "tag": "SCENE: Sejong cạnh chiếc vũ lượng kế (cái ống đo mưa)",
+  "paras": [
+   "Oh, and in his free time, his reign also produced a standard rain gauge in 1441, to measure rainfall across the country. Most of us can't keep a houseplant alive. [chuckle]"
+  ],
+  "id": 65,
+  "sents": [
+   {
+    "t": "Oh, and in his free time, his reign also produced a standard rain gauge in 1441, to measure rainfall across the country.",
+    "end": false
+   },
+   {
+    "t": "Most of us can't keep a houseplant alive. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 269,
+  "b1": 270
+ },
+ {
+  "ch": 10,
+  "chTitle": "Sejong: the king who invented an alphabet (K16, K17)",
+  "tag": "SCENE: Jang Yeong-sil cạnh đồng hồ nước tự động, bánh răng, con rối gõ chuông",
+  "paras": [
+   "Sejong also loved smart people, no matter where they came from. His best inventor, Jang Yeong-sil, was born in a low-status family, and Sejong promoted him anyway. Jang built a self-striking water clock, where little figures automatically rang bells and drums to tell the time, plus sundials and astronomy instruments."
+  ],
+  "id": 66,
+  "sents": [
+   {
+    "t": "Sejong also loved smart people, no matter where they came from.",
+    "end": false
+   },
+   {
+    "t": "His best inventor, Jang Yeong-sil, was born in a low-status family, and Sejong promoted him anyway.",
+    "end": false
+   },
+   {
+    "t": "Jang built a self-striking water clock, where little figures automatically rang bells and drums to tell the time, plus sundials and astronomy instruments.",
+    "end": true
+   }
+  ],
+  "b0": 271,
+  "b1": 273
+ },
+ {
+  "ch": 10,
+  "chTitle": "Sejong: the king who invented an alphabet (K16, K17)",
+  "tag": "DESK",
+  "paras": [
+   "A fifteenth century king spotted talent based on skills, not family background. [chuckle] Some HR departments today still haven't caught up."
+  ],
+  "id": 67,
+  "sents": [
+   {
+    "t": "A fifteenth century king spotted talent based on skills, not family background. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Some HR departments today still haven't caught up.",
+    "end": true
+   }
+  ],
+  "b0": 274,
+  "b1": 275
+ },
+ {
+  "ch": 10,
+  "chTitle": "Sejong: the king who invented an alphabet (K16, K17)",
+  "tag": "SCENE: sử quan cầm bút ghi chép bên cạnh vua ngã ngựa",
+  "paras": [
+   "Joseon also had a very serious obsession with record keeping. Royal historians wrote down what the king said and did every single day, and kings were not allowed to read what was written about them. The result is the Annals of the Joseon Dynasty, covering about four hundred seventy years, now on UNESCO's Memory of the World list.",
+   "And my favorite entry. Sejong's father, King Taejong, once fell off his horse while hunting. He got up, looked around, and said: don't let the historian write this down. The historian wrote down that he fell off his horse. And then wrote down that the king said not to write it down. [laugh]"
+  ],
+  "id": 68,
+  "sents": [
+   {
+    "t": "Joseon also had a very serious obsession with record keeping.",
+    "end": false
+   },
+   {
+    "t": "Royal historians wrote down what the king said and did every single day, and kings were not allowed to read what was written about them.",
+    "end": false
+   },
+   {
+    "t": "The result is the Annals of the Joseon Dynasty, covering about four hundred seventy years, now on UNESCO's Memory of the World list.",
+    "end": true
+   },
+   {
+    "t": "And my favorite entry.",
+    "end": false
+   },
+   {
+    "t": "Sejong's father, King Taejong, once fell off his horse while hunting.",
+    "end": false
+   },
+   {
+    "t": "He got up, looked around, and said: don't let the historian write this down.",
+    "end": false
+   },
+   {
+    "t": "The historian wrote down that he fell off his horse.",
+    "end": false
+   },
+   {
+    "t": "And then wrote down that the king said not to write it down. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 276,
+  "b1": 283
+ },
+ {
+  "ch": 10,
+  "chTitle": "Sejong: the king who invented an alphabet (K16, K17)",
+  "tag": "DESK",
+  "paras": [
+   "That's the most powerful man in the country getting roasted by his own note-taker. [laugh] Honestly, I respect that historian more than most kings in this video."
+  ],
+  "id": 69,
+  "sents": [
+   {
+    "t": "That's the most powerful man in the country getting roasted by his own note-taker. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Honestly, I respect that historian more than most kings in this video.",
+    "end": true
+   }
+  ],
+  "b0": 284,
+  "b1": 285
+ },
+ {
+  "ch": 11,
+  "chTitle": "Hideyoshi again (sorry) (K18)",
+  "tag": "DESK",
+  "paras": [
+   "Okay. If you watched my Japan video, you know what's coming. And I'm sorry in advance. [chuckle]"
+  ],
+  "id": 70,
+  "sents": [
+   {
+    "t": "Okay.",
+    "end": false
+   },
+   {
+    "t": "If you watched my Japan video, you know what's coming.",
+    "end": false
+   },
+   {
+    "t": "And I'm sorry in advance. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 286,
+  "b1": 288
+ },
+ {
+  "ch": 11,
+  "chTitle": "Hideyoshi again (sorry) (K18)",
+  "tag": "MAP: quân Nhật đổ bộ Busan năm 1592, mũi tên tràn lên phía Bắc chiếm Seoul",
+  "paras": [
+   "In 1592 Toyotomi Hideyoshi, the former peasant who now ruled Japan, decided to conquer China. And the road to China went straight through Korea. He sent about one hundred fifty-eight thousand soldiers, and they landed at Busan.",
+   "The Japanese army had years of civil war experience and lots of guns. They took Seoul within about three weeks. The king fled north. On land, it was a disaster."
+  ],
+  "id": 71,
+  "sents": [
+   {
+    "t": "In 1592 Toyotomi Hideyoshi, the former peasant who now ruled Japan, decided to conquer China.",
+    "end": false
+   },
+   {
+    "t": "And the road to China went straight through Korea.",
+    "end": false
+   },
+   {
+    "t": "He sent about one hundred fifty-eight thousand soldiers, and they landed at Busan.",
+    "end": true
+   },
+   {
+    "t": "The Japanese army had years of civil war experience and lots of guns.",
+    "end": false
+   },
+   {
+    "t": "They took Seoul within about three weeks.",
+    "end": false
+   },
+   {
+    "t": "The king fled north.",
+    "end": false
+   },
+   {
+    "t": "On land, it was a disaster.",
+    "end": true
+   }
+  ],
+  "b0": 289,
+  "b1": 295
+ },
+ {
+  "ch": 11,
+  "chTitle": "Hideyoshi again (sorry) (K18)",
+  "tag": "SCENE: đô đốc Yi Sun-sin đứng trên mũi thuyền rùa, giơ kiếm chỉ huy",
+  "paras": [
+   "At sea, it was a completely different story, because of one man. Admiral Yi Sun-sin.",
+   "He had these ships called turtle ships, covered with a roof full of iron spikes, so enemy soldiers couldn't jump on board, with a dragon head at the front that could fire cannons or blow smoke. [chuckle] Basically a floating hedgehog with a flamethrower.",
+   "Yi kept destroying Japanese fleets, cutting off their supplies. An army that can't get food and gunpowder can't keep fighting. Meanwhile Ming China sent armies to help, and ordinary Koreans formed militias called the righteous armies."
+  ],
+  "id": 72,
+  "sents": [
+   {
+    "t": "At sea, it was a completely different story, because of one man.",
+    "end": false
+   },
+   {
+    "t": "Admiral Yi Sun-sin.",
+    "end": true
+   },
+   {
+    "t": "He had these ships called turtle ships, covered with a roof full of iron spikes, so enemy soldiers couldn't jump on board, with a dragon head at the front that could fire cannons or blow smoke. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Basically a floating hedgehog with a flamethrower.",
+    "end": true
+   },
+   {
+    "t": "Yi kept destroying Japanese fleets, cutting off their supplies.",
+    "end": false
+   },
+   {
+    "t": "An army that can't get food and gunpowder can't keep fighting.",
+    "end": false
+   },
+   {
+    "t": "Meanwhile Ming China sent armies to help, and ordinary Koreans formed militias called the righteous armies.",
+    "end": true
+   }
+  ],
+  "b0": 296,
+  "b1": 302
+ },
+ {
+  "ch": 11,
+  "chTitle": "Hideyoshi again (sorry) (K18)",
+  "tag": "SCENE: Yi Sun-sin trước 13 chiến thuyền, phía xa là hàng trăm thuyền Nhật",
+  "paras": [
+   "And then comes the craziest part. Yi was thrown in prison after political enemies at court accused him of disobeying orders. [chuckle] Yes. They jailed their best admiral in the middle of a war. While he was gone, the Korean navy was nearly wiped out.",
+   "So they let him out, and in 1597 he was left with thirteen ships. Thirteen. At the battle of Myeongnyang, he faced around a hundred thirty Japanese warships, used the fast currents of a narrow strait, and won."
+  ],
+  "id": 73,
+  "sents": [
+   {
+    "t": "And then comes the craziest part.",
+    "end": false
+   },
+   {
+    "t": "Yi was thrown in prison after political enemies at court accused him of disobeying orders. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Yes.",
+    "end": false
+   },
+   {
+    "t": "They jailed their best admiral in the middle of a war.",
+    "end": false
+   },
+   {
+    "t": "While he was gone, the Korean navy was nearly wiped out.",
+    "end": true
+   },
+   {
+    "t": "So they let him out, and in 1597 he was left with thirteen ships.",
+    "end": false
+   },
+   {
+    "t": "Thirteen.",
+    "end": false
+   },
+   {
+    "t": "At the battle of Myeongnyang, he faced around a hundred thirty Japanese warships, used the fast currents of a narrow strait, and won.",
+    "end": true
+   }
+  ],
+  "b0": 303,
+  "b1": 310
+ },
+ {
+  "ch": 11,
+  "chTitle": "Hideyoshi again (sorry) (K18)",
+  "tag": "DESK",
+  "paras": [
+   "Thirteen against a hundred thirty, and he won. That's not a battle, that's a movie. [laugh] It actually is a movie. It's one of the biggest films in Korean box office history."
+  ],
+  "id": 74,
+  "sents": [
+   {
+    "t": "Thirteen against a hundred thirty, and he won.",
+    "end": false
+   },
+   {
+    "t": "That's not a battle, that's a movie. [laugh]",
+    "end": false
+   },
+   {
+    "t": "It actually is a movie.",
+    "end": false
+   },
+   {
+    "t": "It's one of the biggest films in Korean box office history.",
+    "end": true
+   }
+  ],
+  "b0": 311,
+  "b1": 314
+ },
+ {
+  "ch": 11,
+  "chTitle": "Hideyoshi again (sorry) (K18)",
+  "tag": "SCENE: trận Noryang, Yi Sun-sin trúng đạn, dặn lính che mình bằng tấm khiên",
+  "paras": [
+   "In 1598, at the very last big battle of the war, Yi was hit by a bullet. His last words were reportedly: the battle is at its height, don't announce my death. His men kept fighting and won.",
+   "Hideyoshi had died a few months earlier, and Japan pulled out. Korea survived, but the country was devastated: burned cities, ruined farms, huge numbers of people dead or taken to Japan. Yi Sun-sin is still Korea's greatest national hero, and you can see his statue right next to Sejong in central Seoul."
+  ],
+  "id": 75,
+  "sents": [
+   {
+    "t": "In 1598, at the very last big battle of the war, Yi was hit by a bullet.",
+    "end": false
+   },
+   {
+    "t": "His last words were reportedly: the battle is at its height, don't announce my death.",
+    "end": false
+   },
+   {
+    "t": "His men kept fighting and won.",
+    "end": true
+   },
+   {
+    "t": "Hideyoshi had died a few months earlier, and Japan pulled out.",
+    "end": false
+   },
+   {
+    "t": "Korea survived, but the country was devastated: burned cities, ruined farms, huge numbers of people dead or taken to Japan.",
+    "end": false
+   },
+   {
+    "t": "Yi Sun-sin is still Korea's greatest national hero, and you can see his statue right next to Sejong in central Seoul.",
+    "end": true
+   }
+  ],
+  "b0": 315,
+  "b1": 320
+ },
+ {
+  "ch": 11,
+  "chTitle": "Hideyoshi again (sorry) (K18)",
+  "tag": "SCENE: thợ gốm Hàn bị đưa sang Nhật, ngồi bên lò gốm Arita",
+  "paras": [
+   "There's another strange side effect of this war. The Japanese took thousands of Korean potters back to Japan with them. Some of them, like a potter called Yi Sam-pyeong, started making porcelain in a town called Arita, which became one of Japan's most famous pottery traditions.",
+   "That's why some people call the Imjin War the pottery war. Kind of a dark way for Japanese ceramics to get a level up."
+  ],
+  "id": 76,
+  "sents": [
+   {
+    "t": "There's another strange side effect of this war.",
+    "end": false
+   },
+   {
+    "t": "The Japanese took thousands of Korean potters back to Japan with them.",
+    "end": false
+   },
+   {
+    "t": "Some of them, like a potter called Yi Sam-pyeong, started making porcelain in a town called Arita, which became one of Japan's most famous pottery traditions.",
+    "end": true
+   },
+   {
+    "t": "That's why some people call the Imjin War the pottery war.",
+    "end": false
+   },
+   {
+    "t": "Kind of a dark way for Japanese ceramics to get a level up.",
+    "end": true
+   }
+  ],
+  "b0": 321,
+  "b1": 325
+ },
+ {
+  "ch": 11,
+  "chTitle": "Hideyoshi again (sorry) (K18)",
+  "tag": "SCENE: bản sao thuyền rùa trong bảo tàng, khách chụp ảnh",
+  "paras": [
+   "Funny thing: not a single original turtle ship survived. Every turtle ship you see today is a reconstruction, and historians still argue about exactly what they looked like inside. [chuckle] The most famous warship in Korean history, and nobody has the blueprint."
+  ],
+  "id": 77,
+  "sents": [
+   {
+    "t": "Funny thing: not a single original turtle ship survived.",
+    "end": false
+   },
+   {
+    "t": "Every turtle ship you see today is a reconstruction, and historians still argue about exactly what they looked like inside. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "The most famous warship in Korean history, and nobody has the blueprint.",
+    "end": true
+   }
+  ],
+  "b0": 326,
+  "b1": 328
+ },
+ {
+  "ch": 12,
+  "chTitle": "Nine bows in the snow (K19)",
+  "tag": "MAP: quân Mãn Châu từ phía Bắc tràn xuống năm 1627 và 1636",
+  "paras": [
+   "Korea barely had time to rebuild before the next problem arrived from the north. The Manchus, who were about to conquer China, invaded Korea in 1627 and again in 1636."
+  ],
+  "id": 78,
+  "sents": [
+   {
+    "t": "Korea barely had time to rebuild before the next problem arrived from the north.",
+    "end": false
+   },
+   {
+    "t": "The Manchus, who were about to conquer China, invaded Korea in 1627 and again in 1636.",
+    "end": true
+   }
+  ],
+  "b0": 329,
+  "b1": 330
+ },
+ {
+  "ch": 12,
+  "chTitle": "Nine bows in the snow (K19)",
+  "tag": "SCENE: vua Injo quỳ dập đầu trước Hoàng Thái Cực trên bục cao, tuyết rơi",
+  "paras": [
+   "The second time, King Injo hid in a mountain fortress for about forty-seven days, in winter, until he had no choice. In early 1637 he came out and had to bow to the Manchu ruler Hong Taiji: kneel three times, and touch his head to the ground nine times.",
+   "The Manchus even made the Koreans put up a monument celebrating how nice the Manchus had been to them. It's still there, in Seoul. [chuckle] Imagine having to build a statue for your own embarrassment."
+  ],
+  "id": 79,
+  "sents": [
+   {
+    "t": "The second time, King Injo hid in a mountain fortress for about forty-seven days, in winter, until he had no choice.",
+    "end": false
+   },
+   {
+    "t": "In early 1637 he came out and had to bow to the Manchu ruler Hong Taiji: kneel three times, and touch his head to the ground nine times.",
+    "end": true
+   },
+   {
+    "t": "The Manchus even made the Koreans put up a monument celebrating how nice the Manchus had been to them.",
+    "end": false
+   },
+   {
+    "t": "It's still there, in Seoul. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Imagine having to build a statue for your own embarrassment.",
+    "end": true
+   }
+  ],
+  "b0": 331,
+  "b1": 335
+ },
+ {
+  "ch": 12,
+  "chTitle": "Nine bows in the snow (K19)",
+  "tag": "DESK",
+  "paras": [
+   "This one hurt Korean pride for a very long time. And it helps explain what Joseon did next."
+  ],
+  "id": 80,
+  "sents": [
+   {
+    "t": "This one hurt Korean pride for a very long time.",
+    "end": false
+   },
+   {
+    "t": "And it helps explain what Joseon did next.",
+    "end": true
+   }
+  ],
+  "b0": 336,
+  "b1": 337
+ },
+ {
+  "ch": 12,
+  "chTitle": "Nine bows in the snow (K19)",
+  "tag": "SCENE: thuỷ thủ Hà Lan Hendrick Hamel dạt vào bờ biển Jeju, dân làng nhìn tò mò",
+  "paras": [
+   "While Joseon was closing itself off, the outside world sometimes washed up on the beach by accident. In 1653 a Dutch trading ship wrecked on Jeju Island, and the survivors, including a sailor named Hendrick Hamel, were not allowed to leave. For thirteen years.",
+   "They were moved around the country, made to work, and sometimes shown off to curious locals who had never seen a European. [chuckle] Finally, in 1666, a group of them escaped in a small boat to Japan. Hamel wrote a book about his time in Korea, one of the first descriptions of Korea ever read in Europe."
+  ],
+  "id": 81,
+  "sents": [
+   {
+    "t": "While Joseon was closing itself off, the outside world sometimes washed up on the beach by accident.",
+    "end": false
+   },
+   {
+    "t": "In 1653 a Dutch trading ship wrecked on Jeju Island, and the survivors, including a sailor named Hendrick Hamel, were not allowed to leave.",
+    "end": false
+   },
+   {
+    "t": "For thirteen years.",
+    "end": true
+   },
+   {
+    "t": "They were moved around the country, made to work, and sometimes shown off to curious locals who had never seen a European. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Finally, in 1666, a group of them escaped in a small boat to Japan.",
+    "end": false
+   },
+   {
+    "t": "Hamel wrote a book about his time in Korea, one of the first descriptions of Korea ever read in Europe.",
+    "end": true
+   }
+  ],
+  "b0": 338,
+  "b1": 343
+ },
+ {
+  "ch": 12,
+  "chTitle": "Nine bows in the snow (K19)",
+  "tag": "DESK",
+  "paras": [
+   "Imagine being shipwrecked, stuck for thirteen years, and your revenge is writing a travel blog. [laugh] Five stars for the food, one star for the visa policy."
+  ],
+  "id": 82,
+  "sents": [
+   {
+    "t": "Imagine being shipwrecked, stuck for thirteen years, and your revenge is writing a travel blog. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Five stars for the food, one star for the visa policy.",
+    "end": true
+   }
+  ],
+  "b0": 344,
+  "b1": 345
+ },
+ {
+  "ch": 12,
+  "chTitle": "Nine bows in the snow (K19)",
+  "tag": "SCENE: vua Yeongjo đứng trước chiếc rương gạo lớn, quan lại cúi đầu",
+  "paras": [
+   "The next century of Joseon had one of the darkest family stories in Korean history. In 1762, King Yeongjo had his own son, Crown Prince Sado, who was reportedly violent and mentally ill, locked inside a wooden rice chest. Sado died after eight days. It's been turned into many dramas and movies, and it's still argued about today."
+  ],
+  "id": 83,
+  "sents": [
+   {
+    "t": "The next century of Joseon had one of the darkest family stories in Korean history.",
+    "end": false
+   },
+   {
+    "t": "In 1762, King Yeongjo had his own son, Crown Prince Sado, who was reportedly violent and mentally ill, locked inside a wooden rice chest.",
+    "end": false
+   },
+   {
+    "t": "Sado died after eight days.",
+    "end": false
+   },
+   {
+    "t": "It's been turned into many dramas and movies, and it's still argued about today.",
+    "end": true
+   }
+  ],
+  "b0": 346,
+  "b1": 349
+ },
+ {
+  "ch": 12,
+  "chTitle": "Nine bows in the snow (K19)",
+  "tag": "SCENE: vua Jeongjo trước pháo đài Hwaseong ở Suwon",
+  "paras": [
+   "Sado's son became King Jeongjo, one of the most capable kings of the late Joseon. He built Hwaseong Fortress in the city of Suwon, partly to honor his father, and it's now on the UNESCO list. A tragedy turned into a fortress."
+  ],
+  "id": 84,
+  "sents": [
+   {
+    "t": "Sado's son became King Jeongjo, one of the most capable kings of the late Joseon.",
+    "end": false
+   },
+   {
+    "t": "He built Hwaseong Fortress in the city of Suwon, partly to honor his father, and it's now on the UNESCO list.",
+    "end": false
+   },
+   {
+    "t": "A tragedy turned into a fortress.",
+    "end": true
+   }
+  ],
+  "b0": 350,
+  "b1": 352
+ },
+ {
+  "ch": 13,
+  "chTitle": "The hermit kingdom (K20)",
+  "tag": "MAP: Triều Tiên đóng cửa, tàu phương Tây quay đầu, nhãn \"HERMIT KINGDOM\"",
+  "paras": [
+   "After all those invasions, Joseon basically decided: no more foreigners. Trade with China and a bit with Japan, and that's it. In the 1800s, Westerners started calling Korea the Hermit Kingdom. [chuckle] The country that left everyone on read."
+  ],
+  "id": 85,
+  "sents": [
+   {
+    "t": "After all those invasions, Joseon basically decided: no more foreigners.",
+    "end": false
+   },
+   {
+    "t": "Trade with China and a bit with Japan, and that's it.",
+    "end": false
+   },
+   {
+    "t": "In the 1800s, Westerners started calling Korea the Hermit Kingdom. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "The country that left everyone on read.",
+    "end": true
+   }
+  ],
+  "b0": 353,
+  "b1": 356
+ },
+ {
+  "ch": 13,
+  "chTitle": "The hermit kingdom (K20)",
+  "tag": "SCENE: tàu buôn Mỹ General Sherman mắc cạn trên sông, dân Bình Nhưỡng cầm đuốc",
+  "paras": [
+   "Westerners kept knocking anyway. In 1866 an American merchant ship called the General Sherman sailed up the river toward Pyongyang, demanding trade. It ended badly. The ship got stuck, there was fighting, and the locals burned it.",
+   "That same year, France attacked to punish Korea for executing French Catholic missionaries. In 1871, the United States sent warships too. Korea lost the battles, but both times the foreigners went home without a trade treaty."
+  ],
+  "id": 86,
+  "sents": [
+   {
+    "t": "Westerners kept knocking anyway.",
+    "end": false
+   },
+   {
+    "t": "In 1866 an American merchant ship called the General Sherman sailed up the river toward Pyongyang, demanding trade.",
+    "end": false
+   },
+   {
+    "t": "It ended badly.",
+    "end": false
+   },
+   {
+    "t": "The ship got stuck, there was fighting, and the locals burned it.",
+    "end": true
+   },
+   {
+    "t": "That same year, France attacked to punish Korea for executing French Catholic missionaries.",
+    "end": false
+   },
+   {
+    "t": "In 1871, the United States sent warships too.",
+    "end": false
+   },
+   {
+    "t": "Korea lost the battles, but both times the foreigners went home without a trade treaty.",
+    "end": true
+   }
+  ],
+  "b0": 357,
+  "b1": 363
+ },
+ {
+  "ch": 13,
+  "chTitle": "The hermit kingdom (K20)",
+  "tag": "DESK",
+  "paras": [
+   "So Korea kept the door shut. [chuckle] And then the neighbor that had just opened its own door, and modernized really fast, came knocking. Japan."
+  ],
+  "id": 87,
+  "sents": [
+   {
+    "t": "So Korea kept the door shut. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "And then the neighbor that had just opened its own door, and modernized really fast, came knocking.",
+    "end": false
+   },
+   {
+    "t": "Japan.",
+    "end": true
+   }
+  ],
+  "b0": 364,
+  "b1": 366
+ },
+ {
+  "ch": 13,
+  "chTitle": "The hermit kingdom (K20)",
+  "tag": "SCENE: bia đá chống phương Tây dựng ở ngã ba đường",
+  "paras": [
+   "Inside Korea, the government was ruled by the king's father, known as the Daewongun, the Grand Prince. He was strongly against foreign influence. In 1866 his government killed thousands of Korean Catholics, along with French priests. And after the American attack in 1871, he put up stone monuments around the country that basically said: Western barbarians are invading, and anyone who wants peace with them is a traitor."
+  ],
+  "id": 88,
+  "sents": [
+   {
+    "t": "Inside Korea, the government was ruled by the king's father, known as the Daewongun, the Grand Prince.",
+    "end": false
+   },
+   {
+    "t": "He was strongly against foreign influence.",
+    "end": false
+   },
+   {
+    "t": "In 1866 his government killed thousands of Korean Catholics, along with French priests.",
+    "end": false
+   },
+   {
+    "t": "And after the American attack in 1871, he put up stone monuments around the country that basically said: Western barbarians are invading, and anyone who wants peace with them is a traitor.",
+    "end": true
+   }
+  ],
+  "b0": 367,
+  "b1": 370
+ },
+ {
+  "ch": 13,
+  "chTitle": "The hermit kingdom (K20)",
+  "tag": "DESK",
+  "paras": [
+   "Not exactly a welcome mat. [chuckle]"
+  ],
+  "id": 89,
+  "sents": [
+   {
+    "t": "Not exactly a welcome mat. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 371,
+  "b1": 371
+ },
+ {
+  "ch": 14,
+  "chTitle": "The queen, the empire and the end (K21, K22)",
+  "tag": "SCENE: hoàng hậu Min đứng thẳng, nghiêm nghị, trong cung",
+  "paras": [
+   "In 1876 Japan forced Joseon to sign an unequal treaty, the same kind of deal the Americans had forced on Japan twenty years earlier. Now China, Japan and Russia were all fighting over who would control Korea.",
+   "One of the people trying to play them against each other was Queen Min, a sharp and powerful political figure. She leaned toward Russia to keep Japan out. And in 1895, Japanese agents broke into the palace and murdered her."
+  ],
+  "id": 90,
+  "sents": [
+   {
+    "t": "In 1876 Japan forced Joseon to sign an unequal treaty, the same kind of deal the Americans had forced on Japan twenty years earlier.",
+    "end": false
+   },
+   {
+    "t": "Now China, Japan and Russia were all fighting over who would control Korea.",
+    "end": true
+   },
+   {
+    "t": "One of the people trying to play them against each other was Queen Min, a sharp and powerful political figure.",
+    "end": false
+   },
+   {
+    "t": "She leaned toward Russia to keep Japan out.",
+    "end": false
+   },
+   {
+    "t": "And in 1895, Japanese agents broke into the palace and murdered her.",
+    "end": true
+   }
+  ],
+  "b0": 372,
+  "b1": 376
+ },
+ {
+  "ch": 14,
+  "chTitle": "The queen, the empire and the end (K21, K22)",
+  "tag": "SCENE: vua Gojong mặc long bào kiểu đế quốc, tuyên bố Đại Hàn Đế quốc",
+  "paras": [
+   "In 1897 King Gojong declared the Korean Empire, to show Korea was an independent country, equal to China and Japan. It was a brave move, but there wasn't enough power behind it.",
+   "In 1905 Japan beat Russia, made Korea a protectorate, and in 1910 it annexed Korea completely. After more than five hundred years, Joseon was over."
+  ],
+  "id": 91,
+  "sents": [
+   {
+    "t": "In 1897 King Gojong declared the Korean Empire, to show Korea was an independent country, equal to China and Japan.",
+    "end": false
+   },
+   {
+    "t": "It was a brave move, but there wasn't enough power behind it.",
+    "end": true
+   },
+   {
+    "t": "In 1905 Japan beat Russia, made Korea a protectorate, and in 1910 it annexed Korea completely.",
+    "end": false
+   },
+   {
+    "t": "After more than five hundred years, Joseon was over.",
+    "end": true
+   }
+  ],
+  "b0": 377,
+  "b1": 380
+ },
+ {
+  "ch": 14,
+  "chTitle": "The queen, the empire and the end (K21, K22)",
+  "tag": "SCENE: vua Gojong cầm tách cà phê, cung điện có bóng đèn điện chớp chớp",
+  "paras": [
+   "Gojong himself was actually curious about the modern world. In 1887 his palace, Gyeongbokgung, got electric lights, one of the first places in East Asia to have them. And Gojong is famous for being one of the first Koreans to fall in love with coffee. [chuckle]"
+  ],
+  "id": 92,
+  "sents": [
+   {
+    "t": "Gojong himself was actually curious about the modern world.",
+    "end": false
+   },
+   {
+    "t": "In 1887 his palace, Gyeongbokgung, got electric lights, one of the first places in East Asia to have them.",
+    "end": false
+   },
+   {
+    "t": "And Gojong is famous for being one of the first Koreans to fall in love with coffee. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 381,
+  "b1": 383
+ },
+ {
+  "ch": 14,
+  "chTitle": "The queen, the empire and the end (K21, K22)",
+  "tag": "DESK",
+  "paras": [
+   "So South Korea today, which has more coffee shops than you can imagine, basically started with one king who needed his morning cup. [laugh] Respect."
+  ],
+  "id": 93,
+  "sents": [
+   {
+    "t": "So South Korea today, which has more coffee shops than you can imagine, basically started with one king who needed his morning cup. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Respect.",
+    "end": true
+   }
+  ],
+  "b0": 384,
+  "b1": 385
+ },
+ {
+  "ch": 14,
+  "chTitle": "The queen, the empire and the end (K21, K22)",
+  "tag": "SCENE: nông dân cầm cờ Donghak, mũi tên quân Thanh và quân Nhật cùng đổ vào bán đảo",
+  "paras": [
+   "Things blew up in 1894. Korean farmers, crushed by taxes and corrupt officials, rose up in what's called the Donghak Peasant Revolution. The Joseon government asked China for help to put it down. Japan sent troops too, without being asked. [chuckle] And then China and Japan fought a war with each other, largely on Korean soil. Japan won."
+  ],
+  "id": 94,
+  "sents": [
+   {
+    "t": "Things blew up in 1894.",
+    "end": false
+   },
+   {
+    "t": "Korean farmers, crushed by taxes and corrupt officials, rose up in what's called the Donghak Peasant Revolution.",
+    "end": false
+   },
+   {
+    "t": "The Joseon government asked China for help to put it down.",
+    "end": false
+   },
+   {
+    "t": "Japan sent troops too, without being asked. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "And then China and Japan fought a war with each other, largely on Korean soil.",
+    "end": false
+   },
+   {
+    "t": "Japan won.",
+    "end": true
+   }
+  ],
+  "b0": 386,
+  "b1": 391
+ },
+ {
+  "ch": 14,
+  "chTitle": "The queen, the empire and the end (K21, K22)",
+  "tag": "SCENE: Ahn Jung-geun đứng trên sân ga Cáp Nhĩ Tân năm 1909",
+  "paras": [
+   "In 1909, a Korean independence fighter named Ahn Jung-geun shot Ito Hirobumi, the former Japanese prime minister who had run Korea as Japan's top official, at a train station in Harbin. Ahn was executed the next year. He's a national hero in Korea today. A year after the shooting, Japan annexed Korea."
+  ],
+  "id": 95,
+  "sents": [
+   {
+    "t": "In 1909, a Korean independence fighter named Ahn Jung-geun shot Ito Hirobumi, the former Japanese prime minister who had run Korea as Japan's top official, at a train station in Harbin.",
+    "end": false
+   },
+   {
+    "t": "Ahn was executed the next year.",
+    "end": false
+   },
+   {
+    "t": "He's a national hero in Korea today.",
+    "end": false
+   },
+   {
+    "t": "A year after the shooting, Japan annexed Korea.",
+    "end": true
+   }
+  ],
+  "b0": 392,
+  "b1": 395
+ },
+ {
+  "ch": 15,
+  "chTitle": "Thirty-five years under Japan (K23)",
+  "tag": "MAP: cả bán đảo đổi sang màu của Nhật, nhãn \"1910 – 1945\"",
+  "paras": [
+   "I'm going to keep the jokes out of this part.",
+   "Japan ruled Korea from 1910 to 1945. It built railways, factories and ports, mostly to serve Japan's own economy and its wars."
+  ],
+  "id": 96,
+  "sents": [
+   {
+    "t": "I'm going to keep the jokes out of this part.",
+    "end": true
+   },
+   {
+    "t": "Japan ruled Korea from 1910 to 1945.",
+    "end": false
+   },
+   {
+    "t": "It built railways, factories and ports, mostly to serve Japan's own economy and its wars.",
+    "end": true
+   }
+  ],
+  "b0": 396,
+  "b1": 398
+ },
+ {
+  "ch": 15,
+  "chTitle": "Thirty-five years under Japan (K23)",
+  "tag": "SCENE: đám đông người Hàn mặc áo trắng giơ cờ Thái Cực, ngày 1/3/1919",
+  "paras": [
+   "On March 1, 1919, Koreans across the country held peaceful protests and read out a declaration of independence. The Japanese authorities crushed the movement, and many protesters were killed or arrested. March First is now a national holiday in South Korea."
+  ],
+  "id": 97,
+  "sents": [
+   {
+    "t": "On March 1, 1919, Koreans across the country held peaceful protests and read out a declaration of independence.",
+    "end": false
+   },
+   {
+    "t": "The Japanese authorities crushed the movement, and many protesters were killed or arrested.",
+    "end": false
+   },
+   {
+    "t": "March First is now a national holiday in South Korea.",
+    "end": true
+   }
+  ],
+  "b0": 399,
+  "b1": 401
+ },
+ {
+  "ch": 15,
+  "chTitle": "Thirty-five years under Japan (K23)",
+  "tag": "SCENE: lớp học cấm tiếng Hàn, bảng ghi \"JAPANESE ONLY\"",
+  "paras": [
+   "Later, especially during the war years, Japan tried to erase Korean identity. Schools pushed the Korean language out, and in 1940 Koreans were pressured to take Japanese-style names. Hundreds of thousands of Koreans were taken for forced labor, and many young women were forced into military brothels, the so-called comfort women system. It's still one of the most painful issues between the two countries today.",
+   "Then, in August 1945, Japan surrendered. Koreans poured into the streets. They were free. For about five minutes."
+  ],
+  "id": 98,
+  "sents": [
+   {
+    "t": "Later, especially during the war years, Japan tried to erase Korean identity.",
+    "end": false
+   },
+   {
+    "t": "Schools pushed the Korean language out, and in 1940 Koreans were pressured to take Japanese-style names.",
+    "end": false
+   },
+   {
+    "t": "Hundreds of thousands of Koreans were taken for forced labor, and many young women were forced into military brothels, the so-called comfort women system.",
+    "end": false
+   },
+   {
+    "t": "It's still one of the most painful issues between the two countries today.",
+    "end": true
+   },
+   {
+    "t": "Then, in August 1945, Japan surrendered.",
+    "end": false
+   },
+   {
+    "t": "Koreans poured into the streets.",
+    "end": false
+   },
+   {
+    "t": "They were free.",
+    "end": false
+   },
+   {
+    "t": "For about five minutes.",
+    "end": true
+   }
+  ],
+  "b0": 402,
+  "b1": 409
+ },
+ {
+  "ch": 15,
+  "chTitle": "Thirty-five years under Japan (K23)",
+  "tag": "SCENE: vận động viên chạy marathon cúi đầu trên bục, che lá cờ trên áo bằng cây non",
+  "paras": [
+   "One story from those years. At the 1936 Berlin Olympics, a Korean runner named Sohn Kee-chung won the gold medal in the marathon. But he had to run for Japan, under a Japanese name, with the Japanese flag on his shirt. On the podium, he kept his head down and covered the flag with the small oak tree he'd been given.",
+   "A Korean newspaper printed his photo with the Japanese flag erased. The newspaper was shut down for it. Sohn later said it was the saddest day of his life, even though he'd just won the Olympics."
+  ],
+  "id": 99,
+  "sents": [
+   {
+    "t": "One story from those years.",
+    "end": false
+   },
+   {
+    "t": "At the 1936 Berlin Olympics, a Korean runner named Sohn Kee-chung won the gold medal in the marathon.",
+    "end": false
+   },
+   {
+    "t": "But he had to run for Japan, under a Japanese name, with the Japanese flag on his shirt.",
+    "end": false
+   },
+   {
+    "t": "On the podium, he kept his head down and covered the flag with the small oak tree he'd been given.",
+    "end": true
+   },
+   {
+    "t": "A Korean newspaper printed his photo with the Japanese flag erased.",
+    "end": false
+   },
+   {
+    "t": "The newspaper was shut down for it.",
+    "end": false
+   },
+   {
+    "t": "Sohn later said it was the saddest day of his life, even though he'd just won the Olympics.",
+    "end": true
+   }
+  ],
+  "b0": 410,
+  "b1": 416
+ },
+ {
+  "ch": 16,
+  "chTitle": "A line drawn in thirty minutes (K24)",
+  "tag": "SCENE: hai sĩ quan Mỹ trẻ cúi xuống tấm bản đồ tạp chí, đồng hồ trên tường",
+  "paras": [
+   "In August 1945, the Soviet Union was already marching into northern Korea. The Americans needed a line to split the job of taking the Japanese surrender. So late one night in Washington, two young American officers, Dean Rusk and Charles Bonesteel, were told to pick one.",
+   "By Rusk's own account, they had about thirty minutes, and they used a National Geographic map. [chuckle] They found the thirty-eighth parallel, saw that it put Seoul on the American side, and said: that one."
+  ],
+  "id": 100,
+  "sents": [
+   {
+    "t": "In August 1945, the Soviet Union was already marching into northern Korea.",
+    "end": false
+   },
+   {
+    "t": "The Americans needed a line to split the job of taking the Japanese surrender.",
+    "end": false
+   },
+   {
+    "t": "So late one night in Washington, two young American officers, Dean Rusk and Charles Bonesteel, were told to pick one.",
+    "end": true
+   },
+   {
+    "t": "By Rusk's own account, they had about thirty minutes, and they used a National Geographic map. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "They found the thirty-eighth parallel, saw that it put Seoul on the American side, and said: that one.",
+    "end": true
+   }
+  ],
+  "b0": 417,
+  "b1": 421
+ },
+ {
+  "ch": 16,
+  "chTitle": "A line drawn in thirty minutes (K24)",
+  "tag": "DESK",
+  "paras": [
+   "Two guys, half an hour, a magazine map. [laugh] And that line is still shaping the lives of nearly eighty million people. Think about that next time someone tells you your little decision at work doesn't matter."
+  ],
+  "id": 101,
+  "sents": [
+   {
+    "t": "Two guys, half an hour, a magazine map. [laugh]",
+    "end": false
+   },
+   {
+    "t": "And that line is still shaping the lives of nearly eighty million people.",
+    "end": false
+   },
+   {
+    "t": "Think about that next time someone tells you your little decision at work doesn't matter.",
+    "end": true
+   }
+  ],
+  "b0": 422,
+  "b1": 424
+ },
+ {
+  "ch": 16,
+  "chTitle": "A line drawn in thirty minutes (K24)",
+  "tag": "MAP: hai chính phủ: Bình Nhưỡng (Bắc) và Seoul (Nam), năm 1948",
+  "paras": [
+   "It was supposed to be temporary. It wasn't. The Soviets backed a government in the north under Kim Il Sung. The Americans backed one in the south under Syngman Rhee. In 1948, both declared themselves the one true Korea. Two countries, each saying the other one is fake."
+  ],
+  "id": 102,
+  "sents": [
+   {
+    "t": "It was supposed to be temporary.",
+    "end": false
+   },
+   {
+    "t": "It wasn't.",
+    "end": false
+   },
+   {
+    "t": "The Soviets backed a government in the north under Kim Il Sung.",
+    "end": false
+   },
+   {
+    "t": "The Americans backed one in the south under Syngman Rhee.",
+    "end": false
+   },
+   {
+    "t": "In 1948, both declared themselves the one true Korea.",
+    "end": false
+   },
+   {
+    "t": "Two countries, each saying the other one is fake.",
+    "end": true
+   }
+  ],
+  "b0": 425,
+  "b1": 430
+ },
+ {
+  "ch": 17,
+  "chTitle": "The Korean War (K25)",
+  "tag": "MAP: 25/6/1950, quân miền Bắc tràn xuống, đẩy miền Nam về góc Busan",
+  "paras": [
+   "This part is serious, so I'll keep it straight.",
+   "On June 25, 1950, North Korea invaded the South. Within weeks it had pushed the South Korean army and the first American units into a small corner around Busan."
+  ],
+  "id": 103,
+  "sents": [
+   {
+    "t": "This part is serious, so I'll keep it straight.",
+    "end": true
+   },
+   {
+    "t": "On June 25, 1950, North Korea invaded the South.",
+    "end": false
+   },
+   {
+    "t": "Within weeks it had pushed the South Korean army and the first American units into a small corner around Busan.",
+    "end": true
+   }
+  ],
+  "b0": 431,
+  "b1": 433
+ },
+ {
+  "ch": 17,
+  "chTitle": "The Korean War (K25)",
+  "tag": "MAP: đổ bộ Incheon tháng 9/1950, mũi tên ngược lên phía Bắc tới gần sông Áp Lục",
+  "paras": [
+   "In September, United Nations forces led by the United States landed at Incheon, behind the northern lines, and the war flipped. They pushed all the way north, almost to the Chinese border."
+  ],
+  "id": 104,
+  "sents": [
+   {
+    "t": "In September, United Nations forces led by the United States landed at Incheon, behind the northern lines, and the war flipped.",
+    "end": false
+   },
+   {
+    "t": "They pushed all the way north, almost to the Chinese border.",
+    "end": true
+   }
+  ],
+  "b0": 434,
+  "b1": 435
+ },
+ {
+  "ch": 17,
+  "chTitle": "The Korean War (K25)",
+  "tag": "MAP: quân Trung Quốc tràn qua sông Áp Lục tháng 10/1950, mặt trận lùi về vĩ tuyến 38",
+  "paras": [
+   "Then, in October, China entered the war with hundreds of thousands of soldiers, and pushed them back south. Seoul changed hands four times in one year. After that, the front settled close to where it started, around the thirty-eighth parallel, and the two sides fought for two more years over hills and ridges."
+  ],
+  "id": 105,
+  "sents": [
+   {
+    "t": "Then, in October, China entered the war with hundreds of thousands of soldiers, and pushed them back south.",
+    "end": false
+   },
+   {
+    "t": "Seoul changed hands four times in one year.",
+    "end": false
+   },
+   {
+    "t": "After that, the front settled close to where it started, around the thirty-eighth parallel, and the two sides fought for two more years over hills and ridges.",
+    "end": true
+   }
+  ],
+  "b0": 436,
+  "b1": 438
+ },
+ {
+  "ch": 17,
+  "chTitle": "The Korean War (K25)",
+  "tag": "SCENE: bàn đàm phán ở Panmunjom, hai bên ngồi đối diện, không nhìn nhau",
+  "paras": [
+   "On July 27, 1953, they signed an armistice. An armistice means: we stop shooting. It does not mean peace. No peace treaty was ever signed. Technically, the Korean War never ended.",
+   "Estimates of the dead, soldiers and civilians, are around two and a half to three million people. Millions of families were split across the border, and many never saw each other again."
+  ],
+  "id": 106,
+  "sents": [
+   {
+    "t": "On July 27, 1953, they signed an armistice.",
+    "end": false
+   },
+   {
+    "t": "An armistice means: we stop shooting.",
+    "end": false
+   },
+   {
+    "t": "It does not mean peace.",
+    "end": false
+   },
+   {
+    "t": "No peace treaty was ever signed.",
+    "end": false
+   },
+   {
+    "t": "Technically, the Korean War never ended.",
+    "end": true
+   },
+   {
+    "t": "Estimates of the dead, soldiers and civilians, are around two and a half to three million people.",
+    "end": false
+   },
+   {
+    "t": "Millions of families were split across the border, and many never saw each other again.",
+    "end": true
+   }
+  ],
+  "b0": 439,
+  "b1": 445
+ },
+ {
+  "ch": 17,
+  "chTitle": "The Korean War (K25)",
+  "tag": "SCENE: con tàu chở hàng chật kín người tị nạn ở cảng Hungnam, tuyết rơi",
+  "paras": [
+   "There's one story from that war worth telling. In December 1950, as Chinese forces pushed south, tens of thousands of refugees crowded into the northern port of Hungnam. An American cargo ship called the SS Meredith Victory, built for about twelve passengers, threw out its cargo and took on around fourteen thousand people.",
+   "It sailed for three days, with almost no food or water, and every single person arrived safely in the south. Five babies were born on the way. The crew named them Kimchi One to Kimchi Five. [chuckle] It's often called the ship of miracles."
+  ],
+  "id": 107,
+  "sents": [
+   {
+    "t": "There's one story from that war worth telling.",
+    "end": false
+   },
+   {
+    "t": "In December 1950, as Chinese forces pushed south, tens of thousands of refugees crowded into the northern port of Hungnam.",
+    "end": false
+   },
+   {
+    "t": "An American cargo ship called the SS Meredith Victory, built for about twelve passengers, threw out its cargo and took on around fourteen thousand people.",
+    "end": true
+   },
+   {
+    "t": "It sailed for three days, with almost no food or water, and every single person arrived safely in the south.",
+    "end": false
+   },
+   {
+    "t": "Five babies were born on the way.",
+    "end": false
+   },
+   {
+    "t": "The crew named them Kimchi One to Kimchi Five. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "It's often called the ship of miracles.",
+    "end": true
+   }
+  ],
+  "b0": 446,
+  "b1": 452
+ },
+ {
+  "ch": 17,
+  "chTitle": "The Korean War (K25)",
+  "tag": "MAP: hồ Chosin phủ tuyết, nhiệt kế âm 30 độ",
+  "paras": [
+   "The fighting was brutal, and the weather made it worse. At the Chosin Reservoir in late 1950, American, South Korean and British troops fought Chinese forces in temperatures as low as minus thirty degrees Celsius. Weapons froze. Medicine froze. People froze.",
+   "Soldiers from sixteen countries fought under the United Nations flag, from Britain, Turkey and Canada to Ethiopia, Colombia and Thailand. And millions of Korean civilians were caught in between, on both sides of the line."
+  ],
+  "id": 108,
+  "sents": [
+   {
+    "t": "The fighting was brutal, and the weather made it worse.",
+    "end": false
+   },
+   {
+    "t": "At the Chosin Reservoir in late 1950, American, South Korean and British troops fought Chinese forces in temperatures as low as minus thirty degrees Celsius.",
+    "end": false
+   },
+   {
+    "t": "Weapons froze.",
+    "end": false
+   },
+   {
+    "t": "Medicine froze.",
+    "end": false
+   },
+   {
+    "t": "People froze.",
+    "end": true
+   },
+   {
+    "t": "Soldiers from sixteen countries fought under the United Nations flag, from Britain, Turkey and Canada to Ethiopia, Colombia and Thailand.",
+    "end": false
+   },
+   {
+    "t": "And millions of Korean civilians were caught in between, on both sides of the line.",
+    "end": true
+   }
+  ],
+  "b0": 453,
+  "b1": 459
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "MAP: Bắc và Nam, dải DMZ ở giữa, nhãn \"DMZ\"",
+  "paras": [
+   "After the war, the line became the DMZ, the demilitarized zone. About four kilometers wide and two hundred fifty kilometers long, and one of the most heavily armed borders on Earth."
+  ],
+  "id": 109,
+  "sents": [
+   {
+    "t": "After the war, the line became the DMZ, the demilitarized zone.",
+    "end": false
+   },
+   {
+    "t": "About four kilometers wide and two hundred fifty kilometers long, and one of the most heavily armed borders on Earth.",
+    "end": true
+   }
+  ],
+  "b0": 460,
+  "b1": 461
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "SCENE: ba thế hệ họ Kim đứng thành hàng, nhỏ dần",
+  "paras": [
+   "North Korea has been ruled by the same family ever since. Kim Il Sung, then his son Kim Jong Il, then his grandson Kim Jong Un. A communist country run as a family business. [chuckle] You'd think someone would have spotted the problem with that.",
+   "In the 1990s, after the Soviet Union collapsed and its aid disappeared, North Korea went through a terrible famine. Estimates of the deaths range from a few hundred thousand to more than a million people."
+  ],
+  "id": 110,
+  "sents": [
+   {
+    "t": "North Korea has been ruled by the same family ever since.",
+    "end": false
+   },
+   {
+    "t": "Kim Il Sung, then his son Kim Jong Il, then his grandson Kim Jong Un.",
+    "end": false
+   },
+   {
+    "t": "A communist country run as a family business. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "You'd think someone would have spotted the problem with that.",
+    "end": true
+   },
+   {
+    "t": "In the 1990s, after the Soviet Union collapsed and its aid disappeared, North Korea went through a terrible famine.",
+    "end": false
+   },
+   {
+    "t": "Estimates of the deaths range from a few hundred thousand to more than a million people.",
+    "end": true
+   }
+  ],
+  "b0": 462,
+  "b1": 467
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "SCENE: Seoul sau chiến tranh, nhà cửa đổ nát, trẻ em chân trần",
+  "paras": [
+   "And the South? In the 1950s, South Korea was one of the poorest countries in the world. Around 1960 its income per person was about the same as some of the poorest countries in Africa. If you'd bet on which Korea would end up rich, a lot of experts back then would have picked the North, which had more industry. [chuckle]",
+   "They would have lost that bet. Badly."
+  ],
+  "id": 111,
+  "sents": [
+   {
+    "t": "And the South?",
+    "end": false
+   },
+   {
+    "t": "In the 1950s, South Korea was one of the poorest countries in the world.",
+    "end": false
+   },
+   {
+    "t": "Around 1960 its income per person was about the same as some of the poorest countries in Africa.",
+    "end": false
+   },
+   {
+    "t": "If you'd bet on which Korea would end up rich, a lot of experts back then would have picked the North, which had more industry. [chuckle]",
+    "end": true
+   },
+   {
+    "t": "They would have lost that bet.",
+    "end": false
+   },
+   {
+    "t": "Badly.",
+    "end": true
+   }
+  ],
+  "b0": 468,
+  "b1": 473
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "SCENE: Kim Jong Il cầm gậy golf, bảng điểm ghi số rất nhỏ (nhân vật chung chung)",
+  "paras": [
+   "North Korea is also famous for its very creative news. North Korean state media reportedly once claimed that Kim Jong Il, playing golf for the first time, scored eleven holes in one. [laugh] In one round. Nobody has checked his scorecard since."
+  ],
+  "id": 112,
+  "sents": [
+   {
+    "t": "North Korea is also famous for its very creative news.",
+    "end": false
+   },
+   {
+    "t": "North Korean state media reportedly once claimed that Kim Jong Il, playing golf for the first time, scored eleven holes in one. [laugh]",
+    "end": false
+   },
+   {
+    "t": "In one round.",
+    "end": false
+   },
+   {
+    "t": "Nobody has checked his scorecard since.",
+    "end": true
+   }
+  ],
+  "b0": 474,
+  "b1": 477
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "SCENE: lịch treo tường ghi \"JUCHE 113\"",
+  "paras": [
+   "North Korea even has its own calendar. Year one is 1912, the year Kim Il Sung was born. So in North Korea, this video came out somewhere around the year one hundred fourteen. [chuckle]"
+  ],
+  "id": 113,
+  "sents": [
+   {
+    "t": "North Korea even has its own calendar.",
+    "end": false
+   },
+   {
+    "t": "Year one is 1912, the year Kim Il Sung was born.",
+    "end": false
+   },
+   {
+    "t": "So in North Korea, this video came out somewhere around the year one hundred fourteen. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 478,
+  "b1": 480
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "DESK",
+  "paras": [
+   "Okay, I'll stop. These are real people living under a very harsh system, and the jokes are on the government, not on them."
+  ],
+  "id": 114,
+  "sents": [
+   {
+    "t": "Okay, I'll stop.",
+    "end": false
+   },
+   {
+    "t": "These are real people living under a very harsh system, and the jokes are on the government, not on them.",
+    "end": true
+   }
+  ],
+  "b0": 481,
+  "b1": 482
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "SCENE: lính đứng cạnh cây dương lớn ở Panmunjom, xa xa là máy bay ném bom",
+  "paras": [
+   "The border has produced some of the strangest moments of the Cold War. In 1976, in the Joint Security Area at Panmunjom, a group of American and South Korean soldiers went to trim a big poplar tree that was blocking the view. North Korean soldiers attacked them, and two American officers were killed.",
+   "Three days later, the response came. Hundreds of soldiers, attack helicopters, and B-52 bombers flying overhead, all to cut down one tree. They called it Operation Paul Bunyan. [chuckle] The tree was cut down. Nobody fired a shot."
+  ],
+  "id": 115,
+  "sents": [
+   {
+    "t": "The border has produced some of the strangest moments of the Cold War.",
+    "end": false
+   },
+   {
+    "t": "In 1976, in the Joint Security Area at Panmunjom, a group of American and South Korean soldiers went to trim a big poplar tree that was blocking the view.",
+    "end": false
+   },
+   {
+    "t": "North Korean soldiers attacked them, and two American officers were killed.",
+    "end": true
+   },
+   {
+    "t": "Three days later, the response came.",
+    "end": false
+   },
+   {
+    "t": "Hundreds of soldiers, attack helicopters, and B-52 bombers flying overhead, all to cut down one tree.",
+    "end": false
+   },
+   {
+    "t": "They called it Operation Paul Bunyan. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "The tree was cut down.",
+    "end": false
+   },
+   {
+    "t": "Nobody fired a shot.",
+    "end": true
+   }
+  ],
+  "b0": 483,
+  "b1": 490
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "SCENE: bóng bay chở túi rác bay qua biên giới, người dân miền Nam nhìn lên",
+  "paras": [
+   "And it hasn't stopped being weird. In 2024, North Korea started sending thousands of balloons across the border carrying bags of trash, cigarette butts and manure. [laugh] South Korean activists had been sending leaflets north by balloon for years, so the North replied with garbage."
+  ],
+  "id": 116,
+  "sents": [
+   {
+    "t": "And it hasn't stopped being weird.",
+    "end": false
+   },
+   {
+    "t": "In 2024, North Korea started sending thousands of balloons across the border carrying bags of trash, cigarette butts and manure. [laugh]",
+    "end": false
+   },
+   {
+    "t": "South Korean activists had been sending leaflets north by balloon for years, so the North replied with garbage.",
+    "end": true
+   }
+  ],
+  "b0": 491,
+  "b1": 493
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "DESK",
+  "paras": [
+   "Two countries with missiles and huge armies, and the main exchange is balloon spam. [laugh] Even the Cold War has a group chat."
+  ],
+  "id": 117,
+  "sents": [
+   {
+    "t": "Two countries with missiles and huge armies, and the main exchange is balloon spam. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Even the Cold War has a group chat.",
+    "end": true
+   }
+  ],
+  "b0": 494,
+  "b1": 495
+ },
+ {
+  "ch": 18,
+  "chTitle": "Two Koreas (K26, K27, K28)",
+  "tag": "SCENE: đàn sếu đầu đỏ trên vùng đất ngập nước DMZ",
+  "paras": [
+   "Strange twist: because almost no humans have entered the DMZ for seventy years, it has turned into an accidental nature reserve. Rare birds like red-crowned cranes, wild deer and other animals live there in peace. [chuckle] The most dangerous border in the world is a pretty great place to be a bird."
+  ],
+  "id": 118,
+  "sents": [
+   {
+    "t": "Strange twist: because almost no humans have entered the DMZ for seventy years, it has turned into an accidental nature reserve.",
+    "end": false
+   },
+   {
+    "t": "Rare birds like red-crowned cranes, wild deer and other animals live there in peace. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "The most dangerous border in the world is a pretty great place to be a bird.",
+    "end": true
+   }
+  ],
+  "b0": 496,
+  "b1": 498
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "SCENE: tướng Park Chung-hee đeo kính râm, đứng trước nhà máy",
+  "paras": [
+   "In 1961, a general named Park Chung-hee took power in a coup. He ran South Korea like a military operation for eighteen years. He was a dictator, he crushed opposition, and he's still one of the most argued-about people in the country.",
+   "He also pushed the economy like crazy. Factories, highways, steel, ships, exports. The government picked big family companies, gave them cheap loans, and said: build. These companies are called chaebol. You know them."
+  ],
+  "id": 119,
+  "sents": [
+   {
+    "t": "In 1961, a general named Park Chung-hee took power in a coup.",
+    "end": false
+   },
+   {
+    "t": "He ran South Korea like a military operation for eighteen years.",
+    "end": false
+   },
+   {
+    "t": "He was a dictator, he crushed opposition, and he's still one of the most argued-about people in the country.",
+    "end": true
+   },
+   {
+    "t": "He also pushed the economy like crazy.",
+    "end": false
+   },
+   {
+    "t": "Factories, highways, steel, ships, exports.",
+    "end": false
+   },
+   {
+    "t": "The government picked big family companies, gave them cheap loans, and said: build.",
+    "end": false
+   },
+   {
+    "t": "These companies are called chaebol.",
+    "end": false
+   },
+   {
+    "t": "You know them.",
+    "end": true
+   }
+  ],
+  "b0": 499,
+  "b1": 506
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "SCENE: cửa hàng nhỏ năm 1938, bán cá khô và mì, bảng hiệu trống",
+  "paras": [
+   "Samsung, for example. It started in 1938 in the city of Daegu, selling dried fish, vegetables and noodles. [laugh] From dried fish to folding phones. That's the career glow up of the century."
+  ],
+  "id": 120,
+  "sents": [
+   {
+    "t": "Samsung, for example.",
+    "end": false
+   },
+   {
+    "t": "It started in 1938 in the city of Daegu, selling dried fish, vegetables and noodles. [laugh]",
+    "end": false
+   },
+   {
+    "t": "From dried fish to folding phones.",
+    "end": false
+   },
+   {
+    "t": "That's the career glow up of the century.",
+    "end": true
+   }
+  ],
+  "b0": 507,
+  "b1": 510
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "SCENE: Chung Ju-yung cầm tờ tiền 500 won có hình thuyền rùa đưa cho ông chủ ngân hàng Anh",
+  "paras": [
+   "Or Hyundai. The founder, Chung Ju-yung, wanted to build a giant shipyard in the early 1970s, and the story goes that he had no shipyard, no ships, and no experience. So he went to a British bank, pulled out a five hundred won bill with a turtle ship printed on it, and said: Koreans were building iron-covered warships in the fifteen hundreds. We can do this."
+  ],
+  "id": 121,
+  "sents": [
+   {
+    "t": "Or Hyundai.",
+    "end": false
+   },
+   {
+    "t": "The founder, Chung Ju-yung, wanted to build a giant shipyard in the early 1970s, and the story goes that he had no shipyard, no ships, and no experience.",
+    "end": false
+   },
+   {
+    "t": "So he went to a British bank, pulled out a five hundred won bill with a turtle ship printed on it, and said: Koreans were building iron-covered warships in the fifteen hundreds.",
+    "end": false
+   },
+   {
+    "t": "We can do this.",
+    "end": true
+   }
+  ],
+  "b0": 511,
+  "b1": 514
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "DESK",
+  "paras": [
+   "Remember the floating hedgehog? [laugh] It came back to get a bank loan four hundred years later. And it worked. Hyundai became one of the biggest shipbuilders in the world."
+  ],
+  "id": 122,
+  "sents": [
+   {
+    "t": "Remember the floating hedgehog? [laugh]",
+    "end": false
+   },
+   {
+    "t": "It came back to get a bank loan four hundred years later.",
+    "end": false
+   },
+   {
+    "t": "And it worked.",
+    "end": false
+   },
+   {
+    "t": "Hyundai became one of the biggest shipbuilders in the world.",
+    "end": true
+   }
+  ],
+  "b0": 515,
+  "b1": 518
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "MAP: Hàn Quốc sáng đèn: nhà máy thép, xưởng tàu, đường cao tốc",
+  "paras": [
+   "From 1960 to the 1990s, South Korea's economy grew so fast that people called it the Miracle on the Han River, after the river that runs through Seoul."
+  ],
+  "id": 123,
+  "sents": [
+   {
+    "t": "From 1960 to the 1990s, South Korea's economy grew so fast that people called it the Miracle on the Han River, after the river that runs through Seoul.",
+    "end": true
+   }
+  ],
+  "b0": 519,
+  "b1": 519
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "SCENE: nhà máy thép Pohang đỏ rực, đường cao tốc Seoul tới Busan",
+  "paras": [
+   "To pay for all this, South Korea did something very unpopular. In 1965 it restored relations with Japan, and in return got hundreds of millions of dollars in grants and loans. Part of that money built a giant steel company in the city of Pohang, which became one of the biggest steelmakers on Earth. The highway from Seoul to Busan opened in 1970."
+  ],
+  "id": 124,
+  "sents": [
+   {
+    "t": "To pay for all this, South Korea did something very unpopular.",
+    "end": false
+   },
+   {
+    "t": "In 1965 it restored relations with Japan, and in return got hundreds of millions of dollars in grants and loans.",
+    "end": false
+   },
+   {
+    "t": "Part of that money built a giant steel company in the city of Pohang, which became one of the biggest steelmakers on Earth.",
+    "end": false
+   },
+   {
+    "t": "The highway from Seoul to Busan opened in 1970.",
+    "end": true
+   }
+  ],
+  "b0": 520,
+  "b1": 523
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "SCENE: bàn tiệc tối, ly rượu đổ, ghế trống",
+  "paras": [
+   "Park's ending was dramatic too. In 1979, during a private dinner, his own intelligence chief shot him. [chuckle] Yes. His own spy boss. At dinner. Korean history really does not do quiet endings."
+  ],
+  "id": 125,
+  "sents": [
+   {
+    "t": "Park's ending was dramatic too.",
+    "end": false
+   },
+   {
+    "t": "In 1979, during a private dinner, his own intelligence chief shot him. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Yes.",
+    "end": false
+   },
+   {
+    "t": "His own spy boss.",
+    "end": false
+   },
+   {
+    "t": "At dinner.",
+    "end": false
+   },
+   {
+    "t": "Korean history really does not do quiet endings.",
+    "end": true
+   }
+  ],
+  "b0": 524,
+  "b1": 529
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "SCENE: chiếc xe Hyundai Pony màu vàng chạy trên đường cao tốc",
+  "paras": [
+   "In 1975 Hyundai launched the Pony, the first mass-produced Korean car. It wasn't fancy, but it worked, and it sold abroad. Today Hyundai and Kia sell millions of cars a year around the world."
+  ],
+  "id": 126,
+  "sents": [
+   {
+    "t": "In 1975 Hyundai launched the Pony, the first mass-produced Korean car.",
+    "end": false
+   },
+   {
+    "t": "It wasn't fancy, but it worked, and it sold abroad.",
+    "end": false
+   },
+   {
+    "t": "Today Hyundai and Kia sell millions of cars a year around the world.",
+    "end": true
+   }
+  ],
+  "b0": 530,
+  "b1": 532
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "SCENE: chủ tịch Samsung đứng trước đống lửa đốt điện thoại, công nhân đội băng đỏ",
+  "paras": [
+   "Samsung went into computer chips in the 1980s, when everybody said it was crazy. Then in 1993 its chairman, Lee Kun-hee, gave a famous speech telling his managers: change everything except your wife and children. [chuckle]",
+   "And in 1995, when he found out a lot of Samsung phones were defective, he had about one hundred fifty thousand of them piled up in a factory yard and set on fire, in front of the workers. [laugh]"
+  ],
+  "id": 127,
+  "sents": [
+   {
+    "t": "Samsung went into computer chips in the 1980s, when everybody said it was crazy.",
+    "end": false
+   },
+   {
+    "t": "Then in 1993 its chairman, Lee Kun-hee, gave a famous speech telling his managers: change everything except your wife and children. [chuckle]",
+    "end": true
+   },
+   {
+    "t": "And in 1995, when he found out a lot of Samsung phones were defective, he had about one hundred fifty thousand of them piled up in a factory yard and set on fire, in front of the workers. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 533,
+  "b1": 535
+ },
+ {
+  "ch": 19,
+  "chTitle": "The miracle on the Han River (K29, K32, K33)",
+  "tag": "DESK",
+  "paras": [
+   "That's one way to run quality control. [laugh] Today Samsung is one of the biggest chip and phone makers on the planet. The bonfire worked."
+  ],
+  "id": 128,
+  "sents": [
+   {
+    "t": "That's one way to run quality control. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Today Samsung is one of the biggest chip and phone makers on the planet.",
+    "end": false
+   },
+   {
+    "t": "The bonfire worked.",
+    "end": true
+   }
+  ],
+  "b0": 536,
+  "b1": 538
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "SCENE: người dân Gwangju xuống đường năm 1980, không bạo lực, nắm tay nhau",
+  "paras": [
+   "But for a long time, rich didn't mean free. In May 1980, people in the city of Gwangju rose up against military rule, and the army killed hundreds of them. This is one of the most painful chapters in modern Korean history, and I'm not going to joke about it.",
+   "In 1987, after huge protests all over the country, the military government finally agreed to direct presidential elections. South Korea became a democracy."
+  ],
+  "id": 129,
+  "sents": [
+   {
+    "t": "But for a long time, rich didn't mean free.",
+    "end": false
+   },
+   {
+    "t": "In May 1980, people in the city of Gwangju rose up against military rule, and the army killed hundreds of them.",
+    "end": false
+   },
+   {
+    "t": "This is one of the most painful chapters in modern Korean history, and I'm not going to joke about it.",
+    "end": true
+   },
+   {
+    "t": "In 1987, after huge protests all over the country, the military government finally agreed to direct presidential elections.",
+    "end": false
+   },
+   {
+    "t": "South Korea became a democracy.",
+    "end": true
+   }
+  ],
+  "b0": 539,
+  "b1": 543
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "SCENE: sân vận động Olympic Seoul 1988, pháo hoa",
+  "paras": [
+   "The next year, Seoul hosted the 1988 Summer Olympics. A country that was rubble thirty-five years earlier was now showing itself off to the whole world. [chuckle]"
+  ],
+  "id": 130,
+  "sents": [
+   {
+    "t": "The next year, Seoul hosted the 1988 Summer Olympics.",
+    "end": false
+   },
+   {
+    "t": "A country that was rubble thirty-five years earlier was now showing itself off to the whole world. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 544,
+  "b1": 545
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "SCENE: lễ khai mạc Olympic 1988, đàn chim bồ câu bay quanh đuốc lớn",
+  "paras": [
+   "The opening ceremony did have one famous accident. They released a big flock of doves as a symbol of peace, and some of them landed on the rim of the giant Olympic cauldron. Right before it was lit. [chuckle] Let's just say that after 1988, the Olympics stopped releasing live doves near the flame."
+  ],
+  "id": 131,
+  "sents": [
+   {
+    "t": "The opening ceremony did have one famous accident.",
+    "end": false
+   },
+   {
+    "t": "They released a big flock of doves as a symbol of peace, and some of them landed on the rim of the giant Olympic cauldron.",
+    "end": false
+   },
+   {
+    "t": "Right before it was lit. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Let's just say that after 1988, the Olympics stopped releasing live doves near the flame.",
+    "end": true
+   }
+  ],
+  "b0": 546,
+  "b1": 549
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "SCENE: người dân xếp hàng dài, ôm nhẫn cưới và huy chương vàng",
+  "paras": [
+   "And then, in 1997, the Asian financial crisis hit. South Korea nearly went bankrupt and had to borrow from the International Monetary Fund. And what did ordinary people do? They lined up and donated their own gold. Wedding rings. Baby rings. Medals. Around three and a half million people gave about two hundred twenty-seven tons of gold to help the country pay its debts."
+  ],
+  "id": 132,
+  "sents": [
+   {
+    "t": "And then, in 1997, the Asian financial crisis hit.",
+    "end": false
+   },
+   {
+    "t": "South Korea nearly went bankrupt and had to borrow from the International Monetary Fund.",
+    "end": false
+   },
+   {
+    "t": "And what did ordinary people do?",
+    "end": false
+   },
+   {
+    "t": "They lined up and donated their own gold.",
+    "end": false
+   },
+   {
+    "t": "Wedding rings.",
+    "end": false
+   },
+   {
+    "t": "Baby rings.",
+    "end": false
+   },
+   {
+    "t": "Medals.",
+    "end": false
+   },
+   {
+    "t": "Around three and a half million people gave about two hundred twenty-seven tons of gold to help the country pay its debts.",
+    "end": true
+   }
+  ],
+  "b0": 550,
+  "b1": 557
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "DESK",
+  "paras": [
+   "Imagine your country is in debt, and your grandma just walks over and hands the government her wedding ring. [laugh] That's Korea. Slightly terrifying. Very effective."
+  ],
+  "id": 133,
+  "sents": [
+   {
+    "t": "Imagine your country is in debt, and your grandma just walks over and hands the government her wedding ring. [laugh]",
+    "end": false
+   },
+   {
+    "t": "That's Korea.",
+    "end": false
+   },
+   {
+    "t": "Slightly terrifying.",
+    "end": false
+   },
+   {
+    "t": "Very effective.",
+    "end": true
+   }
+  ],
+  "b0": 558,
+  "b1": 561
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "SCENE: cổ động viên áo đỏ chật kín quảng trường, World Cup 2002",
+  "paras": [
+   "And then 2002. South Korea co-hosted the soccer World Cup with Japan, and the Korean team, which had never won a single World Cup match before that tournament, made it all the way to the semifinals. [laugh] Millions of fans in red shirts filled the streets of Seoul and cheered so loud you could probably hear it in Pyongyang."
+  ],
+  "id": 134,
+  "sents": [
+   {
+    "t": "And then 2002.",
+    "end": false
+   },
+   {
+    "t": "South Korea co-hosted the soccer World Cup with Japan, and the Korean team, which had never won a single World Cup match before that tournament, made it all the way to the semifinals. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Millions of fans in red shirts filled the streets of Seoul and cheered so loud you could probably hear it in Pyongyang.",
+    "end": true
+   }
+  ],
+  "b0": 562,
+  "b1": 564
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "DESK",
+  "paras": [
+   "Japan and Korea hosted a World Cup together. After everything in this video. [chuckle] That's actually kind of beautiful."
+  ],
+  "id": 135,
+  "sents": [
+   {
+    "t": "Japan and Korea hosted a World Cup together.",
+    "end": false
+   },
+   {
+    "t": "After everything in this video. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "That's actually kind of beautiful.",
+    "end": true
+   }
+  ],
+  "b0": 565,
+  "b1": 567
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "SCENE: biển nến trên quảng trường Gwanghwamun, ban đêm",
+  "paras": [
+   "Korean democracy has kept things exciting since then. In 2016 and 2017, millions of people held peaceful candlelight protests every weekend in central Seoul, and President Park Geun-hye, the daughter of Park Chung-hee, was impeached and removed from office."
+  ],
+  "id": 136,
+  "sents": [
+   {
+    "t": "Korean democracy has kept things exciting since then.",
+    "end": false
+   },
+   {
+    "t": "In 2016 and 2017, millions of people held peaceful candlelight protests every weekend in central Seoul, and President Park Geun-hye, the daughter of Park Chung-hee, was impeached and removed from office.",
+    "end": true
+   }
+  ],
+  "b0": 568,
+  "b1": 569
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "SCENE: các nghị sĩ trèo rào vào toà Quốc hội ban đêm",
+  "paras": [
+   "Then in December 2024, President Yoon Suk Yeol suddenly declared martial law on live TV. Lawmakers rushed to the National Assembly, some of them climbing over the fences, and voted it down within a few hours. Yoon was impeached and removed from office in 2025."
+  ],
+  "id": 137,
+  "sents": [
+   {
+    "t": "Then in December 2024, President Yoon Suk Yeol suddenly declared martial law on live TV.",
+    "end": false
+   },
+   {
+    "t": "Lawmakers rushed to the National Assembly, some of them climbing over the fences, and voted it down within a few hours.",
+    "end": false
+   },
+   {
+    "t": "Yoon was impeached and removed from office in 2025.",
+    "end": true
+   }
+  ],
+  "b0": 570,
+  "b1": 572
+ },
+ {
+  "ch": 20,
+  "chTitle": "Democracy, Olympics and a pile of gold (K30, K31)",
+  "tag": "DESK",
+  "paras": [
+   "A country that went from military coups to lawmakers climbing fences to protect parliament. [chuckle] Korean democracy does everything at full speed."
+  ],
+  "id": 138,
+  "sents": [
+   {
+    "t": "A country that went from military coups to lawmakers climbing fences to protect parliament. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Korean democracy does everything at full speed.",
+    "end": true
+   }
+  ],
+  "b0": 573,
+  "b1": 574
+ },
+ {
+  "ch": 21,
+  "chTitle": "Gangnam Style to Squid Game (K34, K35, K36)",
+  "tag": "SCENE: PSY đội kính râm nhảy điệu cưỡi ngựa (nhân vật chung chung, không phải người thật)",
+  "paras": [
+   "And then Korea did something nobody saw coming. It took over pop culture.",
+   "In December 2012, \"Gangnam Style\" became the first video in YouTube history to pass one billion views. [laugh] A whole planet, doing the invisible horse dance at weddings. I told you we'd get to the horse."
+  ],
+  "id": 139,
+  "sents": [
+   {
+    "t": "And then Korea did something nobody saw coming.",
+    "end": false
+   },
+   {
+    "t": "It took over pop culture.",
+    "end": true
+   },
+   {
+    "t": "In December 2012, \"Gangnam Style\" became the first video in YouTube history to pass one billion views. [laugh]",
+    "end": false
+   },
+   {
+    "t": "A whole planet, doing the invisible horse dance at weddings.",
+    "end": false
+   },
+   {
+    "t": "I told you we'd get to the horse.",
+    "end": true
+   }
+  ],
+  "b0": 575,
+  "b1": 579
+ },
+ {
+  "ch": 21,
+  "chTitle": "Gangnam Style to Squid Game (K34, K35, K36)",
+  "tag": "SCENE: sân khấu K-pop ánh đèn, các thần tượng tạo dáng (nhân vật chung chung)",
+  "paras": [
+   "After that came K-pop groups selling out stadiums around the world. In 2020 the movie \"Parasite\" won the Oscar for Best Picture, the first film not in English to do it. And in 2021, \"Squid Game\" became Netflix's most watched series ever."
+  ],
+  "id": 140,
+  "sents": [
+   {
+    "t": "After that came K-pop groups selling out stadiums around the world.",
+    "end": false
+   },
+   {
+    "t": "In 2020 the movie \"Parasite\" won the Oscar for Best Picture, the first film not in English to do it.",
+    "end": false
+   },
+   {
+    "t": "And in 2021, \"Squid Game\" became Netflix's most watched series ever.",
+    "end": true
+   }
+  ],
+  "b0": 580,
+  "b1": 582
+ },
+ {
+  "ch": 21,
+  "chTitle": "Gangnam Style to Squid Game (K34, K35, K36)",
+  "tag": "DESK",
+  "paras": [
+   "The country that once refused to talk to the outside world now has the outside world learning Korean from dramas. And eating Korean fried chicken. I told you to get fried chicken. [laugh]"
+  ],
+  "id": 141,
+  "sents": [
+   {
+    "t": "The country that once refused to talk to the outside world now has the outside world learning Korean from dramas.",
+    "end": false
+   },
+   {
+    "t": "And eating Korean fried chicken.",
+    "end": false
+   },
+   {
+    "t": "I told you to get fried chicken. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 583,
+  "b1": 585
+ },
+ {
+  "ch": 21,
+  "chTitle": "Gangnam Style to Squid Game (K34, K35, K36)",
+  "tag": "SCENE: nhóm nhạc K-pop phát biểu trước Liên Hợp Quốc (nhân vật chung chung)",
+  "paras": [
+   "It wasn't an accident. After the 1997 crisis, the South Korean government saw pop culture as an export, like cars or chips, and supported it. Dramas spread across Asia first, and people started calling it the Korean Wave, or hallyu. Then music. In 2018, the group BTS even gave a speech at the United Nations."
+  ],
+  "id": 142,
+  "sents": [
+   {
+    "t": "It wasn't an accident.",
+    "end": false
+   },
+   {
+    "t": "After the 1997 crisis, the South Korean government saw pop culture as an export, like cars or chips, and supported it.",
+    "end": false
+   },
+   {
+    "t": "Dramas spread across Asia first, and people started calling it the Korean Wave, or hallyu.",
+    "end": false
+   },
+   {
+    "t": "Then music.",
+    "end": false
+   },
+   {
+    "t": "In 2018, the group BTS even gave a speech at the United Nations.",
+    "end": true
+   }
+  ],
+  "b0": 586,
+  "b1": 590
+ },
+ {
+  "ch": 21,
+  "chTitle": "Gangnam Style to Squid Game (K34, K35, K36)",
+  "tag": "DESK",
+  "paras": [
+   "From banning foreigners to sending boy bands to the UN. [laugh] Pretty good character development."
+  ],
+  "id": 143,
+  "sents": [
+   {
+    "t": "From banning foreigners to sending boy bands to the UN. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Pretty good character development.",
+    "end": true
+   }
+  ],
+  "b0": 591,
+  "b1": 592
+ },
+ {
+  "ch": 21,
+  "chTitle": "Gangnam Style to Squid Game (K34, K35, K36)",
+  "tag": "SCENE: quán net PC bang ban đêm, khán giả cổ vũ trận StarCraft trên màn hình lớn",
+  "paras": [
+   "And it's not just music and movies. In the early 2000s, South Korea had some of the fastest internet in the world, PC cafes on every corner, and a computer game called StarCraft became so popular that pro players were treated like sports stars, with matches shown on TV. [chuckle] Korea basically invented esports as a TV sport."
+  ],
+  "id": 144,
+  "sents": [
+   {
+    "t": "And it's not just music and movies.",
+    "end": false
+   },
+   {
+    "t": "In the early 2000s, South Korea had some of the fastest internet in the world, PC cafes on every corner, and a computer game called StarCraft became so popular that pro players were treated like sports stars, with matches shown on TV. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Korea basically invented esports as a TV sport.",
+    "end": true
+   }
+  ],
+  "b0": 593,
+  "b1": 595
+ },
+ {
+  "ch": 21,
+  "chTitle": "Gangnam Style to Squid Game (K34, K35, K36)",
+  "tag": "SCENE: kệ mỹ phẩm, chai lọ dưỡng da xếp hàng",
+  "paras": [
+   "Then there's Korean skincare, with routines that can have ten steps. [laugh] I use one step. It's called water."
+  ],
+  "id": 145,
+  "sents": [
+   {
+    "t": "Then there's Korean skincare, with routines that can have ten steps. [laugh]",
+    "end": false
+   },
+   {
+    "t": "I use one step.",
+    "end": false
+   },
+   {
+    "t": "It's called water.",
+    "end": true
+   }
+  ],
+  "b0": 596,
+  "b1": 598
+ },
+ {
+  "ch": 21,
+  "chTitle": "Gangnam Style to Squid Game (K34, K35, K36)",
+  "tag": "SCENE: chú cá mập con màu vàng nhảy múa, bộ đếm lượt xem chạy rất nhanh",
+  "paras": [
+   "My favorite fact in this whole video: The most viewed video in the history of YouTube is not Gangnam Style anymore. It's \"Baby Shark Dance\", made by a Korean company called Pinkfong. [laugh] Billions of views. Every parent on Earth has heard it. Most of them involuntarily."
+  ],
+  "id": 146,
+  "sents": [
+   {
+    "t": "My favorite fact in this whole video: The most viewed video in the history of YouTube is not Gangnam Style anymore.",
+    "end": false
+   },
+   {
+    "t": "It's \"Baby Shark Dance\", made by a Korean company called Pinkfong. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Billions of views.",
+    "end": false
+   },
+   {
+    "t": "Every parent on Earth has heard it.",
+    "end": false
+   },
+   {
+    "t": "Most of them involuntarily.",
+    "end": true
+   }
+  ],
+  "b0": 599,
+  "b1": 603
+ },
+ {
+  "ch": 21,
+  "chTitle": "Gangnam Style to Squid Game (K34, K35, K36)",
+  "tag": "DESK",
+  "paras": [
+   "So if that song is stuck in your head right now, you can blame Korea. [laugh] Doo doo doo doo doo doo. Sorry."
+  ],
+  "id": 147,
+  "sents": [
+   {
+    "t": "So if that song is stuck in your head right now, you can blame Korea. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Doo doo doo doo doo doo.",
+    "end": false
+   },
+   {
+    "t": "Sorry.",
+    "end": true
+   }
+  ],
+  "b0": 604,
+  "b1": 606
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "MAP: bán đảo hôm nay: Nam sáng đèn rực rỡ, Bắc gần như tối hẳn",
+  "paras": [
+   "So, Korea today. Two countries. If you look at a satellite photo at night, the South is lit up like a Christmas tree, and the North is almost completely dark. Same people, same language, same history, until seventy-five years ago."
+  ],
+  "id": 148,
+  "sents": [
+   {
+    "t": "So, Korea today.",
+    "end": false
+   },
+   {
+    "t": "Two countries.",
+    "end": false
+   },
+   {
+    "t": "If you look at a satellite photo at night, the South is lit up like a Christmas tree, and the North is almost completely dark.",
+    "end": false
+   },
+   {
+    "t": "Same people, same language, same history, until seventy-five years ago.",
+    "end": true
+   }
+  ],
+  "b0": 607,
+  "b1": 610
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "SCENE: người Hàn cầm thẻ căn cước, nhân vật trẻ lại 1 tuổi",
+  "paras": [
+   "South Korea is rich, loud and very online. And it has some fun quirks. Until 2023, Koreans had their own way of counting age: you were one year old on the day you were born, and everyone got a year older on New Year's Day. In June 2023 the country officially switched to the international system, and overnight, everybody got one or two years younger. [laugh]"
+  ],
+  "id": 149,
+  "sents": [
+   {
+    "t": "South Korea is rich, loud and very online.",
+    "end": false
+   },
+   {
+    "t": "And it has some fun quirks.",
+    "end": false
+   },
+   {
+    "t": "Until 2023, Koreans had their own way of counting age: you were one year old on the day you were born, and everyone got a year older on New Year's Day.",
+    "end": false
+   },
+   {
+    "t": "In June 2023 the country officially switched to the international system, and overnight, everybody got one or two years younger. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 611,
+  "b1": 614
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "DESK",
+  "paras": [
+   "A whole country got younger by law. [chuckle] Best government decision ever."
+  ],
+  "id": 150,
+  "sents": [
+   {
+    "t": "A whole country got younger by law. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Best government decision ever.",
+    "end": true
+   }
+  ],
+  "b0": 615,
+  "b1": 616
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "SCENE: bát kim chi lớn, nhà trống ghế trẻ em",
+  "paras": [
+   "It also has the lowest birth rate in the world, about 0.72 children per woman in 2023, which is a much less fun problem. And kimchi-making, called kimjang, is officially on UNESCO's cultural heritage list. So the garlic from the bear story never really left. [chuckle]"
+  ],
+  "id": 151,
+  "sents": [
+   {
+    "t": "It also has the lowest birth rate in the world, about 0.72 children per woman in 2023, which is a much less fun problem.",
+    "end": false
+   },
+   {
+    "t": "And kimchi-making, called kimjang, is officially on UNESCO's cultural heritage list.",
+    "end": false
+   },
+   {
+    "t": "So the garlic from the bear story never really left. [chuckle]",
+    "end": true
+   }
+  ],
+  "b0": 617,
+  "b1": 619
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "SCENE: chiếc tủ lạnh riêng chỉ để kim chi trong căn bếp",
+  "paras": [
+   "Oh, and many Korean families own a second refrigerator just for kimchi. A kimchi fridge. [laugh] Because regular fridges just don't understand kimchi."
+  ],
+  "id": 152,
+  "sents": [
+   {
+    "t": "Oh, and many Korean families own a second refrigerator just for kimchi.",
+    "end": false
+   },
+   {
+    "t": "A kimchi fridge. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Because regular fridges just don't understand kimchi.",
+    "end": true
+   }
+  ],
+  "b0": 620,
+  "b1": 622
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "SCENE: nữ phi hành gia trên trạm vũ trụ cầm hộp kim chi, Trái Đất phía sau",
+  "paras": [
+   "In 2008, Korea's first astronaut, Yi So-yeon, flew to the International Space Station. And Korean scientists spent years developing a special space kimchi, so it wouldn't ferment too much and explode. [laugh] Kimchi went to space. Of course it did."
+  ],
+  "id": 153,
+  "sents": [
+   {
+    "t": "In 2008, Korea's first astronaut, Yi So-yeon, flew to the International Space Station.",
+    "end": false
+   },
+   {
+    "t": "And Korean scientists spent years developing a special space kimchi, so it wouldn't ferment too much and explode. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Kimchi went to space.",
+    "end": false
+   },
+   {
+    "t": "Of course it did.",
+    "end": true
+   }
+  ],
+  "b0": 623,
+  "b1": 626
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "SCENE: chiếc quạt điện có bộ hẹn giờ, người ngủ trong phòng kín",
+  "paras": [
+   "And then there's fan death. For decades, many Koreans believed that sleeping in a closed room with an electric fan on could kill you. [chuckle] Scientists say it can't, but a lot of Korean fans were sold with an automatic timer anyway, just in case."
+  ],
+  "id": 154,
+  "sents": [
+   {
+    "t": "And then there's fan death.",
+    "end": false
+   },
+   {
+    "t": "For decades, many Koreans believed that sleeping in a closed room with an electric fan on could kill you. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Scientists say it can't, but a lot of Korean fans were sold with an automatic timer anyway, just in case.",
+    "end": true
+   }
+  ],
+  "b0": 627,
+  "b1": 629
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "DESK",
+  "paras": [
+   "I'm not going to fight a whole country on this one. [laugh] Turn off your fan, sleep well, stay safe."
+  ],
+  "id": 155,
+  "sents": [
+   {
+    "t": "I'm not going to fight a whole country on this one. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Turn off your fan, sleep well, stay safe.",
+    "end": true
+   }
+  ],
+  "b0": 630,
+  "b1": 631
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "MAP: thu nhỏ ra cả bán đảo, các thời kỳ lướt qua",
+  "paras": [
+   "When you add it all up, it's a wild story. A small peninsula, invaded by Chinese dynasties, Mongols, Japanese armies and Manchus. Split in half by two guys with a magazine map. And still, it invented an alphabet, out-fought fleets with thirteen ships, rebuilt from rubble, and taught the whole planet a horse dance."
+  ],
+  "id": 156,
+  "sents": [
+   {
+    "t": "When you add it all up, it's a wild story.",
+    "end": false
+   },
+   {
+    "t": "A small peninsula, invaded by Chinese dynasties, Mongols, Japanese armies and Manchus.",
+    "end": false
+   },
+   {
+    "t": "Split in half by two guys with a magazine map.",
+    "end": false
+   },
+   {
+    "t": "And still, it invented an alphabet, out-fought fleets with thirteen ships, rebuilt from rubble, and taught the whole planet a horse dance.",
+    "end": true
+   }
+  ],
+  "b0": 632,
+  "b1": 635
+ },
+ {
+  "ch": 22,
+  "chTitle": "Korea today (K37, K38, K39)",
+  "tag": "DESK",
+  "paras": [
+   "Thanks for watching all the way to the end. If you're Korean and I got something wrong, please be gentle. [chuckle] Tell me which country you want next, and subscribe so you don't miss it.",
+   "Annyeong. See you next time. [laugh]"
+  ],
+  "id": 157,
+  "sents": [
+   {
+    "t": "Thanks for watching all the way to the end.",
+    "end": false
+   },
+   {
+    "t": "If you're Korean and I got something wrong, please be gentle. [chuckle]",
+    "end": false
+   },
+   {
+    "t": "Tell me which country you want next, and subscribe so you don't miss it.",
+    "end": true
+   },
+   {
+    "t": "Annyeong.",
+    "end": false
+   },
+   {
+    "t": "See you next time. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 636,
+  "b1": 640
+ }
+]

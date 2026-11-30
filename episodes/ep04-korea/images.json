@@ -1,0 +1,863 @@
+{
+"style": "flat 2D cartoon illustration for a kids history video, chibi proportions with big head and small body, thick clean black outlines, simple cute face with small dot eyes, flat pastel colors, no shading, no gradients, no text, no letters",
+"white": "isolated on a pure white background, no shadow, no ground",
+"propStyle": "flat 2D cartoon illustration, thick clean black outlines, flat pastel colors, no shading, no gradients. Only the object: no people, no characters, no faces, no eyes, no arms or legs, no text, no letters, no logos",
+"items": [
+[
+"gwanggaeto",
+1344,
+768,
+"character sheet: the SAME chibi Goguryeo king Gwanggaeto in iron scale armor with a tall feathered helmet shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) raising a sword triumphantly"
+],
+[
+"sillaking",
+1344,
+768,
+"character sheet: the SAME chibi ancient Silla king wearing a tall gold crown shaped like tree branches with green jade shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) pointing proudly"
+],
+[
+"hwarang",
+1344,
+768,
+"character sheet: the SAME chibi handsome teenage Silla hwarang warrior with a flower in his hair, pastel robe, sword at his belt shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) posing like a pop idol with a peace sign"
+],
+[
+"eulji",
+1344,
+768,
+"character sheet: the SAME chibi Goguryeo general Eulji Mundeok in armor with a calm mysterious smile shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding up a small poem scroll and smirking"
+],
+[
+"tangemperor",
+1344,
+768,
+"character sheet: the SAME chibi Chinese Tang dynasty emperor in yellow dragon robe and black hat shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding his eye in pain, angry"
+],
+[
+"gogunoble",
+1344,
+768,
+"character sheet: the SAME chibi Goguryeo nobleman in dark red robe with feather hat shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) pulling a map angrily"
+],
+[
+"seondeok",
+1344,
+768,
+"character sheet: the SAME chibi Silla Queen Seondeok in elegant gold and red robe with a gold crown shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding a painting of flowers and smiling cleverly"
+],
+[
+"munmu",
+1344,
+768,
+"character sheet: the SAME chibi Silla King Munmu in royal robe and gold crown shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) riding a small friendly blue sea dragon"
+],
+[
+"kimyusin",
+1344,
+768,
+"character sheet: the SAME chibi Silla general Kim Yu-sin in armor, young, serious shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) facepalming with regret"
+],
+[
+"arabtrader",
+1344,
+768,
+"character sheet: the SAME chibi 9th century Arab merchant with turban and beard shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) pointing into the distance amazed"
+],
+[
+"wanggeon",
+1344,
+768,
+"character sheet: the SAME chibi Goryeo founder Wang Geon in royal robe and black royal hat, kind smile shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) waving gently"
+],
+[
+"civil",
+1344,
+768,
+"character sheet: the SAME chibi Goryeo civil official in blue robe holding a candle, mischievous shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) laughing with a candle in hand"
+],
+[
+"general",
+1344,
+768,
+"character sheet: the SAME chibi Goryeo general in armor with a long black beard shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) angry red face with a burnt smoking beard"
+],
+[
+"yiseonggye",
+1344,
+768,
+"character sheet: the SAME chibi Korean general Yi Seong-gye in armor holding a bow shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) pointing backwards decisively"
+],
+[
+"goryeoking",
+1344,
+768,
+"character sheet: the SAME chibi Goryeo king in red royal robe and crown, tired face shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) sighing with a forced smile"
+],
+[
+"mongolprincess",
+1344,
+768,
+"character sheet: the SAME chibi Mongol princess in fur hat and colorful robe shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) crossing her arms proudly"
+],
+[
+"yibangwon",
+1344,
+768,
+"character sheet: the SAME chibi Joseon prince Yi Bang-won in red robe with a sword shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) drawing his sword threateningly"
+],
+[
+"seonbi",
+1344,
+768,
+"character sheet: the SAME chibi Joseon scholar in white robe and a tall black horsehair gat hat shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding up three different hats"
+],
+[
+"sejong",
+1344,
+768,
+"character sheet: the SAME chibi King Sejong in red royal robe with a gold dragon emblem and black royal hat, kind face shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding up a scroll proudly"
+],
+[
+"yangban",
+1344,
+768,
+"character sheet: the SAME chibi grumpy Joseon nobleman in blue robe and black gat hat shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) crossing his arms and frowning"
+],
+[
+"jangyeongsil",
+1344,
+768,
+"character sheet: the SAME chibi Joseon inventor Jang Yeong-sil in simple robe with tools shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding up a small brass instrument excitedly"
+],
+[
+"historian",
+1344,
+768,
+"character sheet: the SAME chibi Joseon royal historian with a brush and paper, serious shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) writing quickly with a sneaky smile"
+],
+[
+"taejong",
+1344,
+768,
+"character sheet: the SAME chibi Joseon King Taejong in red royal robe shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) sitting on the ground after falling, embarrassed"
+],
+[
+"potter",
+1344,
+768,
+"character sheet: the SAME chibi Joseon potter in simple clothes with clay on his hands shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding a white porcelain bowl"
+],
+[
+"injo",
+1344,
+768,
+"character sheet: the SAME chibi Joseon King Injo in red royal robe, sad shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) kneeling and bowing his head to the ground"
+],
+[
+"hongtaiji",
+1344,
+768,
+"character sheet: the SAME chibi Manchu emperor Hong Taiji in Qing robes and fur hat shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) sitting on a high throne smugly"
+],
+[
+"yeongjo",
+1344,
+768,
+"character sheet: the SAME chibi old stern Joseon King Yeongjo with grey beard in red robe shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) pointing sternly"
+],
+[
+"jeongjo",
+1344,
+768,
+"character sheet: the SAME chibi young Joseon King Jeongjo in red royal robe shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) looking at a fortress plan"
+],
+[
+"hamel",
+1344,
+768,
+"character sheet: the SAME chibi 17th century Dutch sailor with wide hat, beard and ragged coat shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) waving desperately for help"
+],
+[
+"daewongun",
+1344,
+768,
+"character sheet: the SAME chibi stern old Korean regent Daewongun in robe and gat hat shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding up a hand saying stop"
+],
+[
+"queenmin",
+1344,
+768,
+"character sheet: the SAME chibi Joseon Queen Min in formal royal hanbok with hairpiece, serious and smart shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding a fan thoughtfully"
+],
+[
+"gojong",
+1344,
+768,
+"character sheet: the SAME chibi Korean Emperor Gojong in yellow imperial robe and crown with a small beard shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) happily holding a coffee cup"
+],
+[
+"donghak",
+1344,
+768,
+"character sheet: the SAME chibi Korean peasant with headband holding a bamboo spear and flag shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) shouting and raising the flag"
+],
+[
+"ahn",
+1344,
+768,
+"character sheet: the SAME chibi Korean independence fighter in 1909 dark coat and hat, determined shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) standing firm with a fist on his chest"
+],
+[
+"protester",
+1344,
+768,
+"character sheet: the SAME chibi young Korean woman in white hanbok, 1919 shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) raising a small flag and shouting"
+],
+[
+"sohn",
+1344,
+768,
+"character sheet: the SAME chibi Korean marathon runner in 1936 white running clothes shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) standing on a podium with head down, holding a small potted tree"
+],
+[
+"officerus",
+1344,
+768,
+"character sheet: the SAME chibi young American army officer from 1945 in khaki uniform shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) pointing at a map"
+],
+[
+"nksoldier",
+1344,
+768,
+"character sheet: the SAME chibi 1950 North Korean soldier in brown uniform with a rifle shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) charging forward"
+],
+[
+"sksoldier",
+1344,
+768,
+"character sheet: the SAME chibi 1950 South Korean soldier in green uniform and helmet shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding the line with a rifle"
+],
+[
+"cnsoldier",
+1344,
+768,
+"character sheet: the SAME chibi 1950 Chinese soldier in quilted padded uniform and fur hat shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) running forward with a bugle"
+],
+[
+"ussoldier",
+1344,
+768,
+"character sheet: the SAME chibi 1950 American soldier in winter parka and helmet shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) shivering in the cold"
+],
+[
+"nkleader",
+1344,
+768,
+"character sheet: the SAME chibi North Korean leader in a grey Mao-style suit, chubby, smiling shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) proudly holding a golf club"
+],
+[
+"skpresident",
+1344,
+768,
+"character sheet: the SAME chibi old South Korean president from 1950 in a dark suit with white hair shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) giving a speech"
+],
+[
+"parkgeneral",
+1344,
+768,
+"character sheet: the SAME chibi 1960s South Korean general in khaki uniform and dark sunglasses shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) pointing at a factory plan"
+],
+[
+"shopkeeper",
+1344,
+768,
+"character sheet: the SAME chibi 1938 Korean shopkeeper in simple clothes with an apron shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) selling a dried fish proudly"
+],
+[
+"chung",
+1344,
+768,
+"character sheet: the SAME chibi 1970s Korean businessman in suit, confident grin shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding up a banknote"
+],
+[
+"banker",
+1344,
+768,
+"character sheet: the SAME chibi 1970s British banker in a pinstripe suit and bowler hat shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) surprised and impressed"
+],
+[
+"chairman",
+1344,
+768,
+"character sheet: the SAME chibi 1990s Korean company chairman in a dark suit, stern shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) pointing at a bonfire angrily"
+],
+[
+"grandma",
+1344,
+768,
+"character sheet: the SAME chibi kind Korean grandmother in hanbok shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) handing over a gold ring proudly"
+],
+[
+"fan",
+1344,
+768,
+"character sheet: the SAME chibi Korean soccer fan in a red T-shirt with red devil horns shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) cheering wildly with arms up"
+],
+[
+"lawmaker",
+1344,
+768,
+"character sheet: the SAME chibi Korean lawmaker in a suit and tie shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) climbing over a fence"
+],
+[
+"dancer",
+1344,
+768,
+"character sheet: the SAME chibi generic cartoon man in a blue tuxedo and dark sunglasses shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) doing a horse-riding dance"
+],
+[
+"idol",
+1344,
+768,
+"character sheet: the SAME chibi generic K-pop idol singer with colorful hair and stage outfit shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) singing into a microphone"
+],
+[
+"gamer",
+1344,
+768,
+"character sheet: the SAME chibi 2000s Korean pro gamer with a headset shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) cheering with both fists up"
+],
+[
+"citizen",
+1344,
+768,
+"character sheet: the SAME chibi young modern Korean person in casual clothes holding an ID card shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) celebrating happily"
+],
+[
+"astronaut",
+1344,
+768,
+"character sheet: the SAME chibi Korean female astronaut in a white space suit shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding a small kimchi container"
+],
+[
+"refugees",
+1344,
+768,
+"a crowd of 1950 Korean refugees with bundles and children, cold, chibi"
+],
+[
+"gwangju",
+1344,
+768,
+"a crowd of 1980 Korean citizens holding hands and walking peacefully, chibi"
+],
+[
+"goldline",
+1344,
+768,
+"a line of 1998 Korean people of all ages holding gold rings and medals, chibi"
+],
+[
+"candles",
+1344,
+768,
+"a night crowd of Korean people holding candles, chibi"
+],
+[
+"sleeper",
+1344,
+768,
+"a chibi person sleeping in a bed with an electric fan nearby"
+],
+[
+"stele",
+768,
+768,
+"one huge tall stone monument covered in carved characters",
+"prop"
+],
+[
+"sevensword",
+768,
+768,
+"one ancient iron sword whose blade has three small curved branches on each side, like a tree, plus the tip, total seven points",
+"prop"
+],
+[
+"silladrown",
+768,
+768,
+"one tall Silla gold crown shaped like tree branches and antlers with gold leaves and green comma-shaped jade",
+"prop"
+],
+[
+"observatory",
+768,
+768,
+"one bottle-shaped stone observatory tower made of stone blocks",
+"prop"
+],
+[
+"bone",
+768,
+768,
+"one cartoon white dog bone, simple, on plain white",
+"prop"
+],
+[
+"peony",
+768,
+768,
+"one framed painting of red peony flowers, on plain white",
+"prop"
+],
+[
+"celadon",
+768,
+768,
+"one jade-green celadon vase with crane patterns",
+"prop"
+],
+[
+"candle",
+768,
+768,
+"one lit candle",
+"prop"
+],
+[
+"woodblocks",
+768,
+768,
+"one tall stack of carved wooden printing blocks",
+"prop"
+],
+[
+"soju",
+768,
+768,
+"one green soju bottle",
+"prop"
+],
+[
+"jikji",
+768,
+768,
+"one old bound book with a plain brown cover",
+"prop"
+],
+[
+"raingauge",
+768,
+768,
+"one bronze rain gauge cylinder on a stone base",
+"prop"
+],
+[
+"waterclock",
+768,
+768,
+"one big wooden water clock with brass jars and little figures",
+"prop"
+],
+[
+"ricechest",
+768,
+768,
+"one large wooden rice chest",
+"prop"
+],
+[
+"fortress",
+768,
+768,
+"one stone fortress gate with a curved tiled roof",
+"prop"
+],
+[
+"antistele",
+768,
+768,
+"one tall narrow grey stone stele monument, on plain white",
+"prop"
+],
+[
+"coffee",
+768,
+768,
+"one cup of coffee",
+"prop"
+],
+[
+"bulb",
+768,
+768,
+"one old light bulb glowing",
+"prop"
+],
+[
+"map38",
+768,
+768,
+"one paper map with a straight red line drawn across a peninsula",
+"prop"
+],
+[
+"table",
+768,
+768,
+"one long empty wooden table seen from the front, nothing on it, no people",
+"prop"
+],
+[
+"cargoship",
+768,
+768,
+"one 1950 cargo ship crowded with tiny people on deck",
+"prop"
+],
+[
+"poplar",
+768,
+768,
+"one tall poplar tree",
+"prop"
+],
+[
+"bomber",
+768,
+768,
+"one big grey four-engine bomber plane",
+"prop"
+],
+[
+"balloon",
+768,
+768,
+"one white balloon carrying a bag of trash",
+"prop"
+],
+[
+"crane",
+768,
+768,
+"one red-crowned crane bird",
+"prop"
+],
+[
+"driedfish",
+768,
+768,
+"one bundle of dried fish",
+"prop"
+],
+[
+"banknote",
+768,
+768,
+"one rectangular green paper banknote bill lying flat, with a small drawing of a wooden warship with a spiked roof in the middle, no text",
+"prop"
+],
+[
+"steelmill",
+768,
+768,
+"one steel mill with glowing furnace and chimneys",
+"prop"
+],
+[
+"pony",
+768,
+768,
+"one small yellow 1970s hatchback car",
+"prop"
+],
+[
+"goldrings",
+768,
+768,
+"one pile of gold rings and gold medals",
+"prop"
+],
+[
+"doves",
+768,
+768,
+"a few white doves flying",
+"prop"
+],
+[
+"cauldron",
+768,
+768,
+"one big Olympic flame cauldron on a pedestal",
+"prop"
+],
+[
+"shark",
+768,
+768,
+"one cute yellow cartoon baby shark dancing",
+"prop"
+],
+[
+"skincare",
+768,
+768,
+"a row of skincare bottles and jars",
+"prop"
+],
+[
+"kimchifridge",
+768,
+768,
+"one small modern refrigerator with a kimchi pot sticker, no text",
+"prop"
+],
+[
+"efan",
+768,
+768,
+"one electric fan with a timer knob",
+"prop"
+],
+[
+"idcard",
+768,
+768,
+"one plain ID card with a cartoon face photo, no text",
+"prop"
+],
+[
+"crib",
+768,
+768,
+"one empty baby crib",
+"prop"
+],
+[
+"kimchi",
+768,
+768,
+"one bowl of red kimchi",
+"prop"
+],
+[
+"garlic",
+768,
+768,
+"a bundle of garlic bulbs and green mugwort leaves",
+"prop"
+],
+[
+"phone",
+768,
+768,
+"one modern smartphone with a blank screen",
+"prop"
+],
+[
+"mic",
+768,
+768,
+"one stage microphone with sparkles",
+"prop"
+],
+[
+"seat",
+768,
+768,
+"one airplane middle seat squeezed between two seats",
+"prop"
+],
+[
+"golfclub",
+768,
+768,
+"one golf club and ball",
+"prop"
+],
+[
+"calendar",
+768,
+768,
+"one wall calendar with blank pages, no text",
+"prop"
+],
+[
+"bonfire",
+768,
+768,
+"one big bonfire burning a pile of phones",
+"prop"
+],
+[
+"bg_tomb",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: inside an ancient tomb chamber with colorful wall paintings of hunters and dancers, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_joseonpalace",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: courtyard of a Korean royal palace with a tiled roof hall and stone path, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_river",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: wide river with an island in the middle under grey rain clouds, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_sea",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: open blue sea with small rocky islets, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_gyeongju",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: old Korean town with grassy round burial mounds and tiled roofs, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_classroom",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: 1930s classroom with wooden desks and a blackboard, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_station",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: 1909 train station platform with an old steam train, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_seoul",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: modern Seoul skyline with Namsan Tower and mountains, daytime, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_ruins",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: war-damaged city with broken buildings and rubble, grey sky, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_port",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: snowy harbor with cranes and grey sea, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_dmz",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: green wetland with barbed wire fences and watchtowers, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_factory",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: inside a steel factory with glowing molten metal, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_street80",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: 1980s Korean city street with signs without letters, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_stadium",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: Olympic stadium at night with fireworks, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_plaza",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: wide city plaza at night with a big statue, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_assembly",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: a domed parliament building at night behind a fence, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_pcbang",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: internet cafe with rows of computers and a big screen, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_kitchen",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: modern Korean apartment kitchen, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_space",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: inside a space station with Earth through the window, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_bedroom",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: small bedroom with a closed window at night, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_jeju",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: green grassland with a big volcano mountain in the background, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_island",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: green island across a narrow strait seen from a beach, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_market",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: old Korean market street with wooden stalls, empty, simple flat cartoon background with little detail",
+"prop"
+],
+[
+"bg_western",
+1344,
+768,
+"background illustration, empty scene with absolutely no people: 19th century river with green hills and a village, empty, simple flat cartoon background with little detail",
+"prop"
+]
+]
+}

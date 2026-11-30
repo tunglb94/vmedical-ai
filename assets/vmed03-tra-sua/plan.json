@@ -1,0 +1,1201 @@
+{
+ "title": "Trà sữa làm gì với da mặt bạn? | V Medical",
+ "profile": "vmed",
+ "lang": "vi",
+ "voice_ref": "assets/vmed/voice-ref/goc.mp3",
+ "voice_vn": "Ngọc Huyền",
+ "speed": 1.15,
+ "temp": 0.9,
+ "aspect": "9:16",
+ "disclaimer": true,
+ "mascot": "rose",
+ "script": "docs/scripts/vmed-tra-sua-da.md",
+ "sources": "docs/scripts/vmed-tra-sua-da.md",
+ "beats": [
+  {
+   "text": "Khoan!",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1,
+   "seg": 1,
+   "ch": "Mở đầu",
+   "visual": "Góc nhìn người xem: tay cầm ly trà sữa. Số lớn đỏ \"+25%\" rồi \"+24%\". Chữ to: \"MỖI NGÀY MỘT LY\". Rose `cry`.",
+   "pose": "cry",
+   "hook": true,
+   "source": "T12: Malik VS và cs., Diabetes Care 2010, PMID 20693348; T13: Phân tích gộp 8 nghiên cứu, ~1,2 triệu người, PMID 35325785",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Malik VS và cs., Diabetes Care 2010, PMID 20693348 · Phân tích gộp 8 nghiên cứu, ~1,2 triệu người, PMID 35325785"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed03-tra-sua/vo/b0.mp3",
+   "dur": 0.252771,
+   "broll": []
+  },
+  {
+   "text": "Nếu tay bạn đang cầm ly trà sữa, nghe hết câu này đã.",
+   "pause": 0.06,
+   "vo": "vmed03-tra-sua/vo/b1.mp3",
+   "dur": 2.551229,
+   "broll": []
+  },
+  {
+   "text": "Mỗi ngày một ly đồ uống có đường, nguy cơ tiểu đường típ hai cao hơn hai mươi lăm phần trăm.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "pitch": -1,
+   "sub": "Mỗi ngày một ly đồ uống có đường, nguy cơ tiểu đường type hai cao hơn hai mươi lăm phần trăm.",
+   "vo": "vmed03-tra-sua/vo/b2.mp3",
+   "dur": 4.132396,
+   "broll": []
+  },
+  {
+   "text": "Uống từ hai ly một ngày, nguy cơ tử vong vì tim mạch cao hơn hai mươi bốn phần trăm.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b3.mp3",
+   "dur": 3.932354,
+   "broll": []
+  },
+  {
+   "text": "Số gộp từ hơn một triệu người, không phải lời đồn trên mạng.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed03-tra-sua/vo/b4.mp3",
+   "dur": 2.313417,
+   "broll": []
+  },
+  {
+   "text": "Nhưng hôm nay Rô dơ không nói về tim.",
+   "pause": 0.06,
+   "pitch": 1,
+   "sub": "Nhưng hôm nay Rose không nói về tim.",
+   "seg": 2,
+   "visual": "Chuyển sang gương mặt soi gương. Chữ: \"THỨ BẠN SOI MỖI SÁNG\". Rose `sparkle`.",
+   "pose": "sparkle",
+   "vo": "vmed03-tra-sua/vo/b5.mp3",
+   "dur": 1.591375,
+   "broll": []
+  },
+  {
+   "text": "Rô dơ nói về thứ bạn soi mỗi sáng trong gương.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "sub": "Rose nói về thứ bạn soi mỗi sáng trong gương.",
+   "vo": "vmed03-tra-sua/vo/b6.mp3",
+   "dur": 2.299417,
+   "broll": []
+  },
+  {
+   "text": "Vì cái giá đó, bạn nhìn thấy sớm hơn nhiều.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed03-tra-sua/vo/b7.mp3",
+   "dur": 1.824979,
+   "broll": []
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ!",
+   "pause": 0.06,
+   "pitch": 1,
+   "speed": 0.9,
+   "sub": "Mình là Rose của V Medical!",
+   "vo": "vmed03-tra-sua/vo/b8.mp3",
+   "dur": 1.655854,
+   "broll": []
+  },
+  {
+   "text": "Hai phút tới: vì sao đường làm da bạn già nhanh và gây mụn.",
+   "pause": 0.16,
+   "vo": "vmed03-tra-sua/vo/b9.mp3",
+   "dur": 2.601146,
+   "broll": []
+  },
+  {
+   "text": "Có một nghiên cứu làm mình rùng mình.",
+   "pause": 0.06,
+   "pitch": -1,
+   "speed": 0.9,
+   "seg": 3,
+   "ch": "Người lạ chấm ảnh",
+   "visual": "Hai ảnh chân dung, những bàn tay giơ bảng điểm. Chữ: \"NGƯỜI LẠ CHẤM ẢNH\". Ghi nhỏ \"nghiên cứu quan sát\". Rose `cry`.",
+   "pose": "cry",
+   "minihook": true,
+   "source": "T8: Refined Carbohydrate Consumption and Facial Attractiveness, PMID 33118381",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Refined Carbohydrate Consumption and Facial Attractiveness, PMID 33118381"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed03-tra-sua/vo/b10.mp3",
+   "dur": 1.526229,
+   "broll": []
+  },
+  {
+   "text": "Người ta cho những người lạ chấm điểm ảnh khuôn mặt, không ai biết gì về bữa ăn của người trong ảnh.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b11.mp3",
+   "dur": 4.143958,
+   "broll": []
+  },
+  {
+   "text": "Vậy mà khẩu phần tinh bột tinh chế vẫn dính tới điểm số!",
+   "pause": 0.06,
+   "pitch": 1,
+   "vo": "vmed03-tra-sua/vo/b12.mp3",
+   "dur": 2.364792,
+   "broll": []
+  },
+  {
+   "text": "Bạn không kể, nhưng khuôn mặt bạn khai hết.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed03-tra-sua/vo/b13.mp3",
+   "dur": 1.763333,
+   "broll": []
+  },
+  {
+   "text": "Vì sao vậy?",
+   "pause": 0.06,
+   "seg": 4,
+   "ch": "Đường hàn lò xo da",
+   "visual": "Khối da bổ đôi đầy lò xo; giọt keo rơi xuống, hàn hai lò xo lại. Nhãn \"Đường hoá\". Rose `arms-crossed`.",
+   "pose": "arms-crossed",
+   "minihook": true,
+   "source": "T5: Gkogkolou P, Böhm M, Dermatoendocrinol 2012, DOI 10.4161/derm.22028; T6: Tổng quan hệ thống AGEs, PMID 29799552",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Gkogkolou P, Böhm M, Dermatoendocrinol 2012, DOI 10.4161/derm.22028 · Tổng quan hệ thống AGEs, PMID 29799552"
+    }
+   ],
+   "vo": "vmed03-tra-sua/vo/b14.mp3",
+   "dur": 0.549729,
+   "broll": []
+  },
+  {
+   "text": "Da bạn có vô số lò xo cô la gien giữ cho mọi thứ căng.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "sub": "Da bạn có vô số lò xo collagen giữ cho mọi thứ căng.",
+   "vo": "vmed03-tra-sua/vo/b15.mp3",
+   "dur": 2.969875,
+   "broll": []
+  },
+  {
+   "text": "Mỗi lần đường trong máu vọt lên, vài hạt keo rơi vào giữa đám lò xo đó.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b16.mp3",
+   "dur": 3.350625,
+   "broll": []
+  },
+  {
+   "text": "Keo khô lại, hàn hai chiếc lò xo dính chặt vào nhau.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed03-tra-sua/vo/b17.mp3",
+   "dur": 2.182417,
+   "broll": []
+  },
+  {
+   "text": "Lò xo bị hàn thì hết bật.",
+   "pause": 0.06,
+   "seg": 5,
+   "visual": "Lò xo bị hàn, nệm ấn xuống không bật lên; đồng hồ quay chậm. Rose `cry`.",
+   "pose": "cry",
+   "source": "T7: Tổng quan chất chống AGE, PMID 40298870",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Tổng quan chất chống AGE, PMID 40298870"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed03-tra-sua/vo/b18.mp3",
+   "dur": 1.097729,
+   "broll": []
+  },
+  {
+   "text": "Da hết đàn hồi, trông cứng và xỉn.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b19.mp3",
+   "dur": 1.749021,
+   "broll": []
+  },
+  {
+   "text": "Đáng sợ hơn: chỗ bị hàn đó cơ thể phân huỷ chậm hơn hẳn.",
+   "pause": 0.06,
+   "pitch": -1,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b20.mp3",
+   "dur": 2.85825,
+   "broll": []
+  },
+  {
+   "text": "Ly trà sữa hôm nay, mặt bạn còn giữ lại rất lâu sau đó!",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed03-tra-sua/vo/b21.mp3",
+   "dur": 2.756729,
+   "broll": []
+  },
+  {
+   "text": "Còn mụn?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1,
+   "seg": 6,
+   "ch": "Còn mụn thì sao",
+   "visual": "Đồ thị đường huyết vọt lên, tuyến dầu bơm mạnh, lỗ chân lông bít. Chữ to: \"CÒN MỤN THÌ SAO?\". Rose `magnifier`.",
+   "pose": "magnifier",
+   "minihook": true,
+   "source": "T2: Tổng quan hệ thống \"Diet and acne\", PMID 35373155",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Tổng quan hệ thống \"Diet and acne\", PMID 35373155"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed03-tra-sua/vo/b22.mp3",
+   "dur": 0.351229,
+   "broll": []
+  },
+  {
+   "text": "Đồ ngọt làm đường huyết vọt lên, kéo theo hoóc môn ra lệnh cho tuyến dầu dưới da: tăng ca đi!",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b23.mp3",
+   "dur": 4.963313,
+   "broll": []
+  },
+  {
+   "text": "Dầu nhiều hơn, lỗ chân lông bít lại, vi khuẩn có chỗ sinh sôi.",
+   "pause": 0.16,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b24.mp3",
+   "dur": 3.220354,
+   "broll": []
+  },
+  {
+   "text": "Và có hẳn thử nghiệm ngẫu nhiên nè!",
+   "pause": 0.06,
+   "pitch": 1,
+   "seg": 7,
+   "visual": "Hai cột \"ăn như cũ: 12\" và \"ít đường huyết: 23,5\". Rose `celebrate`.",
+   "pose": "celebrate",
+   "source": "T1: Smith RN và cs., Am J Clin Nutr 2007, PMID 17616769",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Smith RN và cs., Am J Clin Nutr 2007, PMID 17616769"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed03-tra-sua/vo/b25.mp3",
+   "dur": 1.362771,
+   "broll": []
+  },
+  {
+   "text": "Hai nhóm nam bị mụn, theo dõi mười hai tuần.",
+   "pause": 0.06,
+   "vo": "vmed03-tra-sua/vo/b26.mp3",
+   "dur": 1.776979,
+   "broll": []
+  },
+  {
+   "text": "Nhóm đổi sang ăn ít đường huyết giảm khoảng hai mươi ba tổn thương mụn.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b27.mp3",
+   "dur": 3.161854,
+   "broll": []
+  },
+  {
+   "text": "Nhóm ăn như cũ chỉ giảm khoảng mười hai.",
+   "pause": 0.06,
+   "vo": "vmed03-tra-sua/vo/b28.mp3",
+   "dur": 1.621333,
+   "broll": []
+  },
+  {
+   "text": "Gần gấp đôi, chỉ nhờ đổi bữa ăn!",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed03-tra-sua/vo/b29.mp3",
+   "dur": 1.377729,
+   "broll": []
+  },
+  {
+   "text": "Thế gọi nửa đường là xong chứ gì?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1,
+   "seg": 8,
+   "ch": "Nửa đường có cứu không",
+   "visual": "Ly dán nhãn \"NỬA ĐƯỜNG\", 10 ô vuông sáng dần 6 ô đỏ. Chữ: \"6/10 VẪN VƯỢT\". Rose `megaphone`.",
+   "pose": "megaphone",
+   "minihook": true,
+   "source": "T9: Liu CH và cs., Front Nutr 2023, DOI 10.3389/fnut.2023.1273713; T11: WHO, hướng dẫn đường tự do 2015",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Liu CH và cs., Front Nutr 2023, DOI 10.3389/fnut.2023.1273713 · WHO, hướng dẫn đường tự do 2015"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed03-tra-sua/vo/b30.mp3",
+   "dur": 1.316104,
+   "broll": []
+  },
+  {
+   "text": "Người ta đo rồi: cứ mười ly ghi nửa đường, sáu ly vẫn vượt mức đường Tổ chức Y tế Thế giới khuyên cho cả một ngày.",
+   "pause": 0.06,
+   "pitch": -1,
+   "speed": 0.9,
+   "sub": "Người ta đo rồi: cứ mười ly ghi nửa đường, sáu ly vẫn vượt mức đường WHO khuyên cho cả một ngày.",
+   "vo": "vmed03-tra-sua/vo/b31.mp3",
+   "dur": 5.643875,
+   "broll": []
+  },
+  {
+   "text": "Cái nhãn đó làm bạn yên tâm, chứ không làm ly nước bớt ngọt!",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed03-tra-sua/vo/b32.mp3",
+   "dur": 2.791479,
+   "broll": []
+  },
+  {
+   "text": "Vậy phải bỏ hẳn à?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1,
+   "seg": 9,
+   "ch": "Làm gì từ ly sau",
+   "visual": "3 dấu tick lần lượt. Rose `thumbs-up`.",
+   "pose": "thumbs-up",
+   "source": "T9: Liu CH và cs., Front Nutr 2023, DOI 10.3389/fnut.2023.1273713; T11: WHO, hướng dẫn đường tự do 2015",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Liu CH và cs., Front Nutr 2023, DOI 10.3389/fnut.2023.1273713 · WHO, hướng dẫn đường tự do 2015"
+    }
+   ],
+   "vo": "vmed03-tra-sua/vo/b33.mp3",
+   "dur": 0.774104,
+   "broll": []
+  },
+  {
+   "text": "Không.",
+   "pause": 0.06,
+   "vo": "vmed03-tra-sua/vo/b34.mp3",
+   "dur": 0.236042,
+   "broll": []
+  },
+  {
+   "text": "Đổi ba thứ từ ly sau thôi.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b35.mp3",
+   "dur": 1.534542,
+   "broll": []
+  },
+  {
+   "text": "Một: gọi không đường, nhạt thì tự thêm.",
+   "pause": 0.06,
+   "vo": "vmed03-tra-sua/vo/b36.mp3",
+   "dur": 1.696417,
+   "broll": []
+  },
+  {
+   "text": "Hai: bỏ tốp pinh ngọt, vì trân châu đường đen là đường chồng đường.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "sub": "Hai: bỏ topping ngọt, vì trân châu đường đen là đường chồng đường.",
+   "vo": "vmed03-tra-sua/vo/b37.mp3",
+   "dur": 3.26775,
+   "broll": []
+  },
+  {
+   "text": "Ba: mỗi ngày một ly đổi thành mỗi tuần một ly.",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed03-tra-sua/vo/b38.mp3",
+   "dur": 2.229563,
+   "broll": []
+  },
+  {
+   "text": "Tin tốt là da phản hồi nhanh: trong thử nghiệm kia, mười hai tuần là mụn đã giảm rõ.",
+   "pause": 0.06,
+   "pitch": 1,
+   "seg": 10,
+   "visual": "Lịch 12 tuần lật, mặt sáng dần; rồi lò xo hàn vẫn nguyên. Rose `celebrate` chuyển `arms-crossed`.",
+   "pose": "arms-crossed",
+   "source": "T1: Smith RN và cs., Am J Clin Nutr 2007, PMID 17616769; T7: Tổng quan chất chống AGE, PMID 40298870",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Smith RN và cs., Am J Clin Nutr 2007, PMID 17616769 · Tổng quan chất chống AGE, PMID 40298870"
+    }
+   ],
+   "vo": "vmed03-tra-sua/vo/b39.mp3",
+   "dur": 3.8205,
+   "broll": []
+  },
+  {
+   "text": "Nhưng chỗ lò xo đã hàn thì không gỡ lại được.",
+   "pause": 0.06,
+   "pitch": -1,
+   "speed": 0.9,
+   "vo": "vmed03-tra-sua/vo/b40.mp3",
+   "dur": 2.105083,
+   "broll": []
+  },
+  {
+   "text": "Nên bắt đầu càng sớm, bạn giữ được càng nhiều.",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed03-tra-sua/vo/b41.mp3",
+   "dur": 1.818354,
+   "broll": []
+  },
+  {
+   "text": "Mụn viêm nặng, mụn bọc hay mụn để lại sẹo thì đi khám da liễu nhé.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 11,
+   "visual": "Bác sĩ da liễu soi da; 3 dấu hiệu cần đi khám. Rose `magnifier`.",
+   "pose": "magnifier",
+   "vo": "vmed03-tra-sua/vo/b42.mp3",
+   "dur": 3.259479,
+   "broll": []
+  },
+  {
+   "text": "Đừng tự mua thuốc theo lời người lạ trên mạng!",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed03-tra-sua/vo/b43.mp3",
+   "dur": 1.647354,
+   "broll": []
+  },
+  {
+   "text": "Giờ thú thật đi: một tuần bạn uống mấy ly?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1,
+   "seg": 12,
+   "ch": "Chốt lại",
+   "visual": "3 nút \"0–1 ly / 2–4 ly / Gần như mỗi ngày\". Rose `peace`.",
+   "pose": "peace",
+   "vo": "vmed03-tra-sua/vo/b44.mp3",
+   "dur": 1.47375,
+   "broll": []
+  },
+  {
+   "text": "Gõ xuống bình luận cho Rô dơ, mình đọc hết đấy!",
+   "pause": 0.16,
+   "sub": "Gõ xuống bình luận cho Rose, mình đọc hết đấy!",
+   "vo": "vmed03-tra-sua/vo/b45.mp3",
+   "dur": 2.040979,
+   "broll": []
+  },
+  {
+   "text": "Nội dung này mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.",
+   "pause": 0.06,
+   "seg": 13,
+   "visual": "Thẻ disclaimer, thẻ kết. Rose `peace`.",
+   "pose": "peace",
+   "vo": "vmed03-tra-sua/vo/b46.mp3",
+   "dur": 3.803146,
+   "broll": []
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ, hẹn bạn ở tập sau.",
+   "pause": 0.16,
+   "sub": "Mình là Rose của V Medical, hẹn bạn ở tập sau.",
+   "vo": "vmed03-tra-sua/vo/b47.mp3",
+   "dur": 2.425667,
+   "broll": []
+  }
+ ],
+ "scenes": [
+  {
+   "beat": 0,
+   "img": "bobahand",
+   "move": [
+    [
+     0.5,
+     0.6,
+     1.04
+    ],
+    [
+     0.5,
+     0.55,
+     1.14
+    ]
+   ],
+   "headline": "MỖI NGÀY MỘT LY"
+  },
+  {
+   "beat": 2,
+   "stat": {
+    "value": 25,
+    "unit": "%",
+    "line": "nguy cơ tiểu đường type 2 cao hơn · gộp nhiều nghiên cứu"
+   }
+  },
+  {
+   "beat": 3,
+   "stat": {
+    "value": 24,
+    "unit": "%",
+    "line": "nguy cơ tử vong vì tim mạch cao hơn (từ 2 ly/ngày)"
+   }
+  },
+  {
+   "beat": 4,
+   "img": "bobahand",
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.2
+    ],
+    [
+     0.45,
+     0.5,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Gộp từ hơn 1 triệu người"
+   }
+  },
+  {
+   "beat": 5,
+   "img": "mirror",
+   "move": [
+    [
+     0.55,
+     0.45,
+     1.05
+    ],
+    [
+     0.62,
+     0.4,
+     1.3
+    ]
+   ]
+  },
+  {
+   "beat": 7,
+   "img": "mirror",
+   "move": [
+    [
+     0.62,
+     0.4,
+     1.3
+    ],
+    [
+     0.66,
+     0.38,
+     1.55
+    ]
+   ],
+   "tag": {
+    "text": "Cái giá bạn thấy sớm nhất",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 8,
+   "mascot": true
+  },
+  {
+   "beat": 9,
+   "promise": [
+    {
+     "text": "Vì sao đường làm da già nhanh",
+     "at": 0.2,
+     "icon": "circle-help"
+    },
+    {
+     "text": "Vì sao nó gây mụn",
+     "at": 1.4,
+     "icon": "sun"
+    }
+   ]
+  },
+  {
+   "beat": 10,
+   "img": "rating",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "headline": "NGƯỜI LẠ CHẤM ẢNH"
+  },
+  {
+   "beat": 11,
+   "img": "rating",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.4,
+     0.42,
+     1.45
+    ]
+   ]
+  },
+  {
+   "beat": 12,
+   "img": "rating",
+   "move": [
+    [
+     0.6,
+     0.42,
+     1.3
+    ],
+    [
+     0.62,
+     0.42,
+     1.55
+    ]
+   ],
+   "tag": {
+    "text": "Khẩu phần vẫn dính tới điểm số",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 13,
+   "img": "mirror",
+   "move": [
+    [
+     0.6,
+     0.4,
+     1.2
+    ],
+    [
+     0.62,
+     0.4,
+     1.45
+    ]
+   ],
+   "tag": {
+    "text": "Khuôn mặt bạn khai hết"
+   }
+  },
+  {
+   "beat": 14,
+   "img": "skinsprings",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "headline": "LÒ XO COLLAGEN"
+  },
+  {
+   "beat": 16,
+   "img": "glue",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ]
+  },
+  {
+   "beat": 17,
+   "img": "glue",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.52,
+     0.55,
+     1.65
+    ]
+   ],
+   "tag": {
+    "text": "Đường hoá: keo hàn lò xo",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 18,
+   "img": "stucksprings",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ]
+  },
+  {
+   "beat": 20,
+   "img": "stucksprings",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     0.5,
+     0.52,
+     1.55
+    ]
+   ],
+   "tag": {
+    "icon": "clock",
+    "text": "Cơ thể phân huỷ chậm hơn hẳn",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 21,
+   "img": "jawline",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.1
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Mặt bạn giữ lại rất lâu",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 22,
+   "img": "oilgland",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "headline": "CÒN MỤN THÌ SAO?"
+  },
+  {
+   "beat": 23,
+   "img": "oilgland",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.4
+    ]
+   ],
+   "tag": {
+    "text": "Tuyến dầu tăng ca"
+   },
+   "at": 0.5
+  },
+  {
+   "beat": 24,
+   "img": "oilgland",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.55,
+     0.35,
+     1.7
+    ]
+   ],
+   "tag": {
+    "text": "Lỗ chân lông bít lại",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 25,
+   "bars": {
+    "unit": "",
+    "title": "Số tổn thương mụn giảm sau 12 tuần",
+    "items": [
+     {
+      "label": "Ăn như cũ",
+      "value": 12,
+      "color": "#8FA6B8",
+      "at": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "beat": 27,
+   "bars": {
+    "unit": "",
+    "title": "Số tổn thương mụn giảm sau 12 tuần",
+    "items": [
+     {
+      "label": "Ăn như cũ",
+      "value": 12,
+      "color": "#8FA6B8",
+      "at": -9
+     },
+     {
+      "label": "Ít đường huyết",
+      "value": 23.5,
+      "color": "#C8203A",
+      "at": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "beat": 28,
+   "img": "jawline",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.1
+    ],
+    [
+     0.5,
+     0.42,
+     1.3
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "Gần gấp đôi, chỉ nhờ đổi bữa ăn"
+   }
+  },
+  {
+   "beat": 30,
+   "img": "halfsugar",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "headline": "NỬA ĐƯỜNG CÓ CỨU ĐƯỢC BẠN?"
+  },
+  {
+   "beat": 31,
+   "img": "halfsugar",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.55,
+     1.5
+    ]
+   ]
+  },
+  {
+   "beat": 31,
+   "at": 0.5,
+   "stat": {
+    "value": 6,
+    "unit": "/10",
+    "line": "ly ghi \"nửa đường\" vẫn vượt mức đường WHO khuyên cho cả ngày"
+   }
+  },
+  {
+   "beat": 32,
+   "img": "halfsugar",
+   "move": [
+    [
+     0.5,
+     0.42,
+     1.3
+    ],
+    [
+     0.5,
+     0.42,
+     1.55
+    ]
+   ],
+   "tag": {
+    "text": "Nhãn không làm ly nước bớt ngọt",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 33,
+   "mascot": true
+  },
+  {
+   "beat": 36,
+   "img": "nosugar",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.45,
+     0.5,
+     1.25
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "Gọi không đường, nhạt thì tự thêm"
+   }
+  },
+  {
+   "beat": 37,
+   "img": "bobahand",
+   "move": [
+    [
+     0.5,
+     0.6,
+     1.1
+    ],
+    [
+     0.5,
+     0.7,
+     1.45
+    ]
+   ],
+   "strike": [
+    {
+     "text": "Topping ngọt",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "beat": 38,
+   "img": "nosugar",
+   "move": [
+    [
+     0.45,
+     0.5,
+     1.25
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "tag": {
+    "icon": "clock",
+    "text": "Mỗi tuần một ly"
+   }
+  },
+  {
+   "beat": 39,
+   "img": "jawline",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.05
+    ],
+    [
+     0.5,
+     0.42,
+     1.25
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "12 tuần đã thấy đổi"
+   }
+  },
+  {
+   "beat": 40,
+   "img": "stucksprings",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "tag": {
+    "text": "Chỗ đã hàn thì không gỡ lại được",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 41,
+   "img": "nosugar",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "Bắt đầu sớm, giữ được nhiều"
+   }
+  },
+  {
+   "beat": 42,
+   "img": "doctorultra",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "headline": "KHI NÀO ĐI KHÁM?"
+  },
+  {
+   "beat": 43,
+   "img": "doctorultra",
+   "move": [
+    [
+     0.45,
+     0.45,
+     1.25
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "tag": {
+    "text": "Đừng tự mua thuốc theo mạng",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 44,
+   "promise": [
+    {
+     "text": "0 đến 1 ly",
+     "at": 0.1,
+     "icon": "check"
+    },
+    {
+     "text": "2 đến 4 ly",
+     "at": 0.6,
+     "icon": "circle-help"
+    },
+    {
+     "text": "Gần như mỗi ngày",
+     "at": 1.1,
+     "icon": "x"
+    }
+   ]
+  },
+  {
+   "beat": 46,
+   "disclaimer": true
+  },
+  {
+   "beat": 47,
+   "mascot": true
+  }
+ ],
+ "description": "Mỗi ngày một ly trà sữa. Nghe vô hại đúng không?\n\nGộp từ hơn một triệu người: mỗi ngày một ly đồ uống có đường gắn với nguy cơ tiểu đường type 2 cao hơn 25%. Từ hai ly một ngày, nguy cơ tử vong vì tim mạch cao hơn 24%.\n\nNhưng video này nói về thứ bạn thấy sớm hơn nhiều: khuôn mặt bạn. Rose của V Medical giải thích đường hoá (đường hàn các sợi collagen lại và cơ thể gỡ ra rất chậm), vì sao đồ ngọt làm mụn nặng hơn, và vì sao ly ghi \"nửa đường\" không cứu được bạn.\n\nKhông bắt bạn bỏ trà sữa. Chỉ ba thứ đổi được ngay từ ly sau.\n\nNội dung mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.\nHình ảnh và giọng đọc tạo bằng AI (nội dung tổng hợp).\n\nNguồn chính:\n- Malik VS và cs., Diabetes Care 2010 (PMID 20693348)\n- Phân tích gộp ~1,2 triệu người, 2022 (PMID 35325785)\n- Smith RN và cs., Am J Clin Nutr 2007 (PMID 17616769)\n- Diet and acne: A systematic review (PMID 35373155)\n- Gkogkolou P, Böhm M, Dermatoendocrinol 2012 (DOI 10.4161/derm.22028)\n- Tổng quan AGEs, 2025 (PMID 40298870)\n- Refined Carbohydrate Consumption and Facial Attractiveness (PMID 33118381)\n- Liu CH và cs., Front Nutr 2023 (DOI 10.3389/fnut.2023.1273713)\n- WHO, hướng dẫn đường tự do 2015",
+ "title_alt": "Ly \"nửa đường\" không cứu được bạn: 6/10 ly vẫn vượt mức cả ngày",
+ "tags": [
+  "trà sữa",
+  "đường",
+  "da liễu",
+  "mụn",
+  "lão hoá da",
+  "collagen",
+  "đường hoá",
+  "v medical",
+  "chăm sóc da",
+  "đồ ngọt"
+ ],
+ "playlist": "V Medical giải thích da liễu"
+}

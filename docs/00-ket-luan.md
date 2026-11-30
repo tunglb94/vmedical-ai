@@ -43,7 +43,11 @@ hoàn toàn trên máy. Ba kênh chạy song song, 4 video mỗi kênh mỗi th�
 |---|---|---|---|---|
 | 1 | Tài liệu ngắn về lừa đảo, gian lận, sụp đổ doanh nghiệp | 500 tới 6.000 USD | Nằm đúng chỗ giao của hai ngách có tỷ lệ video bật cao nhất: tài chính 16,7% và true crime 12,5%. Tội phạm cổ cồn trắng không có máu nên nhà quảng cáo không lùi | Ngách không trống. Phải viết từ hồ sơ gốc, đọc lại bài báo là vi phạm |
 | 2 | Truyện kinh dị và bí ẩn gốc, hình dựng bằng AI | 970 tới 9.700 USD | Trần view cao nhất. Định dạng duy nhất chính sách khen bằng chữ. RPM ước lượng 6 tới 12 USD | Phải trả 120 tới 320 USD/tháng cho người viết bản ngữ |
-| 3 | Công cụ AI: thử thật, hướng dẫn, so sánh | 430 tới 5.300 USD | Chủ đề nóng nhất 2026. Kênh duy nhất kiếm được tiền trước mốc YPP, nhờ affiliate | Trần view thấp. Affiliate ra 0 đồng nếu view thấp |
+| 3 | Lịch sử các nước dạng hoạt hình, học theo kênh Văn Vở | Chưa ước tính | Người dùng chọn ngày 23/11/2026, thay kênh công cụ AI | Chưa phân tích. Bản dựng thử đầu tiên bị loại vì hình ảnh kém |
+
+**Cập nhật 23/11/2026:** kênh 3 đổi từ "Công cụ AI: thử thật, hướng dẫn, so sánh" (Side By Side AI) sang kênh lịch sử.
+Case và những gì đã thử: [CASE-3-LICH-SU-VAN-VO.md](CASE-3-LICH-SU-VAN-VO.md). Các phần về kênh 3 trong file 02, 05 tới 10, 14, 18
+và `THUMBNAIL.md` viết cho kênh AI cũ, không còn áp dụng. Chưa nghiên cứu RPM, đối thủ và tên kênh cho ngách lịch sử.
 
 Con số đáng nhớ nhất trong cả tài liệu: cũng trong bảng tỷ lệ video bật tháng 8/2026, kênh
 faceless kiểu cash cow chỉ 3,1%, gần cuối bảng. Làm đúng công thức phổ biến trên mạng thì xác

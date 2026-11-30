@@ -1,0 +1,86 @@
+{
+ "style": "flat 2D cartoon illustration for a kids history video, chibi proportions with big head and small body, thick clean black outlines, simple cute face with small dot eyes, flat pastel colors, no shading, no gradients, no text, no letters",
+ "white": "isolated on a pure white background, no shadow, no ground",
+ "items": [
+  [
+   "narrator",
+   1344,
+   768,
+   "character sheet: the SAME young man shown four times side by side in one row, waist-up front view, identical face hair and clothes in all four: 1) calm closed-mouth smile hands down, 2) explaining with one hand raised palm up, mouth closed, 3) thinking with hand on chin smirking, 4) awkward embarrassed grin scratching the back of his head. Messy black hair, mustard yellow hoodie, white headphones around his neck"
+  ],
+  [
+   "desk",
+   1344,
+   768,
+   "a simple wooden office desk seen from the front, on top a closed plain grey laptop seen from behind with no logo, a coffee mug and a small white lucky cat figurine, wide and short desk, nobody sitting at it",
+   "prop"
+  ],
+  [
+   "himiko",
+   1344,
+   768,
+   "character sheet: the SAME chibi ancient Japanese shaman queen shown twice side by side, full body standing, identical face and clothes: 1) eyes closed calm and mysterious, hands together, 2) eyes open raising one hand. Long black hair tied in two loops beside her ears, layered white and red robe, green comma-shaped magatama bead necklace, small round bronze mirror at her waist"
+  ],
+  [
+   "attendant",
+   768,
+   768,
+   "one chibi ancient Japanese young woman attendant, full body standing, simple plain white robe, black hair tied low, hands folded politely, front view"
+  ],
+  [
+   "delivery",
+   1344,
+   768,
+   "character sheet: the SAME chibi ancient Japanese young man shown twice side by side, identical face and clothes: 1) full body walking to the side carefully carrying a wooden tray with three rice bowls, 2) waist-up front view looking nervous with a big sweat drop. Simple brown hemp tunic, black hair in a small top knot"
+  ],
+  [
+   "scribe",
+   768,
+   768,
+   "one chibi ancient Chinese court historian in a red robe and black official hat, sitting cross-legged writing with a brush on an unrolled bamboo scroll, full body"
+  ],
+  [
+   "volcano",
+   768,
+   768,
+   "one small cone-shaped volcano mountain with a puff of grey smoke and orange lava at the top",
+   "prop"
+  ],
+  [
+   "ship",
+   768,
+   768,
+   "one old wooden Chinese-style junk war ship with square ribbed sails, side view, empty deck",
+   "prop"
+  ],
+  [
+   "storm",
+   768,
+   768,
+   "one dark blue storm cloud with slanted rain lines and a yellow lightning bolt",
+   "prop"
+  ],
+  [
+   "gate",
+   768,
+   768,
+   "one big closed wooden castle gate with two doors, iron bands and a huge golden padlock, front view",
+   "prop"
+  ],
+  [
+   "coins",
+   768,
+   768,
+   "three small piles of shiny gold coins side by side with a few sparkles, simple, on plain white",
+   "prop"
+  ],
+  [
+   "bg_hall",
+   1344,
+   768,
+   "background illustration, empty room with absolutely no people: inside a large ancient Japanese wooden hall, thick wooden pillars, thatched roof beams above, a bamboo blind curtain hanging at the back center, straw mats on the floor, warm cream and soft brown pastel colors, simple flat cartoon background with very little detail",
+   "prop"
+  ]
+ ],
+ "propStyle": "flat 2D cartoon illustration, thick clean black outlines, flat pastel colors, no shading, no gradients. Only the object: no people, no characters, no faces, no eyes, no arms or legs, no text, no letters, no logos"
+}

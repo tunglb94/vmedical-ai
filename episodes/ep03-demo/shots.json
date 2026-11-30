@@ -1,0 +1,419 @@
+{
+ "gap": 0.15,
+ "music": "music.mp3",
+ "map": "eastasia.json",
+ "colors": {
+  "sea": "#93dcef",
+  "JPN": "#f6a4a0",
+  "CHN": "#f3d98b",
+  "KOR": "#bfe0a0",
+  "PRK": "#bfe0a0",
+  "RUS": "#cdbdea",
+  "MNG": "#ecc6a2",
+  "TWN": "#f3d98b"
+ },
+ "shots": [
+  {
+   "beats": [
+    0
+   ],
+   "type": "map",
+   "cam": [
+    [
+     124,
+     37,
+     44
+    ],
+    [
+     137,
+     36.5,
+     20
+    ]
+   ],
+   "labels": [
+    [
+     "CHINA",
+     112,
+     34
+    ],
+    [
+     "KOREA",
+     127.6,
+     37.2
+    ],
+    [
+     "JAPAN",
+     139.2,
+     38.2
+    ]
+   ],
+   "events": [
+    {
+     "at": "b0:volcano",
+     "pop": "volcano",
+     "lon": 138.7,
+     "lat": 35.2,
+     "h": 230
+    },
+    {
+     "at": "b0:earthquake",
+     "shake": 0.9
+    },
+    {
+     "at": "b0:earthquake",
+     "tag": "NO OIL · 111 ACTIVE VOLCANOES"
+    }
+   ]
+  },
+  {
+   "beats": [
+    1
+   ],
+   "type": "map",
+   "cam": [
+    [
+     133,
+     35,
+     17
+    ],
+    [
+     134,
+     35,
+     15
+    ]
+   ],
+   "labels": [
+    [
+     "KOREA",
+     127.6,
+     37.2
+    ],
+    [
+     "JAPAN",
+     138.6,
+     37.6
+    ]
+   ],
+   "events": [
+    {
+     "at": "b1:Mongol",
+     "tag": "1274 · 1281"
+    },
+    {
+     "at": "b1:Mongol",
+     "pop": "ship",
+     "lon": 128.6,
+     "lat": 35.0,
+     "h": 170,
+     "to": [
+      130.0,
+      33.9
+     ],
+     "id": "s1"
+    },
+    {
+     "at": "b1:Mongol",
+     "pop": "ship",
+     "lon": 128.2,
+     "lat": 34.6,
+     "h": 170,
+     "to": [
+      129.6,
+      33.5
+     ],
+     "id": "s2",
+     "delay": 0.2
+    },
+    {
+     "at": "b1:invasions",
+     "pop": "storm",
+     "lon": 129.8,
+     "lat": 34.6,
+     "h": 240,
+     "until": "b1:locked"
+    },
+    {
+     "at": "b1:invasions",
+     "sink": [
+      "s1",
+      "s2"
+     ],
+     "delay": 0.5
+    },
+    {
+     "at": "b1:locked",
+     "tag": "1639 – 1853"
+    },
+    {
+     "at": "b1:locked",
+     "pop": "gate",
+     "lon": 137.6,
+     "lat": 36.2,
+     "h": 210,
+     "until": "b1:atomic"
+    },
+    {
+     "at": "b1:atomic",
+     "tag": "1945"
+    },
+    {
+     "at": "b1:atomic",
+     "pin": "HIROSHIMA",
+     "lon": 132.46,
+     "lat": 34.39
+    },
+    {
+     "at": "b1:atomic",
+     "pin": "NAGASAKI",
+     "lon": 129.87,
+     "lat": 32.75,
+     "delay": 0.4
+    },
+    {
+     "at": "b1:richest",
+     "tag": "TODAY"
+    },
+    {
+     "at": "b1:richest",
+     "pop": "coins",
+     "lon": 139.7,
+     "lat": 35.7,
+     "h": 130
+    }
+   ]
+  },
+  {
+   "beats": [
+    2,
+    3
+   ],
+   "type": "desk",
+   "events": [
+    {
+     "at": "b2:And",
+     "pose": "narrator_2"
+    },
+    {
+     "at": "b2:keep",
+     "pose": "narrator_1"
+    },
+    {
+     "at": "b3:Actually",
+     "pose": "narrator_4",
+     "sfx": "boing"
+    },
+    {
+     "at": "b3:snack",
+     "pose": "narrator_3"
+    }
+   ]
+  },
+  {
+   "beats": [
+    4
+   ],
+   "type": "map",
+   "cam": [
+    [
+     133.5,
+     34.2,
+     11
+    ],
+    [
+     133.2,
+     34.0,
+     9.5
+    ]
+   ],
+   "labels": [
+    [
+     "JAPAN",
+     137.4,
+     36.8
+    ]
+   ],
+   "events": [
+    {
+     "at": "b4:By",
+     "tag": "c. 200 AD"
+    },
+    {
+     "at": "b4:hundred",
+     "dots": 100,
+     "box": [
+      129.5,
+      31.2,
+      137.5,
+      36.2
+     ]
+    },
+    {
+     "at": "b4:fighting",
+     "wiggle": true
+    }
+   ]
+  },
+  {
+   "beats": [
+    5
+   ],
+   "type": "map",
+   "cam": [
+    [
+     128,
+     35,
+     17
+    ],
+    [
+     124,
+     35,
+     27
+    ]
+   ],
+   "keepDots": true,
+   "labels": [
+    [
+     "WEI",
+     113.5,
+     35.5
+    ],
+    [
+     "JAPAN",
+     137.4,
+     36.8
+    ]
+   ],
+   "events": [
+    {
+     "at": "b5:Chinese",
+     "pop": "scribe",
+     "lon": 115.5,
+     "lat": 33.6,
+     "h": 300,
+     "name": "WEI HISTORIANS"
+    },
+    {
+     "at": "b5:writing",
+     "arrow": [
+      [
+       118.5,
+       33.8
+      ],
+      [
+       130.2,
+       33.2
+      ]
+     ]
+    },
+    {
+     "at": "b5:writing",
+     "tag": "RECORDS OF WEI · 3RD CENTURY"
+    }
+   ]
+  },
+  {
+   "beats": [
+    6
+   ],
+   "type": "scene",
+   "bg": "bg_hall",
+   "events": [
+    {
+     "at": "b6:queen",
+     "sprite": "himiko_1",
+     "x": 960,
+     "y": 1010,
+     "h": 760,
+     "id": "h",
+     "name": "HIMIKO"
+    },
+    {
+     "at": "b6:Yamatai",
+     "tag": "YAMATAI · c. 239 AD"
+    },
+    {
+     "at": "b6:shaman",
+     "pose": "himiko_2",
+     "id": "h"
+    }
+   ]
+  },
+  {
+   "beats": [
+    7
+   ],
+   "type": "scene",
+   "bg": "bg_hall",
+   "events": [
+    {
+     "at": "b7:She",
+     "sprite": "himiko_1",
+     "x": 960,
+     "y": 1000,
+     "h": 680,
+     "id": "h",
+     "instant": true
+    },
+    {
+     "at": "b7:thousand",
+     "crowd": "attendant",
+     "n": 6,
+     "x": [
+      170,
+      700
+     ],
+     "y": 1040,
+     "h": 370,
+     "label": "× 1,000"
+    },
+    {
+     "at": "b7:one",
+     "sprite": "delivery_1",
+     "x": 1560,
+     "y": 1030,
+     "h": 470,
+     "from": 2150,
+     "id": "d"
+    }
+   ]
+  },
+  {
+   "beats": [
+    8
+   ],
+   "type": "scene",
+   "bg": "bg_hall",
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "events": [
+    {
+     "at": "b8:One",
+     "sprite": "delivery_2",
+     "x": 960,
+     "y": 1080,
+     "h": 820,
+     "id": "d",
+     "name": "THE ONLY MAN ALLOWED IN"
+    }
+   ]
+  },
+  {
+   "beats": [
+    9
+   ],
+   "type": "desk",
+   "events": [
+    {
+     "at": "b9:most",
+     "pose": "narrator_3"
+    },
+    {
+     "at": "b9:food",
+     "pose": "narrator_2"
+    }
+   ]
+  }
+ ]
+}

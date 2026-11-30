@@ -1,0 +1,85 @@
+{
+ "title": "",
+ "profile": "history",
+ "voice": "chatterbox:turbo-puck",
+ "beats": [
+  {
+   "text": "Korea.",
+   "pause": 0.12
+  },
+  {
+   "text": "A small peninsula stuck between China, Japan and Russia.",
+   "pause": 0.12
+  },
+  {
+   "text": "Basically the middle seat on a very long flight.",
+   "pause": 0.4,
+   "tts": "Basically the middle seat on a very long flight. [chuckle]"
+  },
+  {
+   "text": "It got invaded more times than I can count, and somehow it ended up giving the world Samsung phones, K-pop and Squid Game.",
+   "pause": 0.4
+  },
+  {
+   "text": "So how did we get here?",
+   "pause": 0.12
+  },
+  {
+   "text": "Well.",
+   "pause": 0.12
+  },
+  {
+   "text": "It all starts with a bear.",
+   "pause": 0.4,
+   "tts": "It all starts with a bear. [laugh]"
+  },
+  {
+   "text": "Legend says a bear and a tiger walked up to a god and said: we want to be human.",
+   "pause": 0.4
+  },
+  {
+   "text": "The god said, sure.",
+   "pause": 0.12
+  },
+  {
+   "text": "Stay in this cave, out of the sunlight, for a hundred days, and eat nothing but garlic and mugwort.",
+   "pause": 0.4
+  },
+  {
+   "text": "The tiger couldn't take it and ran out.",
+   "pause": 0.4
+  },
+  {
+   "text": "Rage quit.",
+   "pause": 0.12,
+   "tts": "Rage quit. [laugh]"
+  },
+  {
+   "text": "Honestly, same.",
+   "pause": 0.4
+  },
+  {
+   "text": "The bear stuck with it, and after twenty-one days she turned into a woman.",
+   "pause": 0.12
+  },
+  {
+   "text": "Probably smelling very strongly of garlic.",
+   "pause": 0.4,
+   "tts": "Probably smelling very strongly of garlic. [chuckle]"
+  },
+  {
+   "text": "She married the god, and their son Dangun founded the first Korean kingdom, in twenty-three thirty-three BC, according to the legend.",
+   "pause": 0.4
+  },
+  {
+   "text": "So a whole country started with someone surviving on garlic.",
+   "pause": 0.12
+  },
+  {
+   "text": "And that explains the kimchi.",
+   "pause": 0.4,
+   "tts": "And that explains the kimchi. [laugh]"
+  }
+ ],
+ "sources": "episodes/ep04-korea/facts.md"
+}

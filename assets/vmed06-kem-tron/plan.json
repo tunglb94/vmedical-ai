@@ -1,0 +1,1715 @@
+{
+ "title": "Kem trộn: thứ làm bạn trắng sau một tuần | V Medical",
+ "profile": "vmed",
+ "lang": "vi",
+ "voice_ref": "assets/vmed/voice-ref/goc.mp3",
+ "voice_vn": "Ngọc Huyền",
+ "speed": 1.15,
+ "temp": 0.9,
+ "aspect": "9:16",
+ "disclaimer": true,
+ "mascot": "rose",
+ "script": "docs/scripts/vmed-kem-tron.md",
+ "sources": "docs/scripts/vmed-kem-tron.md",
+ "beats": [
+  {
+   "text": "Nhà tắm nhà bạn có hũ kem nào không nhãn không?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1,
+   "seg": 1,
+   "ch": "Hũ kem không nhãn",
+   "visual": "Kệ nhà tắm, hũ kem trắng chia sẵn không nhãn (`jarmix`). Chữ to: \"HŨ KEM\\nKHÔNG NHÃN\". Rose `skeptical`.",
+   "pose": "skeptical",
+   "hook": true,
+   "vo": "vmed06-kem-tron/vo/b0.mp3",
+   "dur": 1.732792,
+   "broll": []
+  },
+  {
+   "text": "Loại bôi một tuần là trắng bật lên ấy.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b1.mp3",
+   "dur": 1.903479,
+   "broll": []
+  },
+  {
+   "text": "Lật đáy hũ lên đi.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b2.mp3",
+   "dur": 1.018583,
+   "broll": []
+  },
+  {
+   "text": "Không có gì để đọc, đúng không?",
+   "pause": 0.16,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b3.mp3",
+   "dur": 1.564146,
+   "broll": []
+  },
+  {
+   "text": "Thứ làm bạn trắng nhanh thế thường là hai chất không ai ghi lên nhãn.",
+   "pause": 0.06,
+   "pitch": 1,
+   "seg": 2,
+   "visual": "Hũ kem quay chậm, hai thẻ lật ra (`jarmix`). Rose `sparkle`.",
+   "pose": "sparkle",
+   "vo": "vmed06-kem-tron/vo/b4.mp3",
+   "dur": 2.514646,
+   "broll": []
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ.",
+   "pause": 0.16,
+   "speed": 0.9,
+   "sub": "Mình là Rose của V Medical.",
+   "vo": "vmed06-kem-tron/vo/b5.mp3",
+   "dur": 1.707938,
+   "broll": []
+  },
+  {
+   "text": "Chất thứ nhất là coóc ti cốt.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "sub": "Chất thứ nhất là corticoid.",
+   "seg": 3,
+   "ch": "Chất thứ nhất: corticoid",
+   "visual": "Khối da với mạch máu co lại (`skin`), rồi căn phòng bừa bị tắt đèn (`darkroom`). Rose `magnifier`.",
+   "pose": "magnifier",
+   "minihook": true,
+   "vo": "vmed06-kem-tron/vo/b6.mp3",
+   "dur": 1.400958,
+   "broll": []
+  },
+  {
+   "text": "Nó co mạch máu lại và chặn viêm.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b7.mp3",
+   "dur": 1.527833,
+   "broll": []
+  },
+  {
+   "text": "Thế là da trắng ra, mụn xẹp xuống, chỉ sau mấy ngày.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b8.mp3",
+   "dur": 2.443729,
+   "broll": []
+  },
+  {
+   "text": "Mà đó không phải da bạn khoẻ lên.",
+   "pause": 0.06,
+   "pitch": 1,
+   "vo": "vmed06-kem-tron/vo/b9.mp3",
+   "dur": 1.442417,
+   "broll": []
+  },
+  {
+   "text": "Đó là tắt đèn cho đỡ thấy bừa.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b10.mp3",
+   "dur": 1.436917,
+   "broll": []
+  },
+  {
+   "text": "Người ta hỏi chín mươi sáu người đang hỏng mặt vì loại kem này.",
+   "pause": 0.06,
+   "speed": 1.08,
+   "seg": 4,
+   "visual": "Quầy thuốc đưa hũ kem (`pharmacy`), rồi `stat` 64,6%. Rose `arms-crossed`.",
+   "pose": "arms-crossed",
+   "source": "U4: Sethi P và cs., Cureus 2026, PMID 41959968",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Sethi P và cs., Cureus 2026, PMID 41959968"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b11.mp3",
+   "dur": 2.113667,
+   "broll": []
+  },
+  {
+   "text": "Sáu mươi tư phẩy sáu phần trăm tự mua, không đơn.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b12.mp3",
+   "dur": 2.506625,
+   "broll": []
+  },
+  {
+   "text": "Hơn một nửa là do người bán thuốc khuyên.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b13.mp3",
+   "dur": 1.708938,
+   "broll": []
+  },
+  {
+   "text": "Loại hay bị trộn nhất là clô bê ta xon, thuộc nhóm mạnh nhất.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "sub": "Loại hay bị trộn nhất là clobetasol, thuộc nhóm mạnh nhất.",
+   "seg": 5,
+   "visual": "Thẻ \"clobetasol · nhóm mạnh nhất\", rồi lịch lật 14 tháng. Rose `cry`.",
+   "pose": "cry",
+   "source": "U4: Sethi P và cs., Cureus 2026, PMID 41959968",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Sethi P và cs., Cureus 2026, PMID 41959968"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b14.mp3",
+   "dur": 2.979,
+   "broll": []
+  },
+  {
+   "text": "Trung bình họ bôi gần mười bốn tháng mới chịu đi khám.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b15.mp3",
+   "dur": 2.144188,
+   "broll": []
+  },
+  {
+   "text": "Gần như không ai biết trong hũ có gì.",
+   "pause": 0.06,
+   "pitch": 1,
+   "vo": "vmed06-kem-tron/vo/b16.mp3",
+   "dur": 1.598688,
+   "broll": []
+  },
+  {
+   "text": "Chín mươi lăm phẩy tám phần trăm.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b17.mp3",
+   "dur": 1.270938,
+   "broll": []
+  },
+  {
+   "text": "Mười bốn tháng đó đổi lấy gì?",
+   "pause": 0.06,
+   "pitch": 1,
+   "seg": 6,
+   "ch": "14 tháng đổi lấy gì",
+   "visual": "Số lớn 87,5%, rồi khối da mỏng đi thấy mạch (`thinskin`). Rose `cry`.",
+   "pose": "cry",
+   "minihook": true,
+   "source": "U4: Sethi P và cs., Cureus 2026, PMID 41959968",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Sethi P và cs., Cureus 2026, PMID 41959968"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b18.mp3",
+   "dur": 1.180417,
+   "broll": []
+  },
+  {
+   "text": "Tám mươi bảy phẩy năm phần trăm mất sắc tố thành từng mảng.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b19.mp3",
+   "dur": 2.323104,
+   "broll": []
+  },
+  {
+   "text": "Cũng chừng đó bị teo da, mỏng tới mức nhìn rõ mạch máu bên dưới.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b20.mp3",
+   "dur": 2.878313,
+   "broll": []
+  },
+  {
+   "text": "Một nghiên cứu khác ở Ấn Độ, trên ba trăm mười sáu người.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 7,
+   "visual": "`bars` hai cột 45,2 và 21,2 phần trăm. Rose `skeptical`.",
+   "pose": "skeptical",
+   "source": "U5: Jain S và cs., Indian Dermatol Online J 2020, PMID 32477980",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Jain S và cs., Indian Dermatol Online J 2020, PMID 32477980"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b21.mp3",
+   "dur": 2.711729,
+   "broll": []
+  },
+  {
+   "text": "Gần một nửa nổi mụn do chính coóc ti cốt.",
+   "pause": 0.06,
+   "pitch": -1,
+   "sub": "Gần một nửa nổi mụn do chính corticoid.",
+   "vo": "vmed06-kem-tron/vo/b22.mp3",
+   "dur": 1.848979,
+   "broll": []
+  },
+  {
+   "text": "Hai mươi mốt phần trăm đỏ mặt và giãn mạch, rồi không lặn nữa.",
+   "pause": 0.16,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b23.mp3",
+   "dur": 2.985833,
+   "broll": []
+  },
+  {
+   "text": "Thế bỏ kem đi là xong chứ gì?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "seg": 8,
+   "ch": "Bỏ ra là bùng lên",
+   "visual": "Gương mặt đất sét ửng đỏ, tay sờ má (`faceburn`). Rose `cry`.",
+   "pose": "cry",
+   "minihook": true,
+   "source": "U6: Hajar T và cs., J Am Acad Dermatol 2015, PMID 25592622",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Hajar T và cs., J Am Acad Dermatol 2015, PMID 25592622"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b24.mp3",
+   "dur": 1.330854,
+   "broll": []
+  },
+  {
+   "text": "Không.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b25.mp3",
+   "dur": 0.263,
+   "broll": []
+  },
+  {
+   "text": "Bỏ ra là mặt bùng lên, đỏ rát, nóng như bị bỏng.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b26.mp3",
+   "dur": 2.490979,
+   "broll": []
+  },
+  {
+   "text": "Gom các ca lại: chín mươi hai phần trăm đỏ da.",
+   "pause": 0.06,
+   "pitch": 1,
+   "vo": "vmed06-kem-tron/vo/b27.mp3",
+   "dur": 1.962625,
+   "broll": []
+  },
+  {
+   "text": "Sáu mươi lăm phần trăm thấy rát bỏng.",
+   "pause": 0.16,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b28.mp3",
+   "dur": 1.699688,
+   "broll": []
+  },
+  {
+   "text": "Thế là bạn sợ, bạn bôi lại.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 9,
+   "visual": "Vòng tròn mũi tên khép kín quanh hũ kem (`jarmix`), tag \"Bôi lại · bùng lên · bôi lại\". Rose `arms-crossed`.",
+   "pose": "arms-crossed",
+   "source": "U6: Hajar T và cs., J Am Acad Dermatol 2015, PMID 25592622",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Hajar T và cs., J Am Acad Dermatol 2015, PMID 25592622"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b29.mp3",
+   "dur": 1.5765,
+   "broll": []
+  },
+  {
+   "text": "Vòng đó khép lại ngay chỗ đó.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b30.mp3",
+   "dur": 1.262875,
+   "broll": []
+  },
+  {
+   "text": "Chín mươi chín phần trăm ca là ở mặt.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b31.mp3",
+   "dur": 1.605896,
+   "broll": []
+  },
+  {
+   "text": "Tám mươi mốt phần trăm là phụ nữ.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b32.mp3",
+   "dur": 1.412479,
+   "broll": []
+  },
+  {
+   "text": "Còn chất thứ hai thì không dừng lại ở da.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 10,
+   "ch": "Chất thứ hai: thuỷ ngân",
+   "visual": "Dãy hũ kem xếp hàng chờ đo (`labjars`). Chữ to: \"549 HŨ\\n32 NƯỚC\". Rose `megaphone`.",
+   "pose": "megaphone",
+   "minihook": true,
+   "source": "U1: Hamann CR và cs., J Am Acad Dermatol 2014, PMID 24321702",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Hamann CR và cs., J Am Acad Dermatol 2014, PMID 24321702"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b33.mp3",
+   "dur": 1.896979,
+   "broll": []
+  },
+  {
+   "text": "Thuỷ ngân.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b34.mp3",
+   "dur": 0.409313,
+   "broll": []
+  },
+  {
+   "text": "Người ta gom năm trăm bốn mươi chín hũ kem trắng đi đo.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b35.mp3",
+   "dur": 2.608708,
+   "broll": []
+  },
+  {
+   "text": "Từ ba mươi hai nước.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b36.mp3",
+   "dur": 0.829771,
+   "broll": []
+  },
+  {
+   "text": "Sáu phần trăm có thuỷ ngân trên một nghìn phần triệu.",
+   "pause": 0.06,
+   "pitch": -1,
+   "sub": "Sáu phần trăm có thuỷ ngân trên một nghìn ppm.",
+   "seg": 11,
+   "visual": "`stat` 1.000 ppm cạnh thẻ \"cho phép: 1 ppm\". Rose `cry`.",
+   "pose": "cry",
+   "source": "U1: Hamann CR và cs., J Am Acad Dermatol 2014, PMID 24321702",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Hamann CR và cs., J Am Acad Dermatol 2014, PMID 24321702"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b37.mp3",
+   "dur": 2.351125,
+   "broll": []
+  },
+  {
+   "text": "Mà mức cho phép là một.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b38.mp3",
+   "dur": 1.146771,
+   "broll": []
+  },
+  {
+   "text": "Trong đám có thuỷ ngân, gần một nửa vượt mười nghìn phần triệu.",
+   "pause": 0.16,
+   "pitch": 1,
+   "sub": "Trong đám có thuỷ ngân, gần một nửa vượt mười nghìn ppm.",
+   "vo": "vmed06-kem-tron/vo/b39.mp3",
+   "dur": 2.627833,
+   "broll": []
+  },
+  {
+   "text": "Ở Phnom Penh, có hũ vượt hướng dẫn khu vực ba mươi lăm nghìn lần.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 12,
+   "visual": "Số lớn 35.000, rồi hũ kem chia sẵn (`jarmix`). Rose `skeptical`.",
+   "pose": "skeptical",
+   "source": "U2: Murphy T và cs., J Health Pollut 2015, PMID 30524775",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Murphy T và cs., J Health Pollut 2015, PMID 30524775"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b40.mp3",
+   "dur": 3.095479,
+   "broll": []
+  },
+  {
+   "text": "Hàng giả, chia hũ, không nhãn.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b41.mp3",
+   "dur": 1.297583,
+   "broll": []
+  },
+  {
+   "text": "Nghe quen không?",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed06-kem-tron/vo/b42.mp3",
+   "dur": 0.630188,
+   "broll": []
+  },
+  {
+   "text": "Thuỷ ngân thấm qua da rồi đi về thận.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 13,
+   "ch": "Thuỷ ngân đi về đâu",
+   "visual": "Giọt kem thấm xuống rồi mũi tên chỉ sâu (`depth`), thẻ \"thận · bán thải 1–2 tháng\". Rose `magnifier`.",
+   "pose": "magnifier",
+   "minihook": true,
+   "source": "U3: Chan TY, Clin Toxicol (Phila) 2011, PMID 22070559",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Chan TY, Clin Toxicol (Phila) 2011, PMID 22070559"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b43.mp3",
+   "dur": 1.911271,
+   "broll": []
+  },
+  {
+   "text": "Kiểu tổn thương hay gặp nhất là hội chứng thận hư.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b44.mp3",
+   "dur": 1.875563,
+   "broll": []
+  },
+  {
+   "text": "Nó thải ra rất chậm, một tới hai tháng mới vơi một nửa.",
+   "pause": 0.16,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b45.mp3",
+   "dur": 2.820229,
+   "broll": []
+  },
+  {
+   "text": "Mà đây mới là chỗ ít ai nghĩ tới.",
+   "pause": 0.06,
+   "pitch": 1,
+   "seg": 14,
+   "visual": "Nhà tắm gia đình, hũ kem trên kệ, bàn chải trẻ con bên cạnh (`family`). Rose `cry`.",
+   "pose": "cry",
+   "source": "U3: Chan TY, Clin Toxicol (Phila) 2011, PMID 22070559",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Chan TY, Clin Toxicol (Phila) 2011, PMID 22070559"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed06-kem-tron/vo/b46.mp3",
+   "dur": 1.512979,
+   "broll": []
+  },
+  {
+   "text": "Người sống chung nhà với bạn cũng đo được thuỷ ngân trong nước tiểu.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b47.mp3",
+   "dur": 2.775667,
+   "broll": []
+  },
+  {
+   "text": "Hũ kem đó không chỉ là chuyện của riêng bạn.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b48.mp3",
+   "dur": 1.793646,
+   "broll": []
+  },
+  {
+   "text": "Làm sao biết hũ kem nhà bạn có vấn đề?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "seg": 15,
+   "ch": "Nhận ra và xử lý",
+   "visual": "`promise` bốn dấu hiệu bật dần. Rose `magnifier`.",
+   "pose": "magnifier",
+   "source": "U4: Sethi P và cs., Cureus 2026, PMID 41959968; U6: Hajar T và cs., J Am Acad Dermatol 2015, PMID 25592622",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Sethi P và cs., Cureus 2026, PMID 41959968 · Hajar T và cs., J Am Acad Dermatol 2015, PMID 25592622"
+    }
+   ],
+   "vo": "vmed06-kem-tron/vo/b49.mp3",
+   "dur": 1.574604,
+   "broll": []
+  },
+  {
+   "text": "Trắng bật trong vài ngày.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b50.mp3",
+   "dur": 1.030917,
+   "broll": []
+  },
+  {
+   "text": "Không nhãn, không số công bố, chia sẵn ra hũ nhỏ.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b51.mp3",
+   "dur": 2.583708,
+   "broll": []
+  },
+  {
+   "text": "Ngưng vài hôm là mặt đỏ lên.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b52.mp3",
+   "dur": 1.245229,
+   "broll": []
+  },
+  {
+   "text": "Ra nắng thì rát.",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed06-kem-tron/vo/b53.mp3",
+   "dur": 0.786271,
+   "broll": []
+  },
+  {
+   "text": "Mà đang bôi rồi thì đừng tự dừng cái rụp.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 16,
+   "visual": "`compare` hai cột: Nên làm và Đừng làm. Rồi bác sĩ soi da (`doctorultra`). Rose `thumbs-up`.",
+   "pose": "thumbs-up",
+   "source": "U6: Hajar T và cs., J Am Acad Dermatol 2015, PMID 25592622",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Hajar T và cs., J Am Acad Dermatol 2015, PMID 25592622"
+    }
+   ],
+   "vo": "vmed06-kem-tron/vo/b54.mp3",
+   "dur": 1.876646,
+   "broll": []
+  },
+  {
+   "text": "Dừng đột ngột là lúc mặt bùng dữ nhất.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b55.mp3",
+   "dur": 1.458083,
+   "broll": []
+  },
+  {
+   "text": "Mang nguyên hũ kem đi khám, để bác sĩ giảm dần cho bạn.",
+   "pause": 0.16,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b56.mp3",
+   "dur": 2.6685,
+   "broll": []
+  },
+  {
+   "text": "Da hồi lại được không?",
+   "pause": 0.06,
+   "pitch": 1,
+   "seg": 17,
+   "visual": "Lịch lật nhiều tháng, rồi gương mặt dịu lại (`mirror`). Rose `peace`.",
+   "pose": "peace",
+   "minihook": true,
+   "vo": "vmed06-kem-tron/vo/b57.mp3",
+   "dur": 0.857563,
+   "broll": []
+  },
+  {
+   "text": "Được.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b58.mp3",
+   "dur": 0.476688,
+   "broll": []
+  },
+  {
+   "text": "Mà tính bằng tháng, chứ không bằng tuần.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed06-kem-tron/vo/b59.mp3",
+   "dur": 1.518,
+   "broll": []
+  },
+  {
+   "text": "Trắng nhanh bất thường là đang mượn, không phải đang khoẻ.",
+   "pause": 0.16,
+   "speed": 0.9,
+   "vo": "vmed06-kem-tron/vo/b60.mp3",
+   "dur": 2.388438,
+   "broll": []
+  },
+  {
+   "text": "Nhà bạn còn hũ kem nào không nhãn không?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1,
+   "seg": 18,
+   "visual": "Ba nút \"Còn · Bỏ rồi · Chưa từng\". Rose `peace`.",
+   "pose": "peace",
+   "vo": "vmed06-kem-tron/vo/b61.mp3",
+   "dur": 1.696479,
+   "broll": []
+  },
+  {
+   "text": "Gõ xuống cho Rô dơ!",
+   "pause": 0.16,
+   "sub": "Gõ xuống cho Rose!",
+   "vo": "vmed06-kem-tron/vo/b62.mp3",
+   "dur": 1.100167,
+   "broll": []
+  },
+  {
+   "text": "Nội dung này mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.",
+   "pause": 0.06,
+   "seg": 19,
+   "ch": "Lưu ý",
+   "visual": "Thẻ disclaimer, thẻ kết. Rose `peace`.",
+   "pose": "peace",
+   "vo": "vmed06-kem-tron/vo/b63.mp3",
+   "dur": 3.533792,
+   "broll": []
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ, hẹn bạn ở tập sau.",
+   "pause": 0.16,
+   "sub": "Mình là Rose của V Medical, hẹn bạn ở tập sau.",
+   "vo": "vmed06-kem-tron/vo/b64.mp3",
+   "dur": 2.504354,
+   "broll": []
+  }
+ ],
+ "scenes": [
+  {
+   "beat": 0,
+   "img": "jarmix",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "headline": "HŨ KEM\nKHÔNG NHÃN"
+  },
+  {
+   "beat": 1,
+   "img": "jarmix",
+   "move": [
+    [
+     0.5,
+     0.48,
+     1.18
+    ],
+    [
+     0.45,
+     0.5,
+     1.4
+    ]
+   ]
+  },
+  {
+   "beat": 2,
+   "img": "jarmix",
+   "move": [
+    [
+     0.45,
+     0.5,
+     1.4
+    ],
+    [
+     0.52,
+     0.6,
+     1.65
+    ]
+   ]
+  },
+  {
+   "beat": 3,
+   "img": "jarmix",
+   "move": [
+    [
+     0.52,
+     0.6,
+     1.65
+    ],
+    [
+     0.5,
+     0.62,
+     1.85
+    ]
+   ],
+   "tag": {
+    "icon": "circle-help",
+    "text": "Không nhãn, không số công bố"
+   }
+  },
+  {
+   "beat": 4,
+   "promise": [
+    {
+     "text": "Chất thứ nhất",
+     "at": 0.2,
+     "icon": "circle-help"
+    },
+    {
+     "text": "Chất thứ hai",
+     "at": 1.2,
+     "icon": "circle-help"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "mascot": true
+  },
+  {
+   "beat": 6,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.48,
+     1.2
+    ]
+   ],
+   "headline": "CHẤT THỨ NHẤT"
+  },
+  {
+   "beat": 7,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.48,
+     1.2
+    ],
+    [
+     0.48,
+     0.5,
+     1.45
+    ]
+   ],
+   "tag": {
+    "text": "Co mạch, chặn viêm"
+   }
+  },
+  {
+   "beat": 8,
+   "img": "mirror",
+   "move": [
+    [
+     0.55,
+     0.45,
+     1.06
+    ],
+    [
+     0.6,
+     0.42,
+     1.3
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "Trắng ra, mụn xẹp, sau mấy ngày"
+   }
+  },
+  {
+   "beat": 9,
+   "img": "darkroom",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.48,
+     0.5,
+     1.22
+    ]
+   ]
+  },
+  {
+   "beat": 10,
+   "img": "darkroom",
+   "move": [
+    [
+     0.48,
+     0.5,
+     1.22
+    ],
+    [
+     0.5,
+     0.52,
+     1.45
+    ]
+   ],
+   "tag": {
+    "text": "Tắt đèn, không phải dọn nhà",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 11,
+   "img": "pharmacy",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.52,
+     1.25
+    ]
+   ]
+  },
+  {
+   "beat": 12,
+   "stat": {
+    "value": 64.6,
+    "unit": "%",
+    "line": "tự mua, không đơn · 96 người hỏng mặt vì kem bôi"
+   }
+  },
+  {
+   "beat": 13,
+   "img": "pharmacy",
+   "move": [
+    [
+     0.5,
+     0.52,
+     1.25
+    ],
+    [
+     0.45,
+     0.5,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "51,6% do người bán thuốc khuyên",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 14,
+   "img": "jarmix",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.08
+    ],
+    [
+     0.5,
+     0.52,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Clobetasol · nhóm mạnh nhất",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 15,
+   "img": "calendar",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.48,
+     0.48,
+     1.24
+    ]
+   ]
+  },
+  {
+   "beat": 16,
+   "img": "calendar",
+   "move": [
+    [
+     0.48,
+     0.48,
+     1.24
+    ],
+    [
+     0.52,
+     0.46,
+     1.5
+    ]
+   ],
+   "tag": {
+    "icon": "clock",
+    "text": "Trung bình 13,65 tháng mới đi khám"
+   }
+  },
+  {
+   "beat": 17,
+   "stat": {
+    "value": 95.8,
+    "unit": "%",
+    "line": "không biết trong hũ kem có chất gì"
+   }
+  },
+  {
+   "beat": 18,
+   "mascot": true,
+   "headline": "14 THÁNG ĐỔI LẤY GÌ?"
+  },
+  {
+   "beat": 19,
+   "stat": {
+    "value": 87.5,
+    "unit": "%",
+    "line": "mất sắc tố thành từng mảng"
+   }
+  },
+  {
+   "beat": 20,
+   "img": "thinskin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.06
+    ],
+    [
+     0.5,
+     0.48,
+     1.26
+    ]
+   ]
+  },
+  {
+   "beat": 20,
+   "at": 0.6,
+   "img": "thinskin",
+   "move": [
+    [
+     0.5,
+     0.48,
+     1.26
+    ],
+    [
+     0.46,
+     0.5,
+     1.55
+    ]
+   ],
+   "tag": {
+    "text": "Teo da: nhìn rõ mạch máu bên dưới",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 21,
+   "bars": {
+    "unit": "%",
+    "title": "316 người bôi corticoid lên mặt",
+    "items": [
+     {
+      "label": "Mụn do\ncorticoid",
+      "value": 45.2,
+      "color": "#C8203A",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "beat": 22,
+   "bars": {
+    "unit": "%",
+    "title": "316 người bôi corticoid lên mặt",
+    "items": [
+     {
+      "label": "Mụn do\ncorticoid",
+      "value": 45.2,
+      "color": "#C8203A",
+      "at": -9
+     },
+     {
+      "label": "Đỏ da,\ngiãn mạch",
+      "value": 21.2,
+      "color": "#8FA6B8",
+      "at": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "beat": 23,
+   "img": "thinskin",
+   "move": [
+    [
+     0.46,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.48,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Giãn mạch rồi thì không lặn nữa",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 23,
+   "at": 0.6,
+   "img": "faceburn",
+   "move": [
+    [
+     0.5,
+     0.4,
+     1.06
+    ],
+    [
+     0.52,
+     0.4,
+     1.28
+    ]
+   ]
+  },
+  {
+   "beat": 24,
+   "mascot": true,
+   "headline": "BỎ RA LÀ XONG?"
+  },
+  {
+   "beat": 26,
+   "img": "faceburn",
+   "move": [
+    [
+     0.52,
+     0.4,
+     1.28
+    ],
+    [
+     0.5,
+     0.42,
+     1.52
+    ]
+   ],
+   "tag": {
+    "text": "Đỏ rát, nóng như bỏng",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 27,
+   "stat": {
+    "value": 92,
+    "unit": "%",
+    "line": "đỏ da khi ngưng corticoid · gom các ca đã báo cáo"
+   }
+  },
+  {
+   "beat": 28,
+   "stat": {
+    "value": 65,
+    "unit": "%",
+    "line": "thấy rát bỏng"
+   }
+  },
+  {
+   "beat": 29,
+   "img": "jarmix",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Sợ quá, bôi lại"
+   }
+  },
+  {
+   "beat": 30,
+   "img": "jarmix",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.48,
+     0.52,
+     1.55
+    ]
+   ],
+   "tag": {
+    "text": "Vòng đó khép lại ngay đây",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 31,
+   "stat": {
+    "value": 99,
+    "unit": "%",
+    "line": "số ca xảy ra ở mặt và vùng kín"
+   }
+  },
+  {
+   "beat": 32,
+   "stat": {
+    "value": 81,
+    "unit": "%",
+    "line": "là phụ nữ"
+   }
+  },
+  {
+   "beat": 33,
+   "img": "labjars",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.45,
+     0.5,
+     1.22
+    ]
+   ],
+   "headline": "CHẤT THỨ HAI"
+  },
+  {
+   "beat": 34,
+   "img": "labjars",
+   "move": [
+    [
+     0.45,
+     0.5,
+     1.22
+    ],
+    [
+     0.5,
+     0.48,
+     1.4
+    ]
+   ],
+   "tag": {
+    "text": "Thuỷ ngân",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 35,
+   "img": "labjars",
+   "move": [
+    [
+     0.5,
+     0.48,
+     1.4
+    ],
+    [
+     0.58,
+     0.5,
+     1.62
+    ]
+   ]
+  },
+  {
+   "beat": 36,
+   "img": "labjars",
+   "move": [
+    [
+     0.58,
+     0.5,
+     1.62
+    ],
+    [
+     0.62,
+     0.48,
+     1.8
+    ]
+   ],
+   "tag": {
+    "text": "549 hũ kem · 32 nước"
+   }
+  },
+  {
+   "beat": 37,
+   "stat": {
+    "value": 1000,
+    "unit": " ppm",
+    "line": "6% số hũ vượt mức này"
+   }
+  },
+  {
+   "beat": 38,
+   "img": "labjars",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "tag": {
+    "icon": "x",
+    "text": "Mức cho phép: 1 ppm",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 39,
+   "stat": {
+    "value": 10000,
+    "unit": " ppm",
+    "line": "gần một nửa số hũ có thuỷ ngân vượt mức này"
+   }
+  },
+  {
+   "beat": 40,
+   "stat": {
+    "value": 35000,
+    "unit": " lần",
+    "line": "vượt hướng dẫn khu vực · đo tại Phnom Penh"
+   }
+  },
+  {
+   "beat": 40,
+   "at": 0.6,
+   "img": "jarmix",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.06
+    ],
+    [
+     0.48,
+     0.5,
+     1.26
+    ]
+   ]
+  },
+  {
+   "beat": 41,
+   "img": "jarmix",
+   "move": [
+    [
+     0.48,
+     0.5,
+     1.26
+    ],
+    [
+     0.52,
+     0.52,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Hàng giả, chia hũ, không nhãn",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 42,
+   "mascot": true
+  },
+  {
+   "beat": 43,
+   "img": "skin",
+   "depth": true,
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.04
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "depthArrows": [
+    {
+     "label": "Kem",
+     "len": 160,
+     "at": 0
+    },
+    {
+     "label": "Vào máu",
+     "len": 620,
+     "at": 0.5,
+     "color": "#C8203A"
+    }
+   ]
+  },
+  {
+   "beat": 44,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     0.5,
+     0.48,
+     1.35
+    ]
+   ],
+   "tag": {
+    "text": "Hay gặp nhất: hội chứng thận hư",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 45,
+   "img": "calendar",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.06
+    ],
+    [
+     0.5,
+     0.48,
+     1.24
+    ]
+   ],
+   "tag": {
+    "icon": "clock",
+    "text": "Một tới hai tháng mới vơi một nửa"
+   }
+  },
+  {
+   "beat": 45,
+   "at": 0.6,
+   "img": "calendar",
+   "move": [
+    [
+     0.5,
+     0.48,
+     1.24
+    ],
+    [
+     0.46,
+     0.5,
+     1.48
+    ]
+   ]
+  },
+  {
+   "beat": 46,
+   "mascot": true
+  },
+  {
+   "beat": 47,
+   "img": "family",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.45,
+     0.52,
+     1.25
+    ]
+   ]
+  },
+  {
+   "beat": 47,
+   "at": 0.6,
+   "img": "family",
+   "move": [
+    [
+     0.45,
+     0.52,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Người nhà cũng đo được thuỷ ngân niệu",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 48,
+   "img": "family",
+   "move": [
+    [
+     0.52,
+     0.5,
+     1.5
+    ],
+    [
+     0.56,
+     0.48,
+     1.72
+    ]
+   ]
+  },
+  {
+   "beat": 49,
+   "mascot": true,
+   "headline": "BỐN DẤU HIỆU"
+  },
+  {
+   "beat": 50,
+   "promise": [
+    {
+     "text": "Trắng bật trong vài ngày",
+     "at": 0.2,
+     "icon": "x"
+    },
+    {
+     "text": "Không nhãn, chia hũ nhỏ",
+     "at": 1.3,
+     "icon": "x"
+    },
+    {
+     "text": "Ngưng vài hôm là đỏ lên",
+     "at": 3.6,
+     "icon": "x"
+    },
+    {
+     "text": "Ra nắng là rát",
+     "at": 5.4,
+     "icon": "x"
+    }
+   ]
+  },
+  {
+   "beat": 52,
+   "img": "faceburn",
+   "move": [
+    [
+     0.5,
+     0.4,
+     1.1
+    ],
+    [
+     0.52,
+     0.42,
+     1.34
+    ]
+   ],
+   "tag": {
+    "text": "Ngưng vài hôm là mặt đỏ lên",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 53,
+   "img": "faceburn",
+   "move": [
+    [
+     0.52,
+     0.42,
+     1.34
+    ],
+    [
+     0.48,
+     0.4,
+     1.55
+    ]
+   ],
+   "tag": {
+    "icon": "sun",
+    "text": "Ra nắng thì rát",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 54,
+   "compare": {
+    "yes": {
+     "title": "Nên làm",
+     "items": [
+      "Mang nguyên hũ kem đi khám",
+      "Để bác sĩ giảm dần"
+     ]
+    },
+    "no": {
+     "title": "Đừng làm",
+     "items": [
+      "Dừng cái rụp một mình",
+      "Đổi sang hũ không nhãn khác"
+     ]
+    }
+   }
+  },
+  {
+   "beat": 56,
+   "img": "doctorultra",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.06
+    ],
+    [
+     0.52,
+     0.42,
+     1.3
+    ]
+   ],
+   "tag": {
+    "icon": "check",
+    "text": "Bước một là đi khám"
+   }
+  },
+  {
+   "beat": 57,
+   "mascot": true,
+   "headline": "DA HỒI LẠI ĐƯỢC KHÔNG?"
+  },
+  {
+   "beat": 59,
+   "img": "calendar",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.08
+    ],
+    [
+     0.5,
+     0.48,
+     1.3
+    ]
+   ],
+   "tag": {
+    "icon": "clock",
+    "text": "Tính bằng tháng, không bằng tuần"
+   }
+  },
+  {
+   "beat": 60,
+   "img": "mirror",
+   "move": [
+    [
+     0.55,
+     0.45,
+     1.06
+    ],
+    [
+     0.6,
+     0.42,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Trắng nhanh bất thường là đang mượn",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 61,
+   "mascot": true,
+   "headline": "CÒN · BỎ RỒI · CHƯA TỪNG"
+  },
+  {
+   "beat": 62,
+   "mascot": true
+  },
+  {
+   "beat": 63,
+   "disclaimer": true
+  },
+  {
+   "beat": 64,
+   "mascot": true
+  }
+ ],
+ "description": "Hũ kem làm bạn trắng sau một tuần thường có hai chất không ghi trên nhãn.\n\nChất thứ nhất là corticoid: nó co mạch và chặn viêm, nên da trắng ra và mụn xẹp xuống chỉ sau mấy ngày. Một nghiên cứu trên 96 người hỏng mặt vì loại kem này cho thấy 64,6% tự mua không đơn, hơn một nửa do người bán thuốc khuyên, và 87,5% bị teo da.\n\nChất thứ hai thì không dừng ở da. Người ta đo 549 hũ kem làm trắng từ 32 nước: 6% chứa thuỷ ngân trên 1.000 ppm, trong khi mức cho phép là 1. Thuỷ ngân thấm qua da rồi về thận, thải ra rất chậm, và người sống cùng nhà cũng đo được thuỷ ngân trong nước tiểu.\n\nRose của V Medical chỉ bốn dấu hiệu nhận ra hũ kem có vấn đề, và việc nên làm nếu bạn đang bôi.\n\nMọi số liệu trong video là nghiên cứu ở nước ngoài (Ấn Độ, Campuchia, mẫu quốc tế), không phải số liệu Việt Nam.\n\nNội dung mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.\nHình ảnh và giọng đọc tạo bằng AI (nội dung tổng hợp).\n\nNguồn chính:\n- Hamann CR và cs., J Am Acad Dermatol 2014 (PMID 24321702)\n- Murphy T và cs., J Health Pollut 2015 (PMID 30524775)\n- Chan TY, Clin Toxicol 2011 (PMID 22070559)\n- Sethi P và cs., Cureus 2026 (PMID 41959968)\n- Jain S và cs., Indian Dermatol Online J 2020 (PMID 32477980)\n- Hajar T và cs., J Am Acad Dermatol 2015 (PMID 25592622)",
+ "title_alt": "Hũ kem không nhãn trong nhà tắm nhà bạn có gì? | V Medical",
+ "tags": [
+  "kem trộn",
+  "corticoid",
+  "thuỷ ngân",
+  "kem trắng da",
+  "da liễu",
+  "v medical",
+  "teo da",
+  "chăm sóc da"
+ ],
+ "playlist": "V Medical giải thích da liễu",
+ "caption_vi": "Nhà tắm nhà bạn có hũ kem nào không nhãn không?\n\nLoại bôi một tuần là trắng bật lên ấy. Thứ làm nó trắng nhanh thế thường là hai chất không ai ghi lên nhãn.\n\nChất thứ nhất là corticoid. Nó co mạch và chặn viêm, nên da trắng ra, mụn xẹp xuống. Mà đó không phải da khoẻ lên, đó là tắt đèn cho đỡ thấy bừa. Hỏi 96 người đang hỏng mặt vì loại kem này: 64,6% tự mua không đơn, 87,5% đã bị teo da.\n\nChất thứ hai thì không dừng ở da. Đo 549 hũ kem trắng từ 32 nước, 6% có thuỷ ngân trên 1.000 ppm, trong khi mức cho phép là 1.\n\nRose chỉ bốn dấu hiệu nhận ra hũ kem có vấn đề, và việc nên làm nếu bạn đang bôi.\n\nSố liệu trong video là nghiên cứu ở nước ngoài, không phải số của Việt Nam.",
+ "caption_en": "Is there an unlabeled jar of cream in your bathroom?\n\nThe kind that makes you fair within a week. What works that fast is usually two things nobody prints on the label.\n\nThe first is a topical steroid. It squeezes the blood vessels shut and blocks inflammation, so skin looks lighter and spots flatten out. That is not healthy skin, that is turning the lights off on a messy room. Among 96 patients with steroid damaged faces, 64.6% bought the cream without a prescription and 87.5% already had skin atrophy.\n\nThe second one does not stop at your skin. Of 549 skin lightening products from 32 countries, 6% held mercury above 1,000 ppm, where the limit is 1.\n\nRose names four signs that a jar is trouble, and what to do if you are already using one.\n\nAll figures come from studies abroad, not from Vietnam."
+}

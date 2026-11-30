@@ -1,0 +1,18 @@
+[
+ {"id": "jarmix", "seed": 601, "w": 1024, "h": 1280,
+  "prompt": "a small plain white plastic cosmetic jar with no label at all, filled with glossy pale cream, sitting on a bathroom shelf next to two identical unlabeled jars, soft morning bathroom light, shallow depth of field"},
+ {"id": "darkroom", "seed": 602, "w": 1024, "h": 1280,
+  "prompt": "a cluttered messy small room seen from the doorway, toys and clothes everywhere, a hand on the light switch, the room half in shadow, cozy warm interior"},
+ {"id": "pharmacy", "seed": 603, "w": 1024, "h": 1280,
+  "prompt": "a pharmacy counter seen from the customer side, a pharmacist hand sliding a small unlabeled white cream jar across the counter toward the viewer, shelves of boxes blurred behind"},
+ {"id": "thinskin", "seed": 604, "w": 1024, "h": 1280,
+  "prompt": "cross section block of human skin, the top layer thinned and almost translucent, fine red blood vessels clearly visible through it, pale pink and cream tones, clean studio background"},
+ {"id": "faceburn", "seed": 605, "w": 1024, "h": 1280,
+  "prompt": "a young woman character touching her own cheek with her fingertips, her cheeks flushed hot red, worried uncomfortable expression, soft bathroom light, stylized character not photorealistic"},
+ {"id": "labjars", "seed": 606, "w": 1024, "h": 1280,
+  "prompt": "a long neat row of many small white cosmetic jars lined up on a laboratory bench, a measuring instrument with a small screen beside the first jar, clean bright lab setting"},
+ {"id": "family", "seed": 607, "w": 1024, "h": 1280,
+  "prompt": "a family bathroom shelf, an unlabeled white cream jar beside a child small toothbrush and a rubber duck, warm light, no people"},
+ {"id": "calendar", "seed": 608, "w": 1024, "h": 1280,
+  "prompt": "a chunky desk calendar with many pages flipping, several months shown stacked, a small clock beside it, warm clean desk surface"}
+]

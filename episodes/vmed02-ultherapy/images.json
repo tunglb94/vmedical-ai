@@ -1,0 +1,79 @@
+[
+ {
+  "id": "oldphoto",
+  "seed": 201,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "first-person POV, the viewer own hand holding a smartphone in front of a bathroom mirror, the phone screen shows a bright photo of a smiling young woman at age 25, soft morning light, no other person visible"
+ },
+ {
+  "id": "jawline",
+  "seed": 202,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a woman in her mid thirties looking at herself in a mirror, gently lifting the skin of her cheek and jawline upward with her fingertips, slightly worried expression, soft bathroom light"
+ },
+ {
+  "id": "creamjar",
+  "seed": 203,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a small luxury face cream jar standing on top of a block of skin cut in half, the thin top layer and a deep strong membrane layer far below, the cream only touches the surface, educational cutaway"
+ },
+ {
+  "id": "springretire",
+  "seed": 211,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a cute cartoon metal coil spring character wearing small round glasses, drooping and tired, holding a tiny paper that says nothing, sitting on the edge of a mattress, humorous"
+ },
+ {
+  "id": "building",
+  "seed": 212,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a cutaway of a three-storey doll house where the top floor is a thin skin surface with a cream jar at the door, the ground floor is pink tissue, and the deep basement holds a tough fibrous membrane layer, educational cross-section, labels blank"
+ },
+ {
+  "id": "magnifyburn",
+  "seed": 213,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a hand holding a magnifying glass focusing sunlight into one tiny bright hot dot on a dry leaf, visible converging light beam, close-up"
+ },
+ {
+  "id": "transducer",
+  "seed": 214,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a smooth white handheld ultrasound treatment device pressed on a cutaway block of skin, sound waves converging into three rows of tiny glowing hot dots at three different depths inside the skin, the surface layer untouched, educational diagram style"
+ },
+ {
+  "id": "ultrascreen",
+  "seed": 215,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a medical ultrasound monitor on a stand showing grey layered tissue lines on screen, a clinician gloved hand pointing at the screen, bright modern clinic"
+ },
+ {
+  "id": "factory",
+  "seed": 216,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a tiny cheerful factory inside pink tissue where little worker characters assemble shiny new coil springs on a conveyor belt, a paper order slip flying in, humorous cutaway"
+ },
+ {
+  "id": "browlift",
+  "seed": 217,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "close-up of a woman forehead and eyebrow with a small measuring ruler beside the eyebrow showing a tiny upward distance, clean beauty clinic lighting"
+ },
+ {
+  "id": "doctorultra",
+  "seed": 218,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a female doctor in a white coat holding a small ultrasound probe against a seated woman cheek, looking at a monitor beside them, bright modern clinic, friendly mood"
+ }
+]

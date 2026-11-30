@@ -1,0 +1,9 @@
+﻿[
+ {"id": "bobahand", "seed": 301, "w": 1024, "h": 1280, "prompt": "first-person POV, the viewer own hand holding a large clear cup of brown sugar bubble milk tea with tapioca pearls and a fat straw, over a desk with a laptop, warm indoor light, no face visible"},
+ {"id": "rating", "seed": 302, "w": 1024, "h": 1280, "prompt": "two framed portrait photos of young women standing side by side on a table, several anonymous hands holding up small score cards with blank faces of the cards toward the viewer, soft studio light, judging panel concept"},
+ {"id": "glue", "seed": 303, "w": 1024, "h": 1280, "prompt": "cutaway block of skin filled with neat pink coiled springs, thick amber glue droplets falling from above and welding two springs together into a hard lump, educational diorama"},
+ {"id": "stucksprings", "seed": 304, "w": 1024, "h": 1280, "prompt": "cutaway block of skin where several pink coiled springs are fused together by hardened amber glue, the surface above sunken and dull, educational diorama"},
+ {"id": "oilgland", "seed": 305, "w": 1024, "h": 1280, "prompt": "cutaway of a skin pore with an oil gland below pumping out thick shiny oil, the pore opening clogged with a plug, cute educational cross-section"},
+ {"id": "halfsugar", "seed": 306, "w": 1024, "h": 1280, "prompt": "a cup of milk tea with a blank paper label sticker on the front, standing on a counter, a small pile of sugar cubes beside it, clean bright product shot"},
+ {"id": "nosugar", "seed": 307, "w": 1024, "h": 1280, "prompt": "a cup of plain tea with no toppings next to a small jar of sugar with a tiny spoon, bright clean counter, minimal styling"}
+]

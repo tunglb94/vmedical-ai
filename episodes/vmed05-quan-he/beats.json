@@ -1,0 +1,1165 @@
+{
+ "title": "Không gần gũi ai, da bạn mất ba thứ. Mà không phải thứ bạn nghĩ | V Medical",
+ "profile": "vmed",
+ "lang": "vi",
+ "voice_ref": "assets/vmed/voice-ref/goc.mp3",
+ "voice_vn": "Ngọc Huyền",
+ "speed": 1.15,
+ "temp": 0.9,
+ "aspect": "9:16",
+ "disclaimer": true,
+ "mascot": "rose",
+ "script": "docs/scripts/vmed-quan-he-da.md",
+ "sources": "docs/scripts/vmed-quan-he-da.md",
+ "beats": [
+  {
+   "text": "Đã bao lâu rồi bạn không gần gũi ai?",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "speed": 0.9,
+   "seg": 1,
+   "ch": "Mở đầu",
+   "visual": "Hai người ngủ quay mặt vào nhau, đèn ngủ ấm. Chữ: \"BAO LÂU RỒI?\". Rose `skeptical`.",
+   "pose": "skeptical",
+   "hook": true
+  },
+  {
+   "text": "Hỏi thật đấy.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Vì da bạn đang biết.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Mà không phải theo cái cách bạn nghĩ.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Người ta hay bán cái này: hormone tình yêu làm da hồng.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 2,
+   "visual": "Tuýp kem, chai \"hormone\" trên kệ bị gạch. Rose `arms-crossed`.",
+   "pose": "arms-crossed"
+  },
+  {
+   "text": "Nghe sướng tai.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Không có nghiên cứu nào chứng minh quan hệ xong da trẻ ra.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Nhưng bỏ hẳn thì da mất ba thứ thật.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Thứ một.",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 3,
+   "visual": "Số lớn \"1\" trên nền tối. Rose `phone`.",
+   "pose": "phone"
+  },
+  {
+   "text": "Giấc ngủ.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Tối qua bạn ngủ được mấy tiếng?",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "seg": 4,
+   "ch": "Thứ nhất: giấc ngủ",
+   "visual": "Người nằm giường, mặt sáng đèn ấm, mắt nhắm. Chữ: \"TỐI QUA MẤY TIẾNG?\". Rose `peace`.",
+   "pose": "peace",
+   "minihook": true,
+   "source": "P1: Lastella M và cs., Front Public Health 2019, PMID 30886838",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Lastella M và cs., Front Public Health 2019, PMID 30886838"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Có khảo sát bảy trăm bảy mươi tám người.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Sáu mươi ba phần trăm nói gần gũi xong ngủ ngon hơn.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Năm mươi chín phần trăm vào giấc nhanh hơn.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Không đo bằng máy, người ta tự thấy.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Ngủ ngon thì liên quan gì tới da?",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 5,
+   "visual": "Khối da chụp cắt, bề mặt xỉn màu; nửa kia sáng lên. Số \"+30%\". Rose `cry` chuyển `sparkle`.",
+   "pose": "cry",
+   "source": "P2: Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Nghiên cứu sáu mươi phụ nữ.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Người ngủ kém, da lão hoá nội sinh rõ hơn.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Hàng rào da mỏng đi.",
+   "pause": 0.06
+  },
+  {
+   "text": "Người ngủ tốt hồi phục nhanh hơn ba mươi phần trăm.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Mà đêm nằm một mình, bạn lướt điện thoại.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 6,
+   "visual": "Điện thoại sáng trong phòng tối, đồng hồ khuya. Rose `phone`.",
+   "pose": "phone"
+  },
+  {
+   "text": "Càng lướt càng tỉnh.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Đó mới là chỗ da bạn mất.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Thứ hai.",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 7,
+   "ch": "Thứ hai: căng thẳng",
+   "visual": "Số lớn \"2\" trên nền tối. Rose `arms-crossed`.",
+   "pose": "arms-crossed"
+  },
+  {
+   "text": "Căng thẳng.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Người ta thử hai mươi bảy sinh viên y.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "seg": 8,
+   "visual": "Sinh viên cúi đầu trước chồng sách đêm khuya. Chữ: \"ĐÚNG KỲ THI\". Rose `cry`.",
+   "pose": "cry",
+   "minihook": true,
+   "source": "P3: Garg A và cs., Arch Dermatol 2001, PMID 11176661",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Garg A và cs., Arch Dermatol 2001, PMID 11176661"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Đúng kỳ thi, hàng rào da chậm hồi phục hẳn.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Thi xong, đi nghỉ, da hồi lại.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Căng thẳng kéo dài thì da cứ chậm sửa.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Không gần gũi, không được ôm, người ta dễ bứt rứt hơn.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 9,
+   "visual": "Bề mặt da nứt mảnh, tối màu, hơi đỏ. Rose `arms-crossed`.",
+   "pose": "arms-crossed",
+   "source": "P3: Garg A và cs., Arch Dermatol 2001, PMID 11176661",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Garg A và cs., Arch Dermatol 2001, PMID 11176661"
+    }
+   ]
+  },
+  {
+   "text": "Mà căng thẳng thì hàng rào da chịu trước.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Da mỏng đi, đỏ lên, ê ẩm.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Thứ ba.",
+   "pause": 0.06,
+   "pitch": 1.0,
+   "seg": 10,
+   "ch": "Thứ ba: chỗ hàn gắn",
+   "visual": "Số lớn \"3\" trên nền tối. Rose `magnifier`.",
+   "pose": "magnifier"
+  },
+  {
+   "text": "Chỗ hàn gắn.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Ba mươi bảy cặp đôi.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 11,
+   "visual": "Khối da với vết xước nhỏ, chấm vàng đang khép lại. Rose `magnifier`.",
+   "pose": "magnifier",
+   "minihook": true,
+   "source": "P4: Gouin JP và cs., Psychoneuroendocrinology 2010, PMID 20144509",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Gouin JP và cs., Psychoneuroendocrinology 2010, PMID 20144509"
+    }
+   ],
+   "claim": true
+  },
+  {
+   "text": "Người ta rạch một vết xước nhỏ trên tay họ.",
+   "pause": 0.06
+  },
+  {
+   "text": "Nhóm oxytocin cao nhất kín vết thương nhanh hơn hẳn.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Cùng một vết xước, mà tốc độ khác nhau.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Ngày nào họ cũng được đo lại vết thương.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Oxytocin lên khi được ôm, khi ngồi sát người mình thương.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 12,
+   "visual": "Hai bàn tay đan vào nhau trên gối, ánh đèn ấm. Rose `sparkle`.",
+   "pose": "sparkle"
+  },
+  {
+   "text": "Không cần gì hơn thế.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Nói thẳng nhé.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "seg": 13,
+   "ch": "Nói thẳng",
+   "visual": "Hai người ngồi cạnh nhau nhìn ra cửa sổ đêm. Chữ: \"KHÔNG PHẢI THẦN DƯỢC\". Rose `skeptical`.",
+   "pose": "skeptical",
+   "minihook": true
+  },
+  {
+   "text": "Không có chuyện quan hệ xong là da đẹp.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Ai nói thế là bịa.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Nhưng cơ thể bạn chạy bằng ngủ, bằng bình tĩnh, bằng được chạm.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Mà mấy thứ đó không bán ở quầy mỹ phẩm.",
+   "pause": 0.16,
+   "pitch": -1.0
+  },
+  {
+   "text": "Thiếu cả ba, da nhận đủ.",
+   "pause": 0.06,
+   "pitch": -1.0,
+   "seg": 14,
+   "visual": "Khối da xỉn màu, đường nhăn mảnh hiện lên. Rose `cry`.",
+   "pose": "cry"
+  },
+  {
+   "text": "Xỉn màu, chậm lành, nhăn sớm.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Chuyện không phải ở cái giường.",
+   "pause": 0.16,
+   "pitch": 1.0
+  },
+  {
+   "text": "Nên làm gì?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "seg": 15,
+   "ch": "Nên làm gì",
+   "visual": "Người ngủ say, nắng sớm qua rèm. Rose `peace`.",
+   "pose": "peace",
+   "minihook": true
+  },
+  {
+   "text": "Đừng ép mình vì đẹp da.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Ngủ đủ trước đã.",
+   "pause": 0.06,
+   "pitch": -1.0
+  },
+  {
+   "text": "Ôm người mình thương mười phút trước khi ngủ.",
+   "pause": 0.06,
+   "speed": 0.9
+  },
+  {
+   "text": "Không có ai thì tự xoa vai rồi ngủ sớm.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Cơ thể không phân biệt lắm đâu.",
+   "pause": 0.06
+  },
+  {
+   "text": "Phòng tối, để điện thoại xa giường, ngủ trước mười một giờ.",
+   "pause": 0.16,
+   "speed": 0.9
+  },
+  {
+   "text": "Chốt lại.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 16,
+   "visual": "Hai thẻ chốt; ba nút \"Trước 11 giờ / Sau 12 giờ / Không nhớ\". Rose `peace`.",
+   "pose": "peace",
+   "source": "P1: Lastella M và cs., Front Public Health 2019, PMID 30886838; P2: Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Lastella M và cs., Front Public Health 2019, PMID 30886838 · Oyetakin-White P và cs., Clin Exp Dermatol 2015, PMID 25266053"
+    }
+   ]
+  },
+  {
+   "text": "Da không cần bạn có người yêu.",
+   "pause": 0.06
+  },
+  {
+   "text": "Da cần bạn ngủ, bớt căng, được chạm.",
+   "pause": 0.06,
+   "pitch": 1.0
+  },
+  {
+   "text": "Đêm qua bạn ngủ mấy tiếng?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1.0
+  },
+  {
+   "text": "Gõ xuống cho Rô dơ, mình không phán xét!",
+   "pause": 0.16,
+   "sub": "Gõ xuống cho Rose, mình không phán xét!"
+  },
+  {
+   "text": "Nội dung này mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.",
+   "pause": 0.06,
+   "seg": 17,
+   "visual": "Thẻ disclaimer, thẻ kết. Rose `peace`.",
+   "pose": "peace"
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ, hẹn bạn ở tập sau.",
+   "pause": 0.16,
+   "sub": "Mình là Rose của V Medical, hẹn bạn ở tập sau."
+  }
+ ],
+ "scenes": [
+  {
+   "beat": 0,
+   "img": "couplebed",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "headline": "BAO LÂU RỒI?"
+  },
+  {
+   "beat": 2,
+   "img": "couplebed",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.5,
+     0.42,
+     1.35
+    ]
+   ]
+  },
+  {
+   "beat": 4,
+   "img": "hands",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.55,
+     0.45,
+     1.25
+    ]
+   ],
+   "strike": [
+    {
+     "text": "Hormone tình yêu làm da hồng",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "img": "hands",
+   "move": [
+    [
+     0.55,
+     0.45,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.4
+    ]
+   ],
+   "tag": {
+    "text": "Không có nghiên cứu nào chứng minh",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 7,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "tag": {
+    "text": "Nhưng bỏ hẳn thì mất ba thứ thật"
+   }
+  },
+  {
+   "beat": 8,
+   "img": "sleepwell",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "headline": "1 · GIẤC NGỦ"
+  },
+  {
+   "beat": 10,
+   "img": "sleepwell",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.5,
+     0.42,
+     1.35
+    ]
+   ],
+   "headline": "TỐI QUA MẤY TIẾNG?"
+  },
+  {
+   "beat": 12,
+   "bars": {
+    "unit": "%",
+    "title": "Tự thấy ngủ ngon hơn sau khi gần gũi",
+    "items": [
+     {
+      "label": "778 người được hỏi",
+      "value": 63,
+      "color": "#C7414B",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "beat": 13,
+   "promise": [
+    {
+     "text": "63% ngủ ngon hơn",
+     "at": 0.1,
+     "icon": "check"
+    },
+    {
+     "text": "59% vào giấc nhanh hơn",
+     "at": 1.2,
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "beat": 15,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "headline": "NGỦ KÉM THÌ SAO?"
+  },
+  {
+   "beat": 17,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.5,
+     0.4,
+     1.35
+    ]
+   ],
+   "tag": {
+    "text": "Hàng rào da mỏng đi",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 19,
+   "stat": {
+    "value": 30,
+    "unit": "%",
+    "line": "hồi phục hàng rào da tốt hơn sau 72 giờ"
+   }
+  },
+  {
+   "beat": 20,
+   "img": "night",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "tag": {
+    "text": "Đêm nằm một mình, lướt điện thoại",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 21,
+   "img": "night",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.45,
+     0.5,
+     1.35
+    ]
+   ],
+   "dim": true,
+   "headline": "CÀNG LƯỚT CÀNG TỈNH"
+  },
+  {
+   "beat": 23,
+   "img": "stressdesk",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "headline": "2 · CĂNG THẲNG"
+  },
+  {
+   "beat": 25,
+   "img": "stressdesk",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "27 sinh viên y · đúng kỳ thi"
+   }
+  },
+  {
+   "beat": 26,
+   "img": "stressdesk",
+   "move": [
+    [
+     0.5,
+     0.4,
+     1.3
+    ],
+    [
+     0.5,
+     0.38,
+     1.45
+    ]
+   ],
+   "tag": {
+    "text": "Hàng rào da hồi phục chậm",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 28,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.55,
+     1.25
+    ]
+   ],
+   "tag": {
+    "text": "Càng căng, da càng chậm sửa",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 29,
+   "img": "horizon",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "dim": true
+  },
+  {
+   "beat": 31,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.4
+    ]
+   ],
+   "tag": {
+    "text": "Mỏng đi, đỏ lên, ê ẩm",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 32,
+   "img": "heal",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "headline": "3 · HÀN GẮN"
+  },
+  {
+   "beat": 34,
+   "img": "heal",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.5,
+     0.42,
+     1.35
+    ]
+   ],
+   "tag": {
+    "text": "37 cặp đôi · vết xước thử nghiệm"
+   }
+  },
+  {
+   "beat": 36,
+   "compare": {
+    "yes": {
+     "title": "Oxytocin cao",
+     "items": [
+      "Vết xước kín nhanh hơn"
+     ]
+    },
+    "no": {
+     "title": "Oxytocin thấp",
+     "items": [
+      "Kín chậm hơn"
+     ]
+    }
+   }
+  },
+  {
+   "beat": 38,
+   "img": "heal",
+   "move": [
+    [
+     0.5,
+     0.42,
+     1.35
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Đo lại vết thương mỗi ngày"
+   }
+  },
+  {
+   "beat": 39,
+   "img": "hands",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "tag": {
+    "text": "Oxytocin lên khi được ôm"
+   }
+  },
+  {
+   "beat": 41,
+   "img": "horizon",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "headline": "KHÔNG PHẢI THẦN DƯỢC"
+  },
+  {
+   "beat": 43,
+   "img": "horizon",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.5,
+     0.4,
+     1.35
+    ]
+   ],
+   "tag": {
+    "text": "Ai nói thế là bịa",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 44,
+   "promise": [
+    {
+     "text": "Ngủ đủ",
+     "at": 0.1,
+     "icon": "clock"
+    },
+    {
+     "text": "Bớt căng",
+     "at": 0.7,
+     "icon": "circle-help"
+    },
+    {
+     "text": "Được chạm",
+     "at": 1.3,
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "beat": 45,
+   "img": "horizon",
+   "move": [
+    [
+     0.5,
+     0.4,
+     1.35
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "dim": true,
+   "tag": {
+    "text": "Ba thứ đó không bán ở quầy mỹ phẩm",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 46,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.55,
+     1.3
+    ]
+   ],
+   "headline": "THIẾU CẢ BA"
+  },
+  {
+   "beat": 47,
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.6,
+     1.45
+    ]
+   ],
+   "tag": {
+    "text": "Xỉn màu · chậm lành · nhăn sớm",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 49,
+   "img": "sleepwell",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "headline": "NÊN LÀM GÌ?"
+  },
+  {
+   "beat": 51,
+   "img": "sleepwell",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.25
+    ],
+    [
+     0.5,
+     0.42,
+     1.4
+    ]
+   ],
+   "tag": {
+    "icon": "clock",
+    "text": "Ngủ đủ trước đã"
+   }
+  },
+  {
+   "beat": 53,
+   "img": "sleepwell",
+   "move": [
+    [
+     0.5,
+     0.42,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ]
+  },
+  {
+   "beat": 55,
+   "img": "sleepwell",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.45,
+     1.35
+    ]
+   ],
+   "tag": {
+    "icon": "sun",
+    "text": "Phòng tối · máy xa giường · trước 11 giờ"
+   }
+  },
+  {
+   "beat": 56,
+   "promise": [
+    {
+     "text": "Da không cần bạn có người yêu",
+     "at": 0.1,
+     "icon": "x"
+    },
+    {
+     "text": "Da cần ngủ, bớt căng, được chạm",
+     "at": 1.1,
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "beat": 58,
+   "img": "couplebed",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ]
+  },
+  {
+   "beat": 59,
+   "img": "couplebed",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.4,
+     1.45
+    ]
+   ],
+   "headline": "ĐÊM QUA MẤY TIẾNG?"
+  },
+  {
+   "beat": 60,
+   "mascot": true
+  },
+  {
+   "beat": 61,
+   "disclaimer": true
+  },
+  {
+   "beat": 62,
+   "mascot": true
+  },
+  {
+   "beat": 29,
+   "at": 0.85,
+   "img": "horizon",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.425,
+     1.2
+    ]
+   ],
+   "dim": true
+  }
+ ],
+ "description": "Đã bao lâu rồi bạn không gần gũi ai? Da bạn đang biết đấy.\n\nKhông có nghiên cứu nào chứng minh \"quan hệ xong là da trẻ ra\" — đó là lời bán kem. Nhưng thiếu hẳn thì da mất ba thứ đo được: giấc ngủ (778 người: 63% ngủ ngon hơn sau khi gần gũi), sự bình tĩnh (27 sinh viên: căng thẳng kỳ thi làm hàng rào da hồi phục chậm hơn), và oxytocin lúc được chạm (37 cặp đôi: nhóm oxytocin cao kín vết xước nhanh hơn).\n\nCộng thêm: ngủ kém kéo dài gắn với lão hoá nội sinh và hàng rào da yếu hơn (60 phụ nữ, hồi phục chậm hơn 30%).\n\nNội dung mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.\nHình ảnh và giọng đọc tạo bằng AI (nội dung tổng hợp).\n\nNguồn chính:\n- Lastella M và cs., Front Public Health 2019 (PMID 30886838)\n- Oyetakin-White P và cs., Clin Exp Dermatol 2015 (PMID 25266053)\n- Garg A và cs., Arch Dermatol 2001 (PMID 11176661)\n- Gouin JP và cs., Psychoneuroendocrinology 2010 (PMID 20144509)",
+ "title_alt": "Thiếu gần gũi, da mất ba thứ. Ngủ là thứ mất đầu tiên",
+ "tags": [
+  "gần gũi",
+  "giấc ngủ",
+  "da liễu",
+  "lão hoá da",
+  "căng thẳng",
+  "oxytocin",
+  "hàng rào da",
+  "v medical",
+  "chăm sóc da",
+  "sức khoẻ"
+ ],
+ "playlist": "V Medical giải thích da liễu"
+}

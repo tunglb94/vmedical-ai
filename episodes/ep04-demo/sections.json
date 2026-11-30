@@ -1,0 +1,156 @@
+[
+ {
+  "ch": 1,
+  "chTitle": "Intro",
+  "tag": "MAP: bán đảo Triều Tiên kẹp giữa Trung Quốc, Nhật, Nga",
+  "paras": [
+   "Korea. A small peninsula stuck between China, Japan and Russia. Basically the middle seat on a very long flight. [chuckle]",
+   "It got invaded more times than I can count, and somehow it ended up giving the world Samsung phones, K-pop and Squid Game."
+  ],
+  "id": 0,
+  "sents": [
+   {
+    "t": "Korea.",
+    "end": false
+   },
+   {
+    "t": "A small peninsula stuck between China, Japan and Russia.",
+    "end": false
+   },
+   {
+    "t": "Basically the middle seat on a very long flight. [chuckle]",
+    "end": true
+   },
+   {
+    "t": "It got invaded more times than I can count, and somehow it ended up giving the world Samsung phones, K-pop and Squid Game.",
+    "end": true
+   }
+  ],
+  "b0": 0,
+  "b1": 3
+ },
+ {
+  "ch": 1,
+  "chTitle": "Intro",
+  "tag": "DESK",
+  "paras": [
+   "So how did we get here? Well. It all starts with a bear. [laugh]"
+  ],
+  "id": 1,
+  "sents": [
+   {
+    "t": "So how did we get here?",
+    "end": false
+   },
+   {
+    "t": "Well.",
+    "end": false
+   },
+   {
+    "t": "It all starts with a bear. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 4,
+  "b1": 6
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic",
+  "tag": "SCENE: hang đá, gấu và hổ quỳ trước thần Hwanung",
+  "paras": [
+   "Legend says a bear and a tiger walked up to a god and said: we want to be human.",
+   "The god said, sure. Stay in this cave, out of the sunlight, for a hundred days, and eat nothing but garlic and mugwort.",
+   "The tiger couldn't take it and ran out."
+  ],
+  "id": 2,
+  "sents": [
+   {
+    "t": "Legend says a bear and a tiger walked up to a god and said: we want to be human.",
+    "end": true
+   },
+   {
+    "t": "The god said, sure.",
+    "end": false
+   },
+   {
+    "t": "Stay in this cave, out of the sunlight, for a hundred days, and eat nothing but garlic and mugwort.",
+    "end": true
+   },
+   {
+    "t": "The tiger couldn't take it and ran out.",
+    "end": true
+   }
+  ],
+  "b0": 7,
+  "b1": 10
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic",
+  "tag": "DESK",
+  "paras": [
+   "Rage quit. [laugh] Honestly, same."
+  ],
+  "id": 3,
+  "sents": [
+   {
+    "t": "Rage quit. [laugh]",
+    "end": false
+   },
+   {
+    "t": "Honestly, same.",
+    "end": true
+   }
+  ],
+  "b0": 11,
+  "b1": 12
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic",
+  "tag": "SCENE: gấu hoá thành cô gái, cưới thần, sinh Dangun",
+  "paras": [
+   "The bear stuck with it, and after twenty-one days she turned into a woman. Probably smelling very strongly of garlic. [chuckle]",
+   "She married the god, and their son Dangun founded the first Korean kingdom, in twenty-three thirty-three BC, according to the legend."
+  ],
+  "id": 4,
+  "sents": [
+   {
+    "t": "The bear stuck with it, and after twenty-one days she turned into a woman.",
+    "end": false
+   },
+   {
+    "t": "Probably smelling very strongly of garlic. [chuckle]",
+    "end": true
+   },
+   {
+    "t": "She married the god, and their son Dangun founded the first Korean kingdom, in twenty-three thirty-three BC, according to the legend.",
+    "end": true
+   }
+  ],
+  "b0": 13,
+  "b1": 15
+ },
+ {
+  "ch": 2,
+  "chTitle": "A bear, a tiger and a lot of garlic",
+  "tag": "DESK",
+  "paras": [
+   "So a whole country started with someone surviving on garlic. And that explains the kimchi. [laugh]"
+  ],
+  "id": 5,
+  "sents": [
+   {
+    "t": "So a whole country started with someone surviving on garlic.",
+    "end": false
+   },
+   {
+    "t": "And that explains the kimchi. [laugh]",
+    "end": true
+   }
+  ],
+  "b0": 16,
+  "b1": 17
+ }
+]

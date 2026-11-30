@@ -1,0 +1,131 @@
+c|gwanggaeto|Goguryeo king Gwanggaeto in iron scale armor with a tall feathered helmet|raising a sword triumphantly
+c|sillaking|ancient Silla king wearing a tall gold crown shaped like tree branches with green jade|pointing proudly
+c|hwarang|handsome teenage Silla hwarang warrior with a flower in his hair, pastel robe, sword at his belt|posing like a pop idol with a peace sign
+c|eulji|Goguryeo general Eulji Mundeok in armor with a calm mysterious smile|holding up a small poem scroll and smirking
+c|tangemperor|Chinese Tang dynasty emperor in yellow dragon robe and black hat|holding his eye in pain, angry
+c|gogunoble|Goguryeo nobleman in dark red robe with feather hat|pulling a map angrily
+c|seondeok|Silla Queen Seondeok in elegant gold and red robe with a gold crown|holding a painting of flowers and smiling cleverly
+c|munmu|Silla King Munmu in royal robe and gold crown|riding a small friendly blue sea dragon
+c|kimyusin|Silla general Kim Yu-sin in armor, young, serious|facepalming with regret
+c|arabtrader|9th century Arab merchant with turban and beard|pointing into the distance amazed
+c|wanggeon|Goryeo founder Wang Geon in royal robe and black royal hat, kind smile|waving gently
+c|civil|Goryeo civil official in blue robe holding a candle, mischievous|laughing with a candle in hand
+c|general|Goryeo general in armor with a long black beard|angry red face with a burnt smoking beard
+c|yiseonggye|Korean general Yi Seong-gye in armor holding a bow|pointing backwards decisively
+c|goryeoking|Goryeo king in red royal robe and crown, tired face|sighing with a forced smile
+c|mongolprincess|Mongol princess in fur hat and colorful robe|crossing her arms proudly
+c|yibangwon|Joseon prince Yi Bang-won in red robe with a sword|drawing his sword threateningly
+c|seonbi|Joseon scholar in white robe and a tall black horsehair gat hat|holding up three different hats
+c|sejong|King Sejong in red royal robe with a gold dragon emblem and black royal hat, kind face|holding up a scroll proudly
+c|yangban|grumpy Joseon nobleman in blue robe and black gat hat|crossing his arms and frowning
+c|jangyeongsil|Joseon inventor Jang Yeong-sil in simple robe with tools|holding up a small brass instrument excitedly
+c|historian|Joseon royal historian with a brush and paper, serious|writing quickly with a sneaky smile
+c|taejong|Joseon King Taejong in red royal robe|sitting on the ground after falling, embarrassed
+c|potter|Joseon potter in simple clothes with clay on his hands|holding a white porcelain bowl
+c|injo|Joseon King Injo in red royal robe, sad|kneeling and bowing his head to the ground
+c|hongtaiji|Manchu emperor Hong Taiji in Qing robes and fur hat|sitting on a high throne smugly
+c|yeongjo|old stern Joseon King Yeongjo with grey beard in red robe|pointing sternly
+c|jeongjo|young Joseon King Jeongjo in red royal robe|looking at a fortress plan
+c|hamel|17th century Dutch sailor with wide hat, beard and ragged coat|waving desperately for help
+c|daewongun|stern old Korean regent Daewongun in robe and gat hat|holding up a hand saying stop
+c|queenmin|Joseon Queen Min in formal royal hanbok with hairpiece, serious and smart|holding a fan thoughtfully
+c|gojong|Korean Emperor Gojong in yellow imperial robe and crown with a small beard|happily holding a coffee cup
+c|donghak|Korean peasant with headband holding a bamboo spear and flag|shouting and raising the flag
+c|ahn|Korean independence fighter in 1909 dark coat and hat, determined|standing firm with a fist on his chest
+c|protester|young Korean woman in white hanbok, 1919|raising a small flag and shouting
+c|sohn|Korean marathon runner in 1936 white running clothes|standing on a podium with head down, holding a small potted tree
+c|officerus|young American army officer from 1945 in khaki uniform|pointing at a map
+c|nksoldier|1950 North Korean soldier in brown uniform with a rifle|charging forward
+c|sksoldier|1950 South Korean soldier in green uniform and helmet|holding the line with a rifle
+c|cnsoldier|1950 Chinese soldier in quilted padded uniform and fur hat|running forward with a bugle
+c|ussoldier|1950 American soldier in winter parka and helmet|shivering in the cold
+c|nkleader|North Korean leader in a grey Mao-style suit, chubby, smiling|proudly holding a golf club
+c|skpresident|old South Korean president from 1950 in a dark suit with white hair|giving a speech
+c|parkgeneral|1960s South Korean general in khaki uniform and dark sunglasses|pointing at a factory plan
+c|shopkeeper|1938 Korean shopkeeper in simple clothes with an apron|selling a dried fish proudly
+c|chung|1970s Korean businessman in suit, confident grin|holding up a banknote
+c|banker|1970s British banker in a pinstripe suit and bowler hat|surprised and impressed
+c|chairman|1990s Korean company chairman in a dark suit, stern|pointing at a bonfire angrily
+c|grandma|kind Korean grandmother in hanbok|handing over a gold ring proudly
+c|fan|Korean soccer fan in a red T-shirt with red devil horns|cheering wildly with arms up
+c|lawmaker|Korean lawmaker in a suit and tie|climbing over a fence
+c|dancer|generic cartoon man in a blue tuxedo and dark sunglasses|doing a horse-riding dance
+c|idol|generic K-pop idol singer with colorful hair and stage outfit|singing into a microphone
+c|gamer|2000s Korean pro gamer with a headset|cheering with both fists up
+c|citizen|young modern Korean person in casual clothes holding an ID card|celebrating happily
+c|astronaut|Korean female astronaut in a white space suit|holding a small kimchi container
+s|refugees|a crowd of 1950 Korean refugees with bundles and children, cold, chibi
+s|gwangju|a crowd of 1980 Korean citizens holding hands and walking peacefully, chibi
+s|goldline|a line of 1998 Korean people of all ages holding gold rings and medals, chibi
+s|candles|a night crowd of Korean people holding candles, chibi
+s|sleeper|a chibi person sleeping in a bed with an electric fan nearby
+p|stele|one huge tall stone monument covered in carved characters
+p|sevensword|one strange iron sword with seven branches
+p|silladrown|one tall Silla gold crown shaped like tree branches and antlers with gold leaves and green comma-shaped jade
+p|observatory|one bottle-shaped stone observatory tower made of stone blocks
+p|bone|one cartoon white bone
+p|peony|one framed painting of red peony flowers
+p|celadon|one jade-green celadon vase with crane patterns
+p|candle|one lit candle
+p|woodblocks|one tall stack of carved wooden printing blocks
+p|soju|one green soju bottle
+p|jikji|one old bound book with a plain brown cover
+p|raingauge|one bronze rain gauge cylinder on a stone base
+p|waterclock|one big wooden water clock with brass jars and little figures
+p|ricechest|one large wooden rice chest
+p|fortress|one stone fortress gate with a curved tiled roof
+p|antistele|one tall stone stele by a road
+p|coffee|one cup of coffee
+p|bulb|one old light bulb glowing
+p|map38|one paper map with a straight red line drawn across a peninsula
+p|table|one long negotiation table with two microphones
+p|cargoship|one 1950 cargo ship crowded with tiny people on deck
+p|poplar|one tall poplar tree
+p|bomber|one big grey four-engine bomber plane
+p|balloon|one white balloon carrying a bag of trash
+p|crane|one red-crowned crane bird
+p|driedfish|one bundle of dried fish
+p|banknote|one old banknote with a picture of a spiked turtle ship, no text
+p|steelmill|one steel mill with glowing furnace and chimneys
+p|pony|one small yellow 1970s hatchback car
+p|goldrings|one pile of gold rings and gold medals
+p|doves|a few white doves flying
+p|cauldron|one big Olympic flame cauldron on a pedestal
+p|shark|one cute yellow cartoon baby shark dancing
+p|skincare|a row of skincare bottles and jars
+p|kimchifridge|one small modern refrigerator with a kimchi pot sticker, no text
+p|fan|one electric fan with a timer knob
+p|idcard|one plain ID card with a cartoon face photo, no text
+p|crib|one empty baby crib
+p|kimchi|one bowl of red kimchi
+p|garlic|a bundle of garlic bulbs and green mugwort leaves
+p|phone|one modern smartphone with a blank screen
+p|mic|one stage microphone with sparkles
+p|seat|one airplane middle seat squeezed between two seats
+p|golfclub|one golf club and ball
+p|calendar|one wall calendar with blank pages, no text
+p|bonfire|one big bonfire burning a pile of phones
+b|tomb|inside an ancient tomb chamber with colorful wall paintings of hunters and dancers, empty
+b|joseonpalace|courtyard of a Korean royal palace with a tiled roof hall and stone path, empty
+b|river|wide river with an island in the middle under grey rain clouds, empty
+b|sea|open blue sea with small rocky islets, empty
+b|gyeongju|old Korean town with grassy round burial mounds and tiled roofs, empty
+b|classroom|1930s classroom with wooden desks and a blackboard, empty
+b|station|1909 train station platform with an old steam train, empty
+b|seoul|modern Seoul skyline with Namsan Tower and mountains, daytime, empty
+b|ruins|war-damaged city with broken buildings and rubble, grey sky, empty
+b|port|snowy harbor with cranes and grey sea, empty
+b|dmz|green wetland with barbed wire fences and watchtowers, empty
+b|factory|inside a steel factory with glowing molten metal, empty
+b|street80|1980s Korean city street with signs without letters, empty
+b|stadium|Olympic stadium at night with fireworks, empty
+b|plaza|wide city plaza at night with a big statue, empty
+b|assembly|a domed parliament building at night behind a fence, empty
+b|pcbang|internet cafe with rows of computers and a big screen, empty
+b|kitchen|modern Korean apartment kitchen, empty
+b|space|inside a space station with Earth through the window, empty
+b|bedroom|small bedroom with a closed window at night, empty
+b|jeju|green grassland with a big volcano mountain in the background, empty
+b|island|green island across a narrow strait seen from a beach, empty
+b|market|old Korean market street with wooden stalls, empty
+b|western|19th century river with green hills and a village, empty

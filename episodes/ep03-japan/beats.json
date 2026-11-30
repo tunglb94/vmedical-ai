@@ -1,0 +1,3055 @@
+{
+ "title": "The Entire History of Japan",
+ "profile": "history",
+ "voice": "kokoro:am_onyx",
+ "speed": 0.82,
+ "sources": "episodes/ep03-japan/facts.md",
+ "script": "episodes/ep03-japan/script.md",
+ "beats": [
+  {
+   "text": "Japan.",
+   "pause": 0.12,
+   "ch": "Intro"
+  },
+  {
+   "text": "A chain of islands with almost no oil, a volcano in every other postcard, and an earthquake schedule more reliable than most trains.",
+   "pause": 0.4
+  },
+  {
+   "text": "They survived two Mongol invasions, locked the front door for two hundred years, got hit by two atomic bombs, and still came back as one of the richest countries on Earth.",
+   "pause": 0.4
+  },
+  {
+   "text": "And today we're going to look at the whole thing.",
+   "pause": 0.12
+  },
+  {
+   "text": "Every era, from the first clay pots to the bullet train.",
+   "pause": 0.4
+  },
+  {
+   "text": "I'll try to keep it short and easy to follow.",
+   "pause": 0.4
+  },
+  {
+   "text": "Actually it's not short.",
+   "pause": 0.12
+  },
+  {
+   "text": "It's really long.",
+   "pause": 0.12
+  },
+  {
+   "text": "Go get a snack, maybe two.",
+   "pause": 0.4
+  },
+  {
+   "text": "I put this together from a bunch of sources, the official histories and also some of the juicier legends, and I'll tell you which is which as we go.",
+   "pause": 0.12
+  },
+  {
+   "text": "If I get something wrong, leave a comment and I'll fix it next time.",
+   "pause": 0.12
+  },
+  {
+   "text": "And this is for fun, not for your exam.",
+   "pause": 0.12
+  },
+  {
+   "text": "Please don't cite a cartoon guy at a desk in your history paper.",
+   "pause": 0.4
+  },
+  {
+   "text": "OK.",
+   "pause": 0.12
+  },
+  {
+   "text": "Let's go.",
+   "pause": 0.4
+  },
+  {
+   "text": "Once upon a time, when most humans on the planet were still living in caves and chasing anything that moved, there were already people in Japan.",
+   "pause": 0.12,
+   "ch": "Ten thousand years of chilling, then rice"
+  },
+  {
+   "text": "Historians call them the Jomon.",
+   "pause": 0.4
+  },
+  {
+   "text": "The name means \"cord-marked,\" because they decorated their pots by pressing rope into the wet clay.",
+   "pause": 0.12
+  },
+  {
+   "text": "And they were making pottery about sixteen and a half thousand years ago.",
+   "pause": 0.12
+  },
+  {
+   "text": "That puts them in the club of the oldest pottery makers in the world.",
+   "pause": 0.12
+  },
+  {
+   "text": "Not the oldest, China has them beat by a few thousand years, but still.",
+   "pause": 0.12
+  },
+  {
+   "text": "Japan was doing ceramics before most of humanity had figured out bowls.",
+   "pause": 0.4
+  },
+  {
+   "text": "They also made these little clay figures called dogu, with huge goggle eyes.",
+   "pause": 0.12
+  },
+  {
+   "text": "Some people online are convinced they're aliens in space suits.",
+   "pause": 0.12
+  },
+  {
+   "text": "They're not.",
+   "pause": 0.12
+  },
+  {
+   "text": "Probably.",
+   "pause": 0.12
+  },
+  {
+   "text": "Nobody actually knows what they were for, so if you want to believe in the aliens, I can't technically stop you.",
+   "pause": 0.4
+  },
+  {
+   "text": "And then for roughly ten thousand years, nothing much happened.",
+   "pause": 0.12
+  },
+  {
+   "text": "Fish in the morning, nuts in the afternoon, clay figure in the evening.",
+   "pause": 0.12
+  },
+  {
+   "text": "No kings, no empires, no wars worth writing down.",
+   "pause": 0.12
+  },
+  {
+   "text": "Honestly it sounds kind of nice.",
+   "pause": 0.4
+  },
+  {
+   "text": "So we're going to time skip.",
+   "pause": 0.12
+  },
+  {
+   "text": "Straight to about 300 BC.",
+   "pause": 0.4
+  },
+  {
+   "text": "Around then, people from the Korean peninsula brought wet rice farming over to Kyushu.",
+   "pause": 0.12
+  },
+  {
+   "text": "Some scientists now think it happened a few hundred years earlier, but either way, rice shows up, along with bronze and iron.",
+   "pause": 0.12
+  },
+  {
+   "text": "Historians call this new era the Yayoi period.",
+   "pause": 0.4
+  },
+  {
+   "text": "I know.",
+   "pause": 0.12
+  },
+  {
+   "text": "Rice.",
+   "pause": 0.12
+  },
+  {
+   "text": "Very exciting.",
+   "pause": 0.12
+  },
+  {
+   "text": "But rice can be stored.",
+   "pause": 0.12
+  },
+  {
+   "text": "Stored rice means some families have more of it than others.",
+   "pause": 0.12
+  },
+  {
+   "text": "And families with more rice need fences, then guards, then a guy in charge of the guards, then a guy in charge of that guy.",
+   "pause": 0.4
+  },
+  {
+   "text": "Congratulations.",
+   "pause": 0.12
+  },
+  {
+   "text": "You've invented politics.",
+   "pause": 0.4
+  },
+  {
+   "text": "By the 200s AD, Japan was something like a hundred little countries, all fighting each other.",
+   "pause": 0.12
+  },
+  {
+   "text": "And funny enough, we mostly know this from the Chinese, because the Japanese hadn't started writing down their own history yet.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Chinese called Japan \"Wa.\" It wasn't exactly a compliment, but let's not get into that.",
+   "pause": 0.4
+  },
+  {
+   "text": "The Chinese records talk about a queen called Himiko.",
+   "pause": 0.12
+  },
+  {
+   "text": "She ruled a place called Yamatai, and she was a kind of shaman queen.",
+   "pause": 0.12
+  },
+  {
+   "text": "She never married, she had a thousand women serving her, and exactly one man was allowed in to bring her meals and pass on messages.",
+   "pause": 0.4
+  },
+  {
+   "text": "One man.",
+   "pause": 0.12
+  },
+  {
+   "text": "Imagine being that guy.",
+   "pause": 0.12
+  },
+  {
+   "text": "The most exclusive job in the whole country, and it's a food delivery job.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 239, Himiko sent ambassadors to China and got a fancy title back, plus gifts like bronze mirrors.",
+   "pause": 0.12
+  },
+  {
+   "text": "Very good PR move.",
+   "pause": 0.4
+  },
+  {
+   "text": "Now, where was Yamatai?",
+   "pause": 0.12
+  },
+  {
+   "text": "Nobody knows for sure.",
+   "pause": 0.12
+  },
+  {
+   "text": "Some say Kyushu, some say near Nara, and Japanese historians have been fighting about this for about three hundred years.",
+   "pause": 0.12
+  },
+  {
+   "text": "Please don't start that fight in my comments.",
+   "pause": 0.12
+  },
+  {
+   "text": "Or do, actually, it's good for the algorithm.",
+   "pause": 0.4
+  },
+  {
+   "text": "When Himiko died, they tried putting a man on the throne.",
+   "pause": 0.12
+  },
+  {
+   "text": "It went so badly that a civil war broke out, and in the end they gave the job to a thirteen-year-old girl named Iyo, and things calmed down.",
+   "pause": 0.12
+  },
+  {
+   "text": "I'm just reporting what the record says.",
+   "pause": 0.4
+  },
+  {
+   "text": "After that, the strongest clan in the area around Nara was the Yamato.",
+   "pause": 0.12,
+   "ch": "The sun goddess and copying China"
+  },
+  {
+   "text": "And we know they were serious, because they started building tombs shaped like giant keyholes.",
+   "pause": 0.4
+  },
+  {
+   "text": "These are called kofun, and the biggest one is about 486 meters long.",
+   "pause": 0.12
+  },
+  {
+   "text": "From the ground it just looks like a forested hill with a moat.",
+   "pause": 0.12
+  },
+  {
+   "text": "From the sky it looks like a forest that's trying to unlock something.",
+   "pause": 0.12
+  },
+  {
+   "text": "Some of these tombs are so big that they're on the list with the Egyptian pyramids for the largest tombs in the world by area.",
+   "pause": 0.4
+  },
+  {
+   "text": "But the move that really mattered was this one.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Yamato rulers announced that their family came from Amaterasu, the Sun Goddess.",
+   "pause": 0.12
+  },
+  {
+   "text": "Not \"the gods like us.\" Actually descended from the Sun.",
+   "pause": 0.4
+  },
+  {
+   "text": "The official version says the first emperor, Jimmu, was a descendant of the Sun Goddess, five generations down, and founded the country in 660 BC.",
+   "pause": 0.12
+  },
+  {
+   "text": "That part is legend, not history.",
+   "pause": 0.12
+  },
+  {
+   "text": "Nobody can check it, and the dates don't really work.",
+   "pause": 0.4
+  },
+  {
+   "text": "But the family itself is real, and it's still here.",
+   "pause": 0.12
+  },
+  {
+   "text": "The current emperor, Naruhito, is number 126 on the official list.",
+   "pause": 0.12
+  },
+  {
+   "text": "That makes it the oldest hereditary monarchy still running anywhere on the planet.",
+   "pause": 0.4
+  },
+  {
+   "text": "Over the next fifteen hundred years, you'll see generals take over, warlords take over, Americans take over.",
+   "pause": 0.12
+  },
+  {
+   "text": "Every single one of them kept the emperor around.",
+   "pause": 0.12
+  },
+  {
+   "text": "Capitals moved, shoguns came and went, the family just stayed in the building.",
+   "pause": 0.4
+  },
+  {
+   "text": "Around 538, Buddhism arrived from the Korean kingdom of Baekje.",
+   "pause": 0.12
+  },
+  {
+   "text": "A king sent over a statue of the Buddha and some scriptures as a diplomatic gift.",
+   "pause": 0.4
+  },
+  {
+   "text": "And the Japanese court immediately split into two teams.",
+   "pause": 0.12
+  },
+  {
+   "text": "Team Soga said: this looks great, let's adopt it.",
+   "pause": 0.12
+  },
+  {
+   "text": "Team Mononobe said: absolutely not, our own gods will get angry.",
+   "pause": 0.4
+  },
+  {
+   "text": "When an epidemic hit, Team Mononobe said: see, the gods are angry, and threw the Buddha statue into a canal.",
+   "pause": 0.12
+  },
+  {
+   "text": "According to the old chronicle, right after that, the palace caught fire.",
+   "pause": 0.12
+  },
+  {
+   "text": "Awkward.",
+   "pause": 0.4
+  },
+  {
+   "text": "This argument went on for about fifty years, and in 587 they settled it the traditional way.",
+   "pause": 0.12
+  },
+  {
+   "text": "A battle.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Soga won, and Buddhism stayed.",
+   "pause": 0.4
+  },
+  {
+   "text": "The face of this new Buddhist Japan was Prince Shotoku.",
+   "pause": 0.12
+  },
+  {
+   "text": "He was a regent who basically ran the government for his aunt, the empress.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 604 he wrote a constitution with seventeen articles, and article one is \"harmony is to be valued.\" Very Japanese already.",
+   "pause": 0.4
+  },
+  {
+   "text": "He also sent a letter to the Chinese emperor of the Sui dynasty that opened like this: \"From the Son of Heaven in the land where the sun rises, to the Son of Heaven in the land where the sun sets.\"",
+   "pause": 0.4
+  },
+  {
+   "text": "For context, the Chinese emperor believed there was exactly one Son of Heaven on Earth, and it was him.",
+   "pause": 0.12
+  },
+  {
+   "text": "Also, being called \"the land where the sun sets\" is not a great look.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Chinese records say he was not happy.",
+   "pause": 0.12
+  },
+  {
+   "text": "It's like replying to your CEO and signing the email as co-CEO.",
+   "pause": 0.4
+  },
+  {
+   "text": "Now, the Soga family had won the Buddhism war, and they got a bit too comfortable.",
+   "pause": 0.12
+  },
+  {
+   "text": "By the 640s they were acting like the real rulers.",
+   "pause": 0.12
+  },
+  {
+   "text": "So in 645, a prince named Naka no Oe and his friend Nakatomi no Kamatari set up an ambush, and they killed the head of the Soga clan, Soga no Iruka, right in the palace, during a ceremony, in front of the empress.",
+   "pause": 0.4
+  },
+  {
+   "text": "Not a subtle message.",
+   "pause": 0.4
+  },
+  {
+   "text": "The friend, Kamatari, was later given a new family name: Fujiwara.",
+   "pause": 0.12
+  },
+  {
+   "text": "Remember that name.",
+   "pause": 0.12
+  },
+  {
+   "text": "That family is going to run Japan for centuries without ever sitting on the throne.",
+   "pause": 0.4
+  },
+  {
+   "text": "After the coup came the Taika reforms.",
+   "pause": 0.12
+  },
+  {
+   "text": "Japan copied China's government system almost line for line.",
+   "pause": 0.12
+  },
+  {
+   "text": "All land belonged to the emperor, people got fields assigned to them, there were tax registers, provinces, a bureaucracy.",
+   "pause": 0.12
+  },
+  {
+   "text": "Basically Japan looked at China's homework and copied it, but changed a few words so the teacher wouldn't notice.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 710 the capital moved to Nara, Japan's first permanent capital, laid out in a grid like the Chinese capital Chang'an.",
+   "pause": 0.4,
+   "ch": "Nara and Heian: Buddhas, ghosts and the first novel"
+  },
+  {
+   "text": "And then, from seven thirty-five to seven thirty-seven, smallpox hit.",
+   "pause": 0.12
+  },
+  {
+   "text": "Historians estimate it killed somewhere between a quarter and a third of the population.",
+   "pause": 0.12
+  },
+  {
+   "text": "It even killed all four Fujiwara brothers who were running the government at the time.",
+   "pause": 0.12
+  },
+  {
+   "text": "So for a while, the whole family business was down to the next generation.",
+   "pause": 0.4
+  },
+  {
+   "text": "Emperor Shomu responded the way a very devout ruler would: he ordered the biggest bronze Buddha anyone had ever made.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Great Buddha of Todai-ji was finished in 752, about fifteen meters tall.",
+   "pause": 0.12
+  },
+  {
+   "text": "By some accounts it used up most of the copper Japan could produce at the time.",
+   "pause": 0.4
+  },
+  {
+   "text": "So now the Buddhist temples in Nara were rich, powerful and close to the throne.",
+   "pause": 0.12
+  },
+  {
+   "text": "Maybe a bit too close.",
+   "pause": 0.4
+  },
+  {
+   "text": "Enter Dokyo, a monk who became the favorite of Empress Shotoku.",
+   "pause": 0.12
+  },
+  {
+   "text": "By 769 he had a big title, a lot of power, and a plan.",
+   "pause": 0.12
+  },
+  {
+   "text": "An oracle from the god Hachiman supposedly announced that Dokyo should become emperor.",
+   "pause": 0.4
+  },
+  {
+   "text": "A monk.",
+   "pause": 0.12
+  },
+  {
+   "text": "With no royal blood.",
+   "pause": 0.12
+  },
+  {
+   "text": "Becoming emperor.",
+   "pause": 0.4
+  },
+  {
+   "text": "So the court sent an official named Wake no Kiyomaro to double check with the god.",
+   "pause": 0.12
+  },
+  {
+   "text": "And he came back with a very different answer: the throne belongs to the imperial family, and anyone who isn't from it should be swept away.",
+   "pause": 0.4
+  },
+  {
+   "text": "Dokyo was furious and had Kiyomaro exiled.",
+   "pause": 0.12
+  },
+  {
+   "text": "But when the empress died the next year, Dokyo lost his protection and got sent away himself.",
+   "pause": 0.12
+  },
+  {
+   "text": "And after that, Japan didn't have another reigning empress for more than eight hundred years.",
+   "pause": 0.12
+  },
+  {
+   "text": "A lot of historians think the Dokyo scandal is part of the reason.",
+   "pause": 0.12
+  },
+  {
+   "text": "Very fair to the empress, clearly.",
+   "pause": 0.4
+  },
+  {
+   "text": "The next emperor, Kammu, had seen enough of the Nara monks.",
+   "pause": 0.12
+  },
+  {
+   "text": "He moved the capital away in 784, and then again in 794, to a new city called Heian-kyo.",
+   "pause": 0.12
+  },
+  {
+   "text": "The \"capital of peace and tranquility.\" Today we call it Kyoto, and it stayed the imperial capital for over a thousand years.",
+   "pause": 0.4
+  },
+  {
+   "text": "From here we get four hundred years called the Heian period.",
+   "pause": 0.12
+  },
+  {
+   "text": "And this might be the most aesthetic period in human history.",
+   "pause": 0.12
+  },
+  {
+   "text": "I'm only exaggerating a little.",
+   "pause": 0.4
+  },
+  {
+   "text": "At the court in Kyoto, noblewomen wore up to twelve layers of robes, and the colors had to match the season.",
+   "pause": 0.12
+  },
+  {
+   "text": "You flirted by writing poems.",
+   "pause": 0.12
+  },
+  {
+   "text": "You judged people by their handwriting and the paper they picked.",
+   "pause": 0.12
+  },
+  {
+   "text": "If someone sent you a love poem on the wrong color of paper, that was it, they were done.",
+   "pause": 0.12
+  },
+  {
+   "text": "Imagine getting dumped over your font choice.",
+   "pause": 0.4
+  },
+  {
+   "text": "Also, both men and women at court blackened their teeth and shaved their eyebrows and painted new ones higher up on the forehead.",
+   "pause": 0.12
+  },
+  {
+   "text": "That was the beauty standard.",
+   "pause": 0.12
+  },
+  {
+   "text": "Every era has its trends.",
+   "pause": 0.12
+  },
+  {
+   "text": "Ours will look weird too, trust me.",
+   "pause": 0.4
+  },
+  {
+   "text": "Out of this world came Murasaki Shikibu, a lady at court who wrote The Tale of Genji around the year 1000.",
+   "pause": 0.12
+  },
+  {
+   "text": "It's often called the world's first novel.",
+   "pause": 0.12
+  },
+  {
+   "text": "Fifty-four chapters about a very handsome prince and his very complicated love life.",
+   "pause": 0.12
+  },
+  {
+   "text": "A thousand years ago, a woman in Kyoto was writing about a pretty prince with commitment issues.",
+   "pause": 0.4
+  },
+  {
+   "text": "And there was drama at court too.",
+   "pause": 0.12
+  },
+  {
+   "text": "Another famous writer, Sei Shonagon, wrote The Pillow Book, which is partly a book of lists, with titles like \"Hateful Things\" and \"Things That Make the Heart Beat Faster.\" Basically a blog, a thousand years early.",
+   "pause": 0.4
+  },
+  {
+   "text": "Murasaki didn't like her.",
+   "pause": 0.12
+  },
+  {
+   "text": "In her own diary she wrote that Sei Shonagon was, quote, \"dreadfully conceited.\" A thousand-year-old diss, and it's still in print.",
+   "pause": 0.4
+  },
+  {
+   "text": "Meanwhile, the people actually running things were the Fujiwara, that family from the palace assassination.",
+   "pause": 0.12
+  },
+  {
+   "text": "Their strategy was simple: marry your daughters to emperors, wait for a grandson to be born, put the grandson on the throne as a kid, and rule as his regent.",
+   "pause": 0.12
+  },
+  {
+   "text": "Repeat forever.",
+   "pause": 0.4
+  },
+  {
+   "text": "The champion of this strategy was Fujiwara no Michinaga.",
+   "pause": 0.12
+  },
+  {
+   "text": "He married four of his daughters into the imperial family.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1018, at a party, he wrote a poem saying that the whole world was his, like the full moon with nothing missing.",
+   "pause": 0.12
+  },
+  {
+   "text": "Very humble guy.",
+   "pause": 0.4
+  },
+  {
+   "text": "Now, if you got in the way of the Fujiwara, bad things happened.",
+   "pause": 0.12
+  },
+  {
+   "text": "A scholar named Sugawara no Michizane got too popular with the emperor, so in 901 the Fujiwara got him exiled to the far end of Kyushu.",
+   "pause": 0.12
+  },
+  {
+   "text": "He died there two years later.",
+   "pause": 0.4
+  },
+  {
+   "text": "And then things started going wrong in the capital.",
+   "pause": 0.12
+  },
+  {
+   "text": "Plague, drought, people from the Fujiwara side dying.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 930 lightning hit the palace and killed several officials.",
+   "pause": 0.12
+  },
+  {
+   "text": "Everyone decided this was Michizane's angry ghost.",
+   "pause": 0.4
+  },
+  {
+   "text": "So the court did the only reasonable thing.",
+   "pause": 0.12
+  },
+  {
+   "text": "They gave him back his old job, after he was dead, and then they made him a god.",
+   "pause": 0.12
+  },
+  {
+   "text": "Today Michizane is worshipped as Tenjin, the god of learning, and every year Japanese students line up at his shrines to pray they pass their exams.",
+   "pause": 0.4
+  },
+  {
+   "text": "So that's the career path.",
+   "pause": 0.12
+  },
+  {
+   "text": "Get fired, haunt your old office, become the god of exams.",
+   "pause": 0.4
+  },
+  {
+   "text": "But while Kyoto was busy with poems and moon parties, the countryside was getting messy.",
+   "pause": 0.12
+  },
+  {
+   "text": "Big landowners stopped paying taxes, the central government lost control, and those landowners started hiring men with bows and swords to protect their rice.",
+   "pause": 0.4
+  },
+  {
+   "text": "These guys trained from childhood, served their lord, and didn't care much about the poets in the capital.",
+   "pause": 0.4
+  },
+  {
+   "text": "They were called samurai, and they're about to run the country for nearly seven hundred years.",
+   "pause": 0.4
+  },
+  {
+   "text": "By the 1100s, two samurai families had more muscle than the whole court: the Taira, with red flags, and the Minamoto, with white flags.",
+   "pause": 0.12,
+   "ch": "Samurai, shoguns and the Mongols"
+  },
+  {
+   "text": "People often say that's why red and white show up so much in Japanese contests today.",
+   "pause": 0.12
+  },
+  {
+   "text": "On New Year's Eve there's a huge TV singing show where the red team plays against the white team.",
+   "pause": 0.4
+  },
+  {
+   "text": "First, the Taira won.",
+   "pause": 0.12
+  },
+  {
+   "text": "Their leader, Taira no Kiyomori, beat the Minamoto, and then he did the Fujiwara trick: he married his daughter to the emperor, and in 1180 his baby grandson Antoku became emperor at about one year old.",
+   "pause": 0.12
+  },
+  {
+   "text": "One.",
+   "pause": 0.12
+  },
+  {
+   "text": "The kid couldn't walk yet and he was running the country, on paper.",
+   "pause": 0.4
+  },
+  {
+   "text": "Kiyomori did make one mistake though.",
+   "pause": 0.12
+  },
+  {
+   "text": "When he beat the Minamoto, he spared some of the sons.",
+   "pause": 0.12
+  },
+  {
+   "text": "One of them was Minamoto no Yoritomo, and another was his half-brother Yoshitsune.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1180 Yoritomo raised an army in the east, and the Genpei War began.",
+   "pause": 0.12
+  },
+  {
+   "text": "Kiyomori died the next year from a fever.",
+   "pause": 0.12
+  },
+  {
+   "text": "The legend says it was so hot that water poured on him boiled off.",
+   "pause": 0.12
+  },
+  {
+   "text": "That's probably not literally true, but it tells you how people felt about him.",
+   "pause": 0.4
+  },
+  {
+   "text": "The star of this war was Yoshitsune, the little brother.",
+   "pause": 0.12
+  },
+  {
+   "text": "He was a brilliant, slightly crazy general.",
+   "pause": 0.12
+  },
+  {
+   "text": "In one famous battle, the story says he led his horsemen down a cliff so steep everyone assumed it was impossible, right on top of the Taira camp.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1185, the final battle came at sea, at Dan-no-ura.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Taira lost.",
+   "pause": 0.12
+  },
+  {
+   "text": "And as the battle turned, the grandmother of the little emperor Antoku, who was six by then, took him in her arms and jumped into the sea with him.",
+   "pause": 0.4
+  },
+  {
+   "text": "That's the end of the Taira.",
+   "pause": 0.12
+  },
+  {
+   "text": "It's a sad story, and it became the subject of one of Japan's most famous epics, The Tale of the Heike, which begins with a line about how the proud never last.",
+   "pause": 0.4
+  },
+  {
+   "text": "So Yoshitsune won the war for his big brother.",
+   "pause": 0.12
+  },
+  {
+   "text": "And what did big brother do?",
+   "pause": 0.12
+  },
+  {
+   "text": "He got jealous and paranoid and hunted him down.",
+   "pause": 0.4
+  },
+  {
+   "text": "Yoshitsune ran north, and in 1189 he was cornered.",
+   "pause": 0.12
+  },
+  {
+   "text": "Legend says his loyal warrior monk Benkei stood at the bridge blocking the enemy and took so many arrows that he died standing up, still on his feet, while Yoshitsune killed himself inside.",
+   "pause": 0.12
+  },
+  {
+   "text": "That's a legend.",
+   "pause": 0.12
+  },
+  {
+   "text": "But Japanese people still use \"Benkei\" as a word for someone very strong.",
+   "pause": 0.12
+  },
+  {
+   "text": "And the weak spot on your shin?",
+   "pause": 0.12
+  },
+  {
+   "text": "It's called \"Benkei's crying spot,\" because even Benkei would cry if you kicked him there.",
+   "pause": 0.4
+  },
+  {
+   "text": "In eleven ninety-two, Yoritomo got the title shogun.",
+   "pause": 0.12
+  },
+  {
+   "text": "It means something like \"great general who subdues the barbarians.\" In practice it meant: I run the army, the taxes and the courts, and the emperor gets to keep doing ceremonies.",
+   "pause": 0.4
+  },
+  {
+   "text": "He set up his government in Kamakura, far away from Kyoto.",
+   "pause": 0.12
+  },
+  {
+   "text": "And for the first time, Japan had two centers of power: the emperor in Kyoto with the prestige, and the shogun in Kamakura with the swords.",
+   "pause": 0.12
+  },
+  {
+   "text": "This setup lasted, in one form or another, until 1868.",
+   "pause": 0.4
+  },
+  {
+   "text": "Yoritomo himself died in 1199, and according to the official record it was after falling off his horse.",
+   "pause": 0.12
+  },
+  {
+   "text": "Some people think there was more to it.",
+   "pause": 0.12
+  },
+  {
+   "text": "After what he did to his little brother, I don't think anyone would blame karma.",
+   "pause": 0.4
+  },
+  {
+   "text": "After Yoritomo, his sons didn't last long.",
+   "pause": 0.12
+  },
+  {
+   "text": "His wife's family, the Hojo, took control as \"regents\" to the shogun.",
+   "pause": 0.4
+  },
+  {
+   "text": "So let's count.",
+   "pause": 0.12
+  },
+  {
+   "text": "The emperor was a figurehead for the shogun.",
+   "pause": 0.12
+  },
+  {
+   "text": "The shogun was a figurehead for the Hojo regents.",
+   "pause": 0.12
+  },
+  {
+   "text": "And some of the time, there was a retired emperor in Kyoto pulling his own strings too.",
+   "pause": 0.12
+  },
+  {
+   "text": "A puppet of a puppet, with a side puppet.",
+   "pause": 0.12
+  },
+  {
+   "text": "If you're confused, good, so were they.",
+   "pause": 0.4
+  },
+  {
+   "text": "Then the Mongols showed up.",
+   "pause": 0.12
+  },
+  {
+   "text": "Kublai Khan already had most of China and he'd made Korea a vassal, and in 1268 he sent Japan a letter.",
+   "pause": 0.12
+  },
+  {
+   "text": "It was polite in the way that a guy holding a baseball bat is polite.",
+   "pause": 0.12
+  },
+  {
+   "text": "It said, more or less: let's be friends, and it would be a shame if anyone had to use force.",
+   "pause": 0.4
+  },
+  {
+   "text": "Japan didn't answer.",
+   "pause": 0.12
+  },
+  {
+   "text": "Just left him on read.",
+   "pause": 0.4
+  },
+  {
+   "text": "He sent more envoys.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1275 the Hojo had them executed.",
+   "pause": 0.12
+  },
+  {
+   "text": "That's one way to reply to an email.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1274 Kublai sent around 900 ships with tens of thousands of soldiers.",
+   "pause": 0.12
+  },
+  {
+   "text": "The samurai showed up ready for a classic battle, where a warrior rides out, shouts his name and his family history, and waits for a worthy opponent.",
+   "pause": 0.4
+  },
+  {
+   "text": "The Mongols did not wait.",
+   "pause": 0.12
+  },
+  {
+   "text": "They used group tactics, poisoned arrows and exploding bombs.",
+   "pause": 0.12
+  },
+  {
+   "text": "It went very badly for the samurai on day one.",
+   "pause": 0.12
+  },
+  {
+   "text": "Then the invaders went back to their ships for the night, and, according to the traditional story, a storm wrecked the fleet.",
+   "pause": 0.12
+  },
+  {
+   "text": "Some historians think the weather story got exaggerated later, but the Mongols definitely went home.",
+   "pause": 0.4
+  },
+  {
+   "text": "The Japanese knew they'd come back, so they built a stone wall along the beach at Hakata.",
+   "pause": 0.12
+  },
+  {
+   "text": "Bits of it are still there.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1281 Kublai came back with a much bigger force.",
+   "pause": 0.12
+  },
+  {
+   "text": "The old records say about four thousand four hundred ships and one hundred forty thousand men.",
+   "pause": 0.12
+  },
+  {
+   "text": "That number is probably inflated, but either way it was one of the biggest naval invasions in history before modern times.",
+   "pause": 0.12
+  },
+  {
+   "text": "This time the wall worked.",
+   "pause": 0.12
+  },
+  {
+   "text": "The invaders couldn't get a good foothold, they spent weeks stuck on their ships, and then another typhoon hit.",
+   "pause": 0.12
+  },
+  {
+   "text": "Fleet gone.",
+   "pause": 0.12
+  },
+  {
+   "text": "Again.",
+   "pause": 0.4
+  },
+  {
+   "text": "Two invasions, two storms.",
+   "pause": 0.12
+  },
+  {
+   "text": "Kublai Khan got the exact same game over screen twice.",
+   "pause": 0.4
+  },
+  {
+   "text": "The Japanese called it kamikaze, the divine wind, and from then on a lot of people believed the gods personally protected Japan.",
+   "pause": 0.12
+  },
+  {
+   "text": "Keep that word in your head.",
+   "pause": 0.12
+  },
+  {
+   "text": "It comes back much later, and not in a good way.",
+   "pause": 0.4
+  },
+  {
+   "text": "There was one problem with winning, though.",
+   "pause": 0.12
+  },
+  {
+   "text": "Normally after a war, you reward your warriors with the land you took from the enemy.",
+   "pause": 0.12
+  },
+  {
+   "text": "But there was no enemy land.",
+   "pause": 0.12
+  },
+  {
+   "text": "The enemy sank.",
+   "pause": 0.12
+  },
+  {
+   "text": "So thousands of samurai who'd spent years defending the coast got almost nothing.",
+   "pause": 0.4
+  },
+  {
+   "text": "The government won the war and still went broke, and the samurai never forgave them.",
+   "pause": 0.12
+  },
+  {
+   "text": "Fifty years later, the Kamakura shogunate fell.",
+   "pause": 0.4
+  },
+  {
+   "text": "Seeing the shogunate in trouble, Emperor Go-Daigo thought: this is my chance.",
+   "pause": 0.12,
+   "ch": "Gold pavilions and the warring states"
+  },
+  {
+   "text": "Emperors had been ceremonial for over a hundred years, and he wanted the real job back.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1333, with help from some unhappy samurai, he pulled it off.",
+   "pause": 0.12
+  },
+  {
+   "text": "Kamakura fell, the Hojo regents killed themselves, and the emperor was in charge again.",
+   "pause": 0.4
+  },
+  {
+   "text": "For about three years.",
+   "pause": 0.4
+  },
+  {
+   "text": "Go-Daigo's top general, Ashikaga Takauji, realized that the samurai didn't actually want to be ruled by court nobles.",
+   "pause": 0.12
+  },
+  {
+   "text": "So in 1336 he switched sides, took Kyoto, and put a different member of the imperial family on the throne.",
+   "pause": 0.4
+  },
+  {
+   "text": "Go-Daigo escaped south to the mountains of Yoshino with the sacred regalia, and said: no, I'm still the real emperor.",
+   "pause": 0.4
+  },
+  {
+   "text": "So now Japan had two emperors at the same time.",
+   "pause": 0.12
+  },
+  {
+   "text": "A Northern Court in Kyoto and a Southern Court in Yoshino, each saying the other one was fake.",
+   "pause": 0.12
+  },
+  {
+   "text": "This went on for almost sixty years, until 1392.",
+   "pause": 0.12
+  },
+  {
+   "text": "It's like two people both claiming to be the real owner of the same Netflix account, and neither of them will log out.",
+   "pause": 0.4
+  },
+  {
+   "text": "The Ashikaga family became the new shoguns, and the most successful of them was Ashikaga Yoshimitsu.",
+   "pause": 0.12
+  },
+  {
+   "text": "He's the one who ended the two-court mess, and he built himself a retirement villa covered in gold leaf.",
+   "pause": 0.12
+  },
+  {
+   "text": "Today it's the Golden Pavilion, one of the most famous buildings in Japan.",
+   "pause": 0.4
+  },
+  {
+   "text": "Small detail: the one you see today isn't the original.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1950 a young monk burned it down, and it was rebuilt in 1955.",
+   "pause": 0.12
+  },
+  {
+   "text": "So technically it's younger than a lot of people's grandparents.",
+   "pause": 0.4
+  },
+  {
+   "text": "But the Ashikaga never controlled the provinces the way Kamakura had.",
+   "pause": 0.12
+  },
+  {
+   "text": "Local lords got more and more powerful.",
+   "pause": 0.12
+  },
+  {
+   "text": "And in 1467 a fight over who'd be the next shogun, mixed with feuds between two big families, exploded into the Onin War.",
+   "pause": 0.4
+  },
+  {
+   "text": "The fighting happened right inside Kyoto.",
+   "pause": 0.12
+  },
+  {
+   "text": "For ten years.",
+   "pause": 0.12
+  },
+  {
+   "text": "Different neighborhoods of the same city were held by different armies.",
+   "pause": 0.12
+  },
+  {
+   "text": "By the end most of the capital was burned, and nobody even really won.",
+   "pause": 0.4
+  },
+  {
+   "text": "And the shogun during all this, Ashikaga Yoshimasa, was mostly into tea ceremonies, painting and gardens.",
+   "pause": 0.12
+  },
+  {
+   "text": "Later he built his own retirement villa, now called the Silver Pavilion.",
+   "pause": 0.12
+  },
+  {
+   "text": "It was never covered in silver.",
+   "pause": 0.12
+  },
+  {
+   "text": "Not even a little.",
+   "pause": 0.4
+  },
+  {
+   "text": "So: the grandfather built a gold pavilion that's actually gold.",
+   "pause": 0.12
+  },
+  {
+   "text": "The grandson let his capital burn for ten years, and afterwards built a silver pavilion with zero silver.",
+   "pause": 0.12
+  },
+  {
+   "text": "But I'll give him this.",
+   "pause": 0.12
+  },
+  {
+   "text": "A lot of what we now call Japanese taste, the tea ceremony, the simple rooms, the rock gardens, grew up around his court.",
+   "pause": 0.12
+  },
+  {
+   "text": "He couldn't run a country, but the man knew how to decorate.",
+   "pause": 0.4
+  },
+  {
+   "text": "After the Onin War, the shogun was still there, but nobody listened to him.",
+   "pause": 0.12
+  },
+  {
+   "text": "Japan entered the Sengoku period, the Age of Warring States.",
+   "pause": 0.12
+  },
+  {
+   "text": "More than a hundred years where every region had its own warlord, called a daimyo, with his own army, his own castle and his own plans to take over everything.",
+   "pause": 0.4
+  },
+  {
+   "text": "Alliances lasted about as long as a gym membership in February.",
+   "pause": 0.12
+  },
+  {
+   "text": "Your father-in-law could attack you.",
+   "pause": 0.12
+  },
+  {
+   "text": "Your general could take your castle.",
+   "pause": 0.12
+  },
+  {
+   "text": "Betraying your boss was basically a career path.",
+   "pause": 0.12
+  },
+  {
+   "text": "There's even a Japanese term for it: gekokujo, \"the low overthrowing the high.\"",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1543, a Chinese ship carrying a few Portuguese traders washed up on a small island called Tanegashima.",
+   "pause": 0.12
+  },
+  {
+   "text": "The local lord saw their guns, bought two of them, and told his blacksmiths: figure out how this works.",
+   "pause": 0.4
+  },
+  {
+   "text": "They did.",
+   "pause": 0.12
+  },
+  {
+   "text": "Within a few decades Japan was making guns in huge numbers.",
+   "pause": 0.12
+  },
+  {
+   "text": "For a while in the late 1500s, Japan may have had more guns than most European countries.",
+   "pause": 0.12
+  },
+  {
+   "text": "That's going to matter in a minute.",
+   "pause": 0.4
+  },
+  {
+   "text": "In fifteen forty-nine, the Jesuit missionary Francis Xavier arrived too.",
+   "pause": 0.12
+  },
+  {
+   "text": "He actually liked the Japanese a lot.",
+   "pause": 0.12
+  },
+  {
+   "text": "He wrote that they were the best people he'd found so far.",
+   "pause": 0.12
+  },
+  {
+   "text": "And Christianity spread fast, especially in Kyushu, partly because some lords figured out that converting was good for trade with the Portuguese ships.",
+   "pause": 0.12
+  },
+  {
+   "text": "By around 1600 there were roughly three hundred thousand Christians in Japan.",
+   "pause": 0.4
+  },
+  {
+   "text": "Faith and business, together at last.",
+   "pause": 0.12
+  },
+  {
+   "text": "That's going to matter later too.",
+   "pause": 0.4
+  },
+  {
+   "text": "To give you an idea of what this era looked like, let's talk about two warlords who became legends: Takeda Shingen and Uesugi Kenshin.",
+   "pause": 0.4
+  },
+  {
+   "text": "They were rivals in the mountains of central Japan, and they fought five times at the same place, Kawanakajima, over eleven years.",
+   "pause": 0.12
+  },
+  {
+   "text": "And none of the battles really decided anything.",
+   "pause": 0.12
+  },
+  {
+   "text": "Five rounds, no knockout.",
+   "pause": 0.4
+  },
+  {
+   "text": "There's a lovely legend about them too.",
+   "pause": 0.12
+  },
+  {
+   "text": "At one point, other lords cut off Takeda's salt supply, and his inland territory had no sea.",
+   "pause": 0.12
+  },
+  {
+   "text": "And Kenshin, his enemy, sent him salt.",
+   "pause": 0.12
+  },
+  {
+   "text": "He said he fought with swords, not with salt.",
+   "pause": 0.12
+  },
+  {
+   "text": "Historians aren't sure it really happened, but the Japanese still have a saying, \"sending salt to your enemy,\" meaning helping a rival when they're down.",
+   "pause": 0.4
+  },
+  {
+   "text": "Which is very honorable, and also means they got to keep fighting each other.",
+   "pause": 0.12
+  },
+  {
+   "text": "Win-win.",
+   "pause": 0.4
+  },
+  {
+   "text": "Now let's meet the man who broke the stalemate.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1560, a powerful lord named Imagawa Yoshimoto marched toward Kyoto with about twenty-five thousand men.",
+   "pause": 0.12
+  },
+  {
+   "text": "In his way was a small, young lord with about two or three thousand.",
+   "pause": 0.4
+  },
+  {
+   "text": "The Imagawa army stopped to rest in a narrow valley called Okehazama.",
+   "pause": 0.12
+  },
+  {
+   "text": "They were celebrating some early wins.",
+   "pause": 0.12
+  },
+  {
+   "text": "It started pouring rain.",
+   "pause": 0.12
+  },
+  {
+   "text": "And out of the rain came that small army, straight into the camp.",
+   "pause": 0.12
+  },
+  {
+   "text": "Yoshimoto was killed before he really understood what was happening.",
+   "pause": 0.4
+  },
+  {
+   "text": "The young lord's name was Oda Nobunaga.",
+   "pause": 0.4
+  },
+  {
+   "text": "There's a famous saying about the three men who reunited Japan.",
+   "pause": 0.12,
+   "ch": "Nobunaga and Hideyoshi"
+  },
+  {
+   "text": "Nobunaga pounded the rice, Hideyoshi kneaded the dough, and Ieyasu sat down and ate the cake.",
+   "pause": 0.12
+  },
+  {
+   "text": "So let's start with the one who pounded the rice.",
+   "pause": 0.4
+  },
+  {
+   "text": "As a teenager, Nobunaga was called \"the great fool of Owari.\" He dressed weird, hung out with rough kids, and ate on the street.",
+   "pause": 0.12
+  },
+  {
+   "text": "The story goes that at his own father's funeral, he walked up to the altar and threw a handful of incense at it.",
+   "pause": 0.12
+  },
+  {
+   "text": "Everyone thought he'd ruin the family.",
+   "pause": 0.4
+  },
+  {
+   "text": "Then he won Okehazama.",
+   "pause": 0.12
+  },
+  {
+   "text": "Fool, apparently, was a cover.",
+   "pause": 0.4
+  },
+  {
+   "text": "After that, Nobunaga started gobbling up central Japan.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1568 he marched into Kyoto and installed a new shogun as his puppet.",
+   "pause": 0.12
+  },
+  {
+   "text": "A few years later he got tired of the puppet and kicked him out.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Ashikaga shogunate quietly ended right there.",
+   "pause": 0.4
+  },
+  {
+   "text": "He was also terrifying.",
+   "pause": 0.12
+  },
+  {
+   "text": "The big Buddhist temples back then had their own armies of warrior monks, and some of them sided with his enemies.",
+   "pause": 0.12
+  },
+  {
+   "text": "So in 1571 Nobunaga surrounded the huge temple complex on Mount Hiei, outside Kyoto, and burned it down.",
+   "pause": 0.12
+  },
+  {
+   "text": "By most accounts, thousands of people were killed, monks and ordinary people too.",
+   "pause": 0.4
+  },
+  {
+   "text": "The man was brilliant, modern, open to new ideas.",
+   "pause": 0.12
+  },
+  {
+   "text": "He was also absolutely not a nice person.",
+   "pause": 0.12
+  },
+  {
+   "text": "Both of those are true.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1575 he faced the Takeda cavalry, which was the scariest cavalry in Japan.",
+   "pause": 0.12
+  },
+  {
+   "text": "At Nagashino, the famous story says he put three thousand gunmen behind wooden fences and had them fire in rotating volleys.",
+   "pause": 0.12
+  },
+  {
+   "text": "Historians argue about the exact numbers and the volley system, but the result is clear.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Takeda horsemen were cut down.",
+   "pause": 0.12
+  },
+  {
+   "text": "Old-style samurai charges met modern guns, and the guns won.",
+   "pause": 0.4
+  },
+  {
+   "text": "He built a spectacular castle at Azuchi, seven stories, painted in gold and red.",
+   "pause": 0.12
+  },
+  {
+   "text": "He loved European stuff: he wore a Western-style cape, he enjoyed talking to the Jesuits, and he reportedly loved a good globe.",
+   "pause": 0.12
+  },
+  {
+   "text": "If there had been sneakers in 1580, he would have had a collection.",
+   "pause": 0.4
+  },
+  {
+   "text": "There's another saying about the three of them, and it involves a little bird, a cuckoo, that won't sing.",
+   "pause": 0.12
+  },
+  {
+   "text": "Nobunaga says: if it won't sing, kill it.",
+   "pause": 0.12
+  },
+  {
+   "text": "Hideyoshi says: I'll make it sing.",
+   "pause": 0.12
+  },
+  {
+   "text": "Ieyasu says: I'll wait until it sings.",
+   "pause": 0.4
+  },
+  {
+   "text": "That tells you everything about their personalities.",
+   "pause": 0.12
+  },
+  {
+   "text": "Now let's see how kill-the-bird worked out.",
+   "pause": 0.4
+  },
+  {
+   "text": "By 1582, Nobunaga controlled about a third of Japan and was on track to take the rest.",
+   "pause": 0.12
+  },
+  {
+   "text": "He stopped for the night at a temple in Kyoto called Honno-ji, with only a small group of guards.",
+   "pause": 0.4
+  },
+  {
+   "text": "And one of his top generals, Akechi Mitsuhide, marched his army to Kyoto.",
+   "pause": 0.12
+  },
+  {
+   "text": "According to the story, he told his men, \"The enemy is at Honno-ji.\" The enemy was his boss.",
+   "pause": 0.4
+  },
+  {
+   "text": "Surrounded and with the temple burning, Nobunaga took his own life.",
+   "pause": 0.12
+  },
+  {
+   "text": "Nobody found his body.",
+   "pause": 0.12
+  },
+  {
+   "text": "We still don't really know why Mitsuhide did it.",
+   "pause": 0.12
+  },
+  {
+   "text": "Personal grudge, ambition, a plot, people have been arguing for four hundred years.",
+   "pause": 0.4
+  },
+  {
+   "text": "Classic Sengoku.",
+   "pause": 0.12
+  },
+  {
+   "text": "The biggest threat was always the guy right behind you.",
+   "pause": 0.4
+  },
+  {
+   "text": "Number two, Toyotomi Hideyoshi.",
+   "pause": 0.4
+  },
+  {
+   "text": "This man was born a peasant, the son of a foot soldier.",
+   "pause": 0.12
+  },
+  {
+   "text": "He was small, kind of funny-looking, and Nobunaga's nickname for him was literally \"monkey.\" There's a legend that he started out as Nobunaga's sandal bearer, and on cold mornings he'd keep his lord's sandals warm inside his shirt.",
+   "pause": 0.12
+  },
+  {
+   "text": "Nobunaga noticed, and the monkey started climbing.",
+   "pause": 0.4
+  },
+  {
+   "text": "When Nobunaga died, Hideyoshi was far to the west, fighting another lord.",
+   "pause": 0.12
+  },
+  {
+   "text": "He made peace on the spot, turned his whole army around, and raced back toward Kyoto so fast that it's still famous.",
+   "pause": 0.12
+  },
+  {
+   "text": "Less than two weeks after Honno-ji, he beat Mitsuhide at the Battle of Yamazaki.",
+   "pause": 0.12
+  },
+  {
+   "text": "Mitsuhide was killed while running away.",
+   "pause": 0.4
+  },
+  {
+   "text": "In Japanese, there's an expression for someone who holds power for a very short time: \"a three-day reign.\" That's Mitsuhide.",
+   "pause": 0.12
+  },
+  {
+   "text": "He wasn't even the boss for two weeks.",
+   "pause": 0.4
+  },
+  {
+   "text": "Hideyoshi then finished what Nobunaga started.",
+   "pause": 0.12
+  },
+  {
+   "text": "By 1590 he had brought all of Japan under his control.",
+   "pause": 0.4
+  },
+  {
+   "text": "That's like a random intern becoming CEO, and then buying out every other company in the industry.",
+   "pause": 0.4
+  },
+  {
+   "text": "But there was one title he couldn't get.",
+   "pause": 0.12
+  },
+  {
+   "text": "A shogun was supposed to come from the Minamoto bloodline, and Hideyoshi was a peasant, so he took the title of kampaku, imperial regent, instead.",
+   "pause": 0.12
+  },
+  {
+   "text": "Same power, different badge.",
+   "pause": 0.12
+  },
+  {
+   "text": "He also built Osaka Castle, which was the biggest castle in the country.",
+   "pause": 0.4
+  },
+  {
+   "text": "And Hideyoshi loved showing off.",
+   "pause": 0.12
+  },
+  {
+   "text": "He had a tea room made entirely of gold.",
+   "pause": 0.12
+  },
+  {
+   "text": "Gold walls, gold ceiling, gold tea bowls, and it was portable, so he could take it with him and show it to people.",
+   "pause": 0.4
+  },
+  {
+   "text": "This is funny because his own tea master, Sen no Rikyu, was the guy who made the tea ceremony all about simplicity and quiet and rough little clay cups.",
+   "pause": 0.12
+  },
+  {
+   "text": "Hideyoshi took the most minimalist art form in Japan and made it bling.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1591, for reasons that are still debated, Hideyoshi ordered Rikyu to commit suicide.",
+   "pause": 0.12
+  },
+  {
+   "text": "And he did.",
+   "pause": 0.12
+  },
+  {
+   "text": "So, if you ever have a boss with a gold tea room, maybe don't argue with him about style.",
+   "pause": 0.4
+  },
+  {
+   "text": "Once he was on top, Hideyoshi made sure nobody else could copy his career.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1588 he ordered all the farmers in Japan to hand over their swords, spears and guns.",
+   "pause": 0.12
+  },
+  {
+   "text": "The official reason was very holy: the metal would be melted down for nails and bolts in a giant Buddha statue he was building.",
+   "pause": 0.4
+  },
+  {
+   "text": "Totally a religious project.",
+   "pause": 0.12
+  },
+  {
+   "text": "Definitely nothing to do with the fact that he knew exactly how a peasant with a sword could end up running Japan.",
+   "pause": 0.4
+  },
+  {
+   "text": "A few years later he also basically froze the social classes.",
+   "pause": 0.12
+  },
+  {
+   "text": "Samurai stayed samurai, farmers stayed farmers.",
+   "pause": 0.12
+  },
+  {
+   "text": "The guy who climbed the ladder pulled it up behind him.",
+   "pause": 0.4
+  },
+  {
+   "text": "And then he got way too ambitious.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1592 he sent about one hundred fifty-eight thousand soldiers into Korea.",
+   "pause": 0.12
+  },
+  {
+   "text": "The plan: Korea first, then China, then, why not, maybe India.",
+   "pause": 0.4
+  },
+  {
+   "text": "At first the army moved fast and took Seoul within weeks.",
+   "pause": 0.12
+  },
+  {
+   "text": "But at sea, the Korean admiral Yi Sun-sin kept destroying Japanese supply fleets with his armored \"turtle ships.\" China's Ming dynasty sent huge armies to help Korea.",
+   "pause": 0.12
+  },
+  {
+   "text": "The war dragged on, there was a second invasion in 1597, and a lot of Korean civilians suffered terribly.",
+   "pause": 0.4
+  },
+  {
+   "text": "When Hideyoshi died in 1598, Japan pulled out.",
+   "pause": 0.12
+  },
+  {
+   "text": "Seven years, an enormous number of deaths, and nothing to show for it.",
+   "pause": 0.4
+  },
+  {
+   "text": "Before he died, Hideyoshi set up a council of five top lords to protect his son, who was five years old.",
+   "pause": 0.12
+  },
+  {
+   "text": "He made them all swear to be loyal.",
+   "pause": 0.4
+  },
+  {
+   "text": "Spoiler: that went great.",
+   "pause": 0.4
+  },
+  {
+   "text": "Number three.",
+   "pause": 0.12,
+   "ch": "Ieyasu and the Edo period"
+  },
+  {
+   "text": "Tokugawa Ieyasu, the guy who waits for the bird to sing.",
+   "pause": 0.4
+  },
+  {
+   "text": "Ieyasu had a rough start.",
+   "pause": 0.12
+  },
+  {
+   "text": "As a kid he spent years as a hostage with other clans.",
+   "pause": 0.12
+  },
+  {
+   "text": "He was an ally of Nobunaga, then a rival and later an ally of Hideyoshi.",
+   "pause": 0.12
+  },
+  {
+   "text": "He lost battles, he swallowed his pride, he moved his whole domain to the east when Hideyoshi told him to, to a swampy fishing village called Edo.",
+   "pause": 0.12
+  },
+  {
+   "text": "And he waited.",
+   "pause": 0.4
+  },
+  {
+   "text": "Two years after Hideyoshi died, Japan split into two sides: the Eastern Army under Ieyasu, and the Western Army, which claimed to be protecting Hideyoshi's son.",
+   "pause": 0.4
+  },
+  {
+   "text": "They met at Sekigahara, in October 1600.",
+   "pause": 0.12
+  },
+  {
+   "text": "Something like a hundred and fifty thousand men or more, in the fog.",
+   "pause": 0.4
+  },
+  {
+   "text": "And in the middle of the battle, one Western general, Kobayakawa Hideaki, was just sitting on a hill with his troops, not moving.",
+   "pause": 0.12
+  },
+  {
+   "text": "He'd been secretly talking to Ieyasu.",
+   "pause": 0.12
+  },
+  {
+   "text": "There's a story that Ieyasu got impatient and had his guns fire toward the hill to make him decide.",
+   "pause": 0.12
+  },
+  {
+   "text": "True or not, Kobayakawa finally charged, right into his own side.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Western Army collapsed.",
+   "pause": 0.4
+  },
+  {
+   "text": "Imagine being on the Western team and watching your own reinforcements coming down the hill, and then realizing they're coming for you.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1603 Ieyasu became shogun.",
+   "pause": 0.12
+  },
+  {
+   "text": "Edo, that swampy fishing village, became the capital of the samurai government.",
+   "pause": 0.12
+  },
+  {
+   "text": "Today we call it Tokyo.",
+   "pause": 0.4
+  },
+  {
+   "text": "Then he did something smart.",
+   "pause": 0.12
+  },
+  {
+   "text": "After just two years, he handed the title to his son, so everyone could see that this was a family business now and not a one-man show.",
+   "pause": 0.12
+  },
+  {
+   "text": "But he kept running things from behind, of course.",
+   "pause": 0.4
+  },
+  {
+   "text": "There was still one loose end: Hideyoshi's son, Hideyori, all grown up and living in Osaka Castle.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1614 Ieyasu picked a fight, supposedly over the wording on a temple bell that Hideyori had paid for.",
+   "pause": 0.12
+  },
+  {
+   "text": "He claimed it insulted him.",
+   "pause": 0.12
+  },
+  {
+   "text": "I'm serious.",
+   "pause": 0.12
+  },
+  {
+   "text": "They went to war over a bell.",
+   "pause": 0.4
+  },
+  {
+   "text": "After two sieges, Osaka Castle fell in 1615, and Hideyori died.",
+   "pause": 0.12
+  },
+  {
+   "text": "That was the end of the Toyotomi family.",
+   "pause": 0.4
+  },
+  {
+   "text": "Ieyasu died the next year, in 1616.",
+   "pause": 0.12
+  },
+  {
+   "text": "And there's a legend that he died after eating too much fried sea bream, tempura style.",
+   "pause": 0.12
+  },
+  {
+   "text": "Historians think it was more likely an illness, maybe stomach cancer.",
+   "pause": 0.12
+  },
+  {
+   "text": "But I really like the version where the most patient man in Japanese history got taken out by fried fish.",
+   "pause": 0.4
+  },
+  {
+   "text": "Quick question for the comments: Nobunaga, Hideyoshi or Ieyasu?",
+   "pause": 0.12
+  },
+  {
+   "text": "Who's your guy?",
+   "pause": 0.12
+  },
+  {
+   "text": "I'm team Hideyoshi.",
+   "pause": 0.12
+  },
+  {
+   "text": "I just respect a sandal carrier who made it to the top, gold tea room and all.",
+   "pause": 0.4
+  },
+  {
+   "text": "So now the Tokugawa family ran Japan, and their plan for the next two and a half centuries was very simple.",
+   "pause": 0.4
+  },
+  {
+   "text": "Nothing is allowed to change.",
+   "pause": 0.12
+  },
+  {
+   "text": "Ever.",
+   "pause": 0.4
+  },
+  {
+   "text": "To keep the daimyo, the regional lords, under control, the shogun made them live in Edo every other year.",
+   "pause": 0.12
+  },
+  {
+   "text": "And their wives and kids had to stay in Edo full time.",
+   "pause": 0.4
+  },
+  {
+   "text": "Officially it was an honor.",
+   "pause": 0.12
+  },
+  {
+   "text": "In practice your family was a hostage, and you spent a huge part of your income walking your entire entourage back and forth across the country, sometimes thousands of people in a parade.",
+   "pause": 0.12
+  },
+  {
+   "text": "The lords were too busy and too broke to rebel.",
+   "pause": 0.4
+  },
+  {
+   "text": "It's like a company that makes you commute in person every second year, keeps your kids at the office, and makes you pay for the bus.",
+   "pause": 0.4
+  },
+  {
+   "text": "Remember all those Christians?",
+   "pause": 0.12
+  },
+  {
+   "text": "The shoguns started seeing them as dangerous, loyal to a foreign religion and foreign ships.",
+   "pause": 0.12
+  },
+  {
+   "text": "Christianity was banned, and missionaries were expelled or killed.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1637, in Shimabara in Kyushu, peasants who were crushed by taxes and many of them Christian rose up.",
+   "pause": 0.12
+  },
+  {
+   "text": "Their leader was a teenager, about sixteen, named Amakusa Shiro.",
+   "pause": 0.12
+  },
+  {
+   "text": "They held out in an old castle for months.",
+   "pause": 0.12
+  },
+  {
+   "text": "When it fell, tens of thousands of people were killed.",
+   "pause": 0.4
+  },
+  {
+   "text": "After that, the shogunate went all the way.",
+   "pause": 0.12
+  },
+  {
+   "text": "Suspected Christians were made to step on a picture of Jesus or Mary to prove they weren't believers.",
+   "pause": 0.12
+  },
+  {
+   "text": "Some Christians kept their faith in secret anyway, for over two hundred years, praying to statues of Mary disguised as Buddhist figures.",
+   "pause": 0.4
+  },
+  {
+   "text": "And then the doors closed.",
+   "pause": 0.12
+  },
+  {
+   "text": "From around 1639, Japanese people weren't allowed to leave the country, and if you left and came back, you could be executed.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Portuguese were kicked out.",
+   "pause": 0.12
+  },
+  {
+   "text": "The only Europeans still allowed to trade were the Dutch, because they promised to only do business and not preach.",
+   "pause": 0.4
+  },
+  {
+   "text": "And the Dutch had to stay on Dejima, a tiny artificial island in Nagasaki harbor, smaller than two football fields.",
+   "pause": 0.12
+  },
+  {
+   "text": "That was Japan's whole window to the West.",
+   "pause": 0.12
+  },
+  {
+   "text": "One small island.",
+   "pause": 0.12
+  },
+  {
+   "text": "For about two hundred years.",
+   "pause": 0.4
+  },
+  {
+   "text": "To be fair, Japan still traded with China, Korea and the Ryukyu Islands.",
+   "pause": 0.12
+  },
+  {
+   "text": "But as far as Europe was concerned, Japan had switched to \"Do Not Disturb.\"",
+   "pause": 0.4
+  },
+  {
+   "text": "Now, I have to tell you about my favorite shogun.",
+   "pause": 0.12
+  },
+  {
+   "text": "Tokugawa Tsunayoshi, the fifth one.",
+   "pause": 0.12
+  },
+  {
+   "text": "People called him the Dog Shogun.",
+   "pause": 0.4
+  },
+  {
+   "text": "Starting in the 1680s, he passed a series of laws protecting living creatures, and especially dogs.",
+   "pause": 0.12
+  },
+  {
+   "text": "Hurting a dog could get you severely punished.",
+   "pause": 0.12
+  },
+  {
+   "text": "The government built huge kennels on the edge of Edo and fed tens of thousands of stray dogs, paid for with taxes.",
+   "pause": 0.4
+  },
+  {
+   "text": "Some say it was because he was born in the year of the dog.",
+   "pause": 0.12
+  },
+  {
+   "text": "Whatever the reason, if you were a dog in Edo around 1700, you were living better than a lot of farmers.",
+   "pause": 0.12
+  },
+  {
+   "text": "The day after he died, a lot of those laws were cancelled.",
+   "pause": 0.12
+  },
+  {
+   "text": "That's how popular they were.",
+   "pause": 0.4
+  },
+  {
+   "text": "And then there's the most famous story of the Edo period.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1701, inside Edo Castle, a young lord named Asano drew his sword and attacked an official named Kira, who had apparently been humiliating him.",
+   "pause": 0.12
+  },
+  {
+   "text": "Drawing a sword inside the castle was a huge crime.",
+   "pause": 0.12
+  },
+  {
+   "text": "Asano was ordered to commit suicide that same day, and his family lost everything.",
+   "pause": 0.4
+  },
+  {
+   "text": "His samurai were now ronin, masterless samurai.",
+   "pause": 0.12
+  },
+  {
+   "text": "Kira was watching them, expecting revenge.",
+   "pause": 0.12
+  },
+  {
+   "text": "So they acted like they'd given up.",
+   "pause": 0.12
+  },
+  {
+   "text": "Some drank, some partied, some looked like they'd moved on.",
+   "pause": 0.4
+  },
+  {
+   "text": "Almost two years later, on a snowy night, forty-seven of them broke into Kira's mansion, killed him, and took his head to their lord's grave.",
+   "pause": 0.12
+  },
+  {
+   "text": "Then they turned themselves in.",
+   "pause": 0.4
+  },
+  {
+   "text": "The government had a real problem.",
+   "pause": 0.12
+  },
+  {
+   "text": "They'd broken the law.",
+   "pause": 0.12
+  },
+  {
+   "text": "They'd also done exactly what the samurai code said a loyal retainer should do.",
+   "pause": 0.12
+  },
+  {
+   "text": "In the end the shogunate let them die with honor, by seppuku, instead of being executed as criminals.",
+   "pause": 0.4
+  },
+  {
+   "text": "Japan has been telling this story ever since, in plays, books, movies.",
+   "pause": 0.12
+  },
+  {
+   "text": "It's called Chushingura, and it's about as famous there as Romeo and Juliet is here.",
+   "pause": 0.4
+  },
+  {
+   "text": "And with no war and no outside world, culture inside the house went wild.",
+   "pause": 0.4
+  },
+  {
+   "text": "Kabuki theater.",
+   "pause": 0.12
+  },
+  {
+   "text": "Woodblock prints, including Hokusai's Great Wave, from around 1831, which you've definitely seen on a mug or a phone case.",
+   "pause": 0.12
+  },
+  {
+   "text": "Haiku poetry, with Basho walking around Japan writing about frogs and ponds.",
+   "pause": 0.12
+  },
+  {
+   "text": "Sushi turned into a fast food snack you bought from a street stall.",
+   "pause": 0.12
+  },
+  {
+   "text": "Edo grew to about a million people in the 1700s, one of the biggest cities in the world.",
+   "pause": 0.4
+  },
+  {
+   "text": "A lot of what you think of as \"traditional Japan\" was invented in these quiet two hundred years.",
+   "pause": 0.4
+  },
+  {
+   "text": "There was a funny side effect, too.",
+   "pause": 0.12
+  },
+  {
+   "text": "With no wars, the samurai had nothing to fight.",
+   "pause": 0.12
+  },
+  {
+   "text": "They became bureaucrats with swords.",
+   "pause": 0.12
+  },
+  {
+   "text": "On paper they were the top class, with merchants at the bottom.",
+   "pause": 0.12
+  },
+  {
+   "text": "In reality, a lot of samurai were broke and borrowing money from those same merchants.",
+   "pause": 0.4
+  },
+  {
+   "text": "Picture a guy in full armor asking the shopkeeper for a loan.",
+   "pause": 0.12
+  },
+  {
+   "text": "That's late Edo.",
+   "pause": 0.4
+  },
+  {
+   "text": "So Japan was chilling, Japan was making art, Japan was feeding the dogs.",
+   "pause": 0.12
+  },
+  {
+   "text": "Then, in 1853, somebody knocked on the door.",
+   "pause": 0.4
+  },
+  {
+   "text": "July 1853.",
+   "pause": 0.12,
+   "ch": "Black ships and the Meiji makeover"
+  },
+  {
+   "text": "Commodore Matthew Perry of the United States Navy sailed into Edo Bay with four warships.",
+   "pause": 0.12
+  },
+  {
+   "text": "Two of them were steamships, pouring out black smoke, and nobody on shore had seen ships like that before.",
+   "pause": 0.12
+  },
+  {
+   "text": "They called them the \"black ships.\"",
+   "pause": 0.4
+  },
+  {
+   "text": "Perry brought a letter from the American president asking Japan to open its ports for trade and to help American sailors who got shipwrecked.",
+   "pause": 0.12
+  },
+  {
+   "text": "He asked very politely.",
+   "pause": 0.12
+  },
+  {
+   "text": "With cannons.",
+   "pause": 0.4
+  },
+  {
+   "text": "The shogun's officials looked at their swords.",
+   "pause": 0.12
+  },
+  {
+   "text": "Then at the cannons.",
+   "pause": 0.12
+  },
+  {
+   "text": "Then at their swords again.",
+   "pause": 0.4
+  },
+  {
+   "text": "Perry said he'd come back next year for an answer, with more ships.",
+   "pause": 0.12
+  },
+  {
+   "text": "He did, in 1854, with even more ships, and Japan signed a treaty opening two ports.",
+   "pause": 0.4
+  },
+  {
+   "text": "On that second visit, Perry brought gifts, including a small working steam train with its own little track.",
+   "pause": 0.12
+  },
+  {
+   "text": "The carriages were too small to sit inside, so the Japanese officials climbed up and rode around on the roof, robes flapping in the wind, at about thirty kilometers an hour.",
+   "pause": 0.4
+  },
+  {
+   "text": "Honestly, that's exactly what I'd do.",
+   "pause": 0.4
+  },
+  {
+   "text": "After the Americans, the British, the French, the Russians and the Dutch all came asking for the same deal.",
+   "pause": 0.12
+  },
+  {
+   "text": "The treaties were unequal: foreigners in Japan were judged by their own consuls instead of Japanese courts, and Japan couldn't set its own import taxes.",
+   "pause": 0.4
+  },
+  {
+   "text": "A lot of samurai were furious.",
+   "pause": 0.12
+  },
+  {
+   "text": "A new slogan spread: sonno joi, \"revere the emperor, expel the barbarians.\" Meaning: the shogun is weak, the shogun let the foreigners in, so let's put the emperor back in charge and kick everyone out.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1860, the shogun's chief minister, Ii Naosuke, the man who'd signed the American treaty, was assassinated in the snow outside the gates of Edo Castle.",
+   "pause": 0.12
+  },
+  {
+   "text": "The next few years were a mess of murders, plots and swordfights in the streets of Kyoto.",
+   "pause": 0.4
+  },
+  {
+   "text": "This is the era of Sakamoto Ryoma, one of the most loved figures in Japanese history.",
+   "pause": 0.12
+  },
+  {
+   "text": "A low-ranking samurai who wore Western boots with his kimono, carried a Smith and Wesson revolver, started one of Japan's first modern trading companies, and helped get two rival anti-shogun domains, Satsuma and Choshu, to team up.",
+   "pause": 0.4
+  },
+  {
+   "text": "He was assassinated in 1867 at the age of thirty-one, just before the thing he worked for actually happened.",
+   "pause": 0.12
+  },
+  {
+   "text": "Japanese people still vote him one of their favorite historical heroes.",
+   "pause": 0.4
+  },
+  {
+   "text": "And on the other side, there was the Shinsengumi, a special police squad of swordsmen working for the shogun in Kyoto, hunting down the rebels.",
+   "pause": 0.12
+  },
+  {
+   "text": "If you've watched any samurai anime with guys in light blue jackets, those are them.",
+   "pause": 0.12
+  },
+  {
+   "text": "Spoiler for them: they were on the losing team.",
+   "pause": 0.4
+  },
+  {
+   "text": "In late 1867, the last shogun, Tokugawa Yoshinobu, saw where this was going and handed power back to the emperor.",
+   "pause": 0.12
+  },
+  {
+   "text": "Fighting still broke out, a short civil war called the Boshin War, from 1868 to 1869, and the shogun's side lost.",
+   "pause": 0.4
+  },
+  {
+   "text": "And the last shogun himself got a very relaxed ending.",
+   "pause": 0.12
+  },
+  {
+   "text": "Yoshinobu was allowed to retire.",
+   "pause": 0.12
+  },
+  {
+   "text": "He lived until 1913.",
+   "pause": 0.12
+  },
+  {
+   "text": "Forty-six more years.",
+   "pause": 0.12
+  },
+  {
+   "text": "And he spent them doing hobbies: photography, hunting, painting, cycling.",
+   "pause": 0.4
+  },
+  {
+   "text": "The last shogun of a 260-year dynasty ended up as a guy who really liked his camera and his bicycle.",
+   "pause": 0.12
+  },
+  {
+   "text": "Honestly, he might have had the best ending of anyone in this video.",
+   "pause": 0.4
+  },
+  {
+   "text": "The new emperor, Meiji, was fourteen when he took the throne, and the capital moved from Kyoto to Edo, which was renamed Tokyo, meaning \"eastern capital.\"",
+   "pause": 0.4
+  },
+  {
+   "text": "The real decisions, though, were made by a small group of young samurai from Satsuma and Choshu, most of them in their thirties.",
+   "pause": 0.12
+  },
+  {
+   "text": "And they looked at the world and saw what was happening to China, which was losing wars to Britain and France and being forced to hand over ports.",
+   "pause": 0.4
+  },
+  {
+   "text": "So they decided: if we don't become as strong as the West, fast, we'll be next.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1871, about half the top leaders of the new government got on a ship and spent almost two years touring the United States and Europe.",
+   "pause": 0.12
+  },
+  {
+   "text": "They visited factories, parliaments, schools, shipyards, prisons, and took notes on everything.",
+   "pause": 0.4
+  },
+  {
+   "text": "Imagine half your government leaving the country for two years on a study trip.",
+   "pause": 0.12
+  },
+  {
+   "text": "In most places, someone would take over while they were gone.",
+   "pause": 0.4
+  },
+  {
+   "text": "They came back and started copying the best of everything.",
+   "pause": 0.12
+  },
+  {
+   "text": "A navy modeled on Britain's.",
+   "pause": 0.12
+  },
+  {
+   "text": "An army modeled on Germany's.",
+   "pause": 0.12
+  },
+  {
+   "text": "Schools, a postal system, banks, a legal code drawing on France and Germany.",
+   "pause": 0.4
+  },
+  {
+   "text": "The first railway opened in 1872.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1873 there was national conscription, so now farmers could be soldiers too, which took away the samurai's whole reason to exist.",
+   "pause": 0.12
+  },
+  {
+   "text": "People started wearing Western clothes, eating beef, cutting off the traditional topknot.",
+   "pause": 0.4
+  },
+  {
+   "text": "And in 1876, samurai were banned from wearing swords in public.",
+   "pause": 0.4
+  },
+  {
+   "text": "Think about that.",
+   "pause": 0.12
+  },
+  {
+   "text": "For seven hundred years, being a samurai was the top of society.",
+   "pause": 0.12
+  },
+  {
+   "text": "In less than ten years, they lost their stipends, their privileges and their swords.",
+   "pause": 0.4
+  },
+  {
+   "text": "Not everyone was OK with this.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1877, a huge, beloved samurai leader named Saigo Takamori led one last rebellion in Satsuma.",
+   "pause": 0.12
+  },
+  {
+   "text": "The irony is that Saigo had been one of the heroes who helped create the new government in the first place.",
+   "pause": 0.4
+  },
+  {
+   "text": "His samurai fought with swords and old rifles.",
+   "pause": 0.12
+  },
+  {
+   "text": "The government sent a modern conscript army of farmers' sons with modern rifles and artillery.",
+   "pause": 0.12
+  },
+  {
+   "text": "The samurai lost, and Saigo died.",
+   "pause": 0.4
+  },
+  {
+   "text": "If you've seen the Tom Cruise movie The Last Samurai, that's very loosely inspired by this.",
+   "pause": 0.12
+  },
+  {
+   "text": "Very, very loosely.",
+   "pause": 0.12
+  },
+  {
+   "text": "There was no American guy.",
+   "pause": 0.4
+  },
+  {
+   "text": "Today there's a statue of Saigo walking his dog in Ueno Park in Tokyo.",
+   "pause": 0.12
+  },
+  {
+   "text": "The rebel became a national hero.",
+   "pause": 0.12
+  },
+  {
+   "text": "Japan is good at that.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1889 Japan got its first constitution, modeled partly on Germany's, with an elected parliament and the emperor at the top as sacred and inviolable.",
+   "pause": 0.12
+  },
+  {
+   "text": "Hold on to that \"sacred\" part, it's going to matter later.",
+   "pause": 0.4
+  },
+  {
+   "text": "So in roughly thirty years, Japan went from samurai and swords to railways, battleships and a parliament.",
+   "pause": 0.12
+  },
+  {
+   "text": "No other country outside the West had pulled that off.",
+   "pause": 0.4
+  },
+  {
+   "text": "And then Japan learned the other thing the Western powers did: build an empire.",
+   "pause": 0.4,
+   "ch": "Empire and World War II"
+  },
+  {
+   "text": "In 1894 Japan fought China over control of Korea, and won surprisingly easily.",
+   "pause": 0.12
+  },
+  {
+   "text": "China had to hand over Taiwan.",
+   "pause": 0.12
+  },
+  {
+   "text": "Japan was now officially a colonial power.",
+   "pause": 0.4
+  },
+  {
+   "text": "Ten years later, in 1904, it went to war with Russia, over Korea and Manchuria.",
+   "pause": 0.12
+  },
+  {
+   "text": "Russia was one of the biggest empires on Earth.",
+   "pause": 0.12
+  },
+  {
+   "text": "Nobody expected Japan to win.",
+   "pause": 0.4
+  },
+  {
+   "text": "Russia sent its Baltic Fleet all the way from Europe, around Africa, to fight Japan.",
+   "pause": 0.12
+  },
+  {
+   "text": "That's halfway around the world.",
+   "pause": 0.12
+  },
+  {
+   "text": "And on the way, in October 1904, while they were still in the North Sea, the Russian sailors got nervous, mistook a bunch of British fishing boats for Japanese torpedo boats, and opened fire.",
+   "pause": 0.12
+  },
+  {
+   "text": "They nearly started a war with Britain before they'd even left Europe.",
+   "pause": 0.4
+  },
+  {
+   "text": "Seven months later, they finally reached Japan.",
+   "pause": 0.12
+  },
+  {
+   "text": "In May 1905, at the Battle of Tsushima, the Japanese navy under Admiral Togo destroyed them almost completely in about two days.",
+   "pause": 0.4
+  },
+  {
+   "text": "It was the first time in modern history that an Asian country beat a European great power in a full-scale war.",
+   "pause": 0.12
+  },
+  {
+   "text": "The whole world did a double take.",
+   "pause": 0.12
+  },
+  {
+   "text": "People across Asia, in India, in China, in Vietnam, saw it and thought: so it can be done.",
+   "pause": 0.4
+  },
+  {
+   "text": "Then in 1910, Japan annexed Korea.",
+   "pause": 0.12
+  },
+  {
+   "text": "That lasted until 1945, and for Koreans it's a very painful period.",
+   "pause": 0.12
+  },
+  {
+   "text": "Their language and names were pushed aside, and a lot of people were forced into labor.",
+   "pause": 0.12
+  },
+  {
+   "text": "I'm going to keep the jokes away from this part.",
+   "pause": 0.4
+  },
+  {
+   "text": "During World War One, Japan joined the Allies, took Germany's colonies in China and the Pacific, and its factories boomed selling to everyone.",
+   "pause": 0.12
+  },
+  {
+   "text": "Then came the Taisho era, the 1910s and 1920s, which was actually a pretty fun time.",
+   "pause": 0.12
+  },
+  {
+   "text": "Jazz, cafés, cinemas, women with short hair and Western dresses.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1925 all men aged twenty-five and over got the vote.",
+   "pause": 0.4
+  },
+  {
+   "text": "For a moment it looked like Japan might become a normal parliamentary democracy.",
+   "pause": 0.4
+  },
+  {
+   "text": "Then, on September 1, 1923, right at lunchtime, the Great Kanto Earthquake hit Tokyo and Yokohama.",
+   "pause": 0.12
+  },
+  {
+   "text": "People were cooking on charcoal stoves, the wooden houses caught fire, and the fires spread across the city.",
+   "pause": 0.12
+  },
+  {
+   "text": "More than a hundred thousand people died.",
+   "pause": 0.4
+  },
+  {
+   "text": "Tokyo had to be rebuilt almost from scratch.",
+   "pause": 0.12
+  },
+  {
+   "text": "It wouldn't be the last time this century.",
+   "pause": 0.4
+  },
+  {
+   "text": "This is where the story gets dark, so I'm going to drop the comedy for a few minutes.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1929 the Great Depression hit, and Japan's economy got crushed.",
+   "pause": 0.12
+  },
+  {
+   "text": "Farmers were starving.",
+   "pause": 0.12
+  },
+  {
+   "text": "And a lot of people, especially in the army, decided that democracy and politicians had failed, and the answer was more land, more resources and more empire.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1931, officers of the Japanese army in Manchuria set off a bomb on a railway, blamed it on the Chinese, and used it as an excuse to take over all of Manchuria.",
+   "pause": 0.12
+  },
+  {
+   "text": "The government in Tokyo didn't even approve it first.",
+   "pause": 0.12
+  },
+  {
+   "text": "The army just did it.",
+   "pause": 0.4
+  },
+  {
+   "text": "Over the next few years, prime ministers who opposed the military were assassinated.",
+   "pause": 0.12
+  },
+  {
+   "text": "By the late 1930s, the military was essentially running the country.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1937, a full war with China began.",
+   "pause": 0.12
+  },
+  {
+   "text": "That December, Japanese troops captured the Chinese capital, Nanjing, and committed mass killings and rapes over several weeks.",
+   "pause": 0.12
+  },
+  {
+   "text": "Estimates of the death toll range from about forty thousand to more than three hundred thousand.",
+   "pause": 0.12
+  },
+  {
+   "text": "It's still a very painful subject between the two countries today.",
+   "pause": 0.4
+  },
+  {
+   "text": "Japan needed oil for its war, and the United States cut off its oil supply.",
+   "pause": 0.12
+  },
+  {
+   "text": "Japan's leaders decided to grab the oil fields of Southeast Asia, and to stop the American navy from interfering, they decided to strike first.",
+   "pause": 0.4
+  },
+  {
+   "text": "On December 7, 1941, Japanese planes attacked the American fleet at Pearl Harbor, in Hawaii.",
+   "pause": 0.12
+  },
+  {
+   "text": "At the same time, Japan attacked the Philippines, Malaya, Hong Kong.",
+   "pause": 0.12
+  },
+  {
+   "text": "Within six months it controlled a huge area, from Burma to the islands of the central Pacific.",
+   "pause": 0.4
+  },
+  {
+   "text": "The admiral who planned Pearl Harbor, Yamamoto, had studied in America.",
+   "pause": 0.12
+  },
+  {
+   "text": "He knew how big American factories were.",
+   "pause": 0.12
+  },
+  {
+   "text": "He reportedly warned that he could run wild for six months, maybe a year, but after that he had no confidence at all.",
+   "pause": 0.4
+  },
+  {
+   "text": "He was right almost to the month.",
+   "pause": 0.12
+  },
+  {
+   "text": "In June 1942, at the Battle of Midway, Japan lost four aircraft carriers in a single battle.",
+   "pause": 0.12
+  },
+  {
+   "text": "After that, America's factories took over.",
+   "pause": 0.12
+  },
+  {
+   "text": "America was building warships faster than Japan could sink them.",
+   "pause": 0.4
+  },
+  {
+   "text": "By 1944 the war was lost, and everyone at the top knew it.",
+   "pause": 0.12
+  },
+  {
+   "text": "But the military refused to surrender.",
+   "pause": 0.4
+  },
+  {
+   "text": "Instead, young pilots, many of them barely twenty, were sent on suicide missions, to crash their planes into American ships.",
+   "pause": 0.12
+  },
+  {
+   "text": "They were called kamikaze.",
+   "pause": 0.12
+  },
+  {
+   "text": "The divine wind.",
+   "pause": 0.12
+  },
+  {
+   "text": "The same word from the Mongol storms of 1281.",
+   "pause": 0.4
+  },
+  {
+   "text": "Back then it meant the gods had saved Japan.",
+   "pause": 0.12
+  },
+  {
+   "text": "Now it meant sending thousands of young men to die in a war that was already over.",
+   "pause": 0.4
+  },
+  {
+   "text": "By nineteen forty-five, American bombers were burning Japanese cities almost every night.",
+   "pause": 0.12
+  },
+  {
+   "text": "A single firebombing raid on Tokyo in March killed around a hundred thousand people.",
+   "pause": 0.4
+  },
+  {
+   "text": "On August 6, 1945, the United States dropped an atomic bomb on Hiroshima.",
+   "pause": 0.12
+  },
+  {
+   "text": "Three days later, a second one on Nagasaki.",
+   "pause": 0.12
+  },
+  {
+   "text": "By the end of that year, an estimated one hundred forty thousand people had died in Hiroshima and about seventy-four thousand in Nagasaki.",
+   "pause": 0.4
+  },
+  {
+   "text": "On August 15, the emperor spoke on the radio.",
+   "pause": 0.12
+  },
+  {
+   "text": "For most Japanese, it was the first time they had ever heard his voice.",
+   "pause": 0.12
+  },
+  {
+   "text": "He spoke in such old, formal court language that a lot of people couldn't fully understand him, and the radio quality was terrible.",
+   "pause": 0.12
+  },
+  {
+   "text": "But they understood enough.",
+   "pause": 0.4
+  },
+  {
+   "text": "Japan surrendered.",
+   "pause": 0.4
+  },
+  {
+   "text": "One small epilogue.",
+   "pause": 0.12
+  },
+  {
+   "text": "A Japanese intelligence officer named Hiroo Onoda was hiding in the jungle on a Philippine island, and he refused to believe the war was over.",
+   "pause": 0.12
+  },
+  {
+   "text": "Leaflets, newspapers, family letters, he thought they were all enemy tricks.",
+   "pause": 0.4
+  },
+  {
+   "text": "He kept going until 1974.",
+   "pause": 0.12
+  },
+  {
+   "text": "Twenty-nine years.",
+   "pause": 0.12
+  },
+  {
+   "text": "In the end, his old commanding officer had to fly out to the island and personally order him to stand down.",
+   "pause": 0.12
+  },
+  {
+   "text": "Only then did he hand over his sword.",
+   "pause": 0.4
+  },
+  {
+   "text": "Talk about not checking your messages.",
+   "pause": 0.4
+  },
+  {
+   "text": "1945.",
+   "pause": 0.12,
+   "ch": "From rubble to bullet trains"
+  },
+  {
+   "text": "Cities burned.",
+   "pause": 0.12
+  },
+  {
+   "text": "Economy wrecked.",
+   "pause": 0.12
+  },
+  {
+   "text": "Around three million Japanese dead.",
+   "pause": 0.12
+  },
+  {
+   "text": "The country occupied by the Americans under General Douglas MacArthur.",
+   "pause": 0.12
+  },
+  {
+   "text": "If you'd told someone in Tokyo back then that Japan would be rich in twenty years, they'd have laughed at you.",
+   "pause": 0.4
+  },
+  {
+   "text": "The Americans rewrote the rules.",
+   "pause": 0.12
+  },
+  {
+   "text": "On January 1, 1946, Emperor Hirohito issued a statement rejecting the idea that he was a living god.",
+   "pause": 0.12
+  },
+  {
+   "text": "Remember that \"sacred and inviolable\" from eighteen eighty-nine?",
+   "pause": 0.12
+  },
+  {
+   "text": "Gone.",
+   "pause": 0.12
+  },
+  {
+   "text": "The family stayed in the building, but now as a symbol.",
+   "pause": 0.4
+  },
+  {
+   "text": "Women got the vote in 1946, and the new constitution of 1947 included Article 9, which says Japan gave up war forever.",
+   "pause": 0.12
+  },
+  {
+   "text": "Even today, Japan's military is officially called the Self-Defense Forces.",
+   "pause": 0.4
+  },
+  {
+   "text": "So the country took all that energy it used to put into armies and put it into something else.",
+   "pause": 0.12
+  },
+  {
+   "text": "Making stuff.",
+   "pause": 0.4
+  },
+  {
+   "text": "And a lot of the brands you know started out doing something completely different.",
+   "pause": 0.12
+  },
+  {
+   "text": "Nintendo was founded in eighteen eighty-nine, making playing cards.",
+   "pause": 0.12
+  },
+  {
+   "text": "Toyota started as a company making looms for weaving cloth.",
+   "pause": 0.12
+  },
+  {
+   "text": "They were the original \"we pivoted.\"",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1958 a man named Momofuku Ando invented instant ramen in a shed behind his house.",
+   "pause": 0.12
+  },
+  {
+   "text": "Every broke student on Earth should probably light a candle for this man.",
+   "pause": 0.4
+  },
+  {
+   "text": "On October 1, 1964, the first bullet train started running between Tokyo and Osaka, at about two hundred ten kilometers an hour.",
+   "pause": 0.12
+  },
+  {
+   "text": "Nine days later, Tokyo opened the Olympic Games.",
+   "pause": 0.12
+  },
+  {
+   "text": "Nineteen years after the war ended.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 1968, Japan passed West Germany to become the second biggest economy in the world.",
+   "pause": 0.12
+  },
+  {
+   "text": "Then came the cars, the TVs, the Walkman in 1979, the video game consoles.",
+   "pause": 0.12
+  },
+  {
+   "text": "\"Made in Japan\" went from meaning \"cheap\" to meaning \"this will never break.\"",
+   "pause": 0.4
+  },
+  {
+   "text": "By the late 1980s, Japan was so rich it got a little silly.",
+   "pause": 0.12
+  },
+  {
+   "text": "Land prices went crazy.",
+   "pause": 0.12
+  },
+  {
+   "text": "People at the time calculated that the land under the Imperial Palace in Tokyo was worth more than all the real estate in California.",
+   "pause": 0.12
+  },
+  {
+   "text": "Japanese companies were buying famous buildings in New York and famous paintings in Europe.",
+   "pause": 0.4
+  },
+  {
+   "text": "On December twenty-ninth, nineteen eighty-nine, the Nikkei stock index closed at thirty-eight thousand nine hundred fifteen.",
+   "pause": 0.12
+  },
+  {
+   "text": "Everyone thought it would keep going up forever.",
+   "pause": 0.4
+  },
+  {
+   "text": "It didn't.",
+   "pause": 0.12
+  },
+  {
+   "text": "In the early 1990s the bubble burst.",
+   "pause": 0.12
+  },
+  {
+   "text": "Stocks crashed, land prices crashed, banks were stuck with mountains of bad loans, and the economy barely grew for years.",
+   "pause": 0.12
+  },
+  {
+   "text": "The Japanese call it the lost decades.",
+   "pause": 0.4
+  },
+  {
+   "text": "How long did it take the Nikkei to beat its 1989 record?",
+   "pause": 0.12
+  },
+  {
+   "text": "Until February 2024.",
+   "pause": 0.12
+  },
+  {
+   "text": "Thirty-four years.",
+   "pause": 0.4
+  },
+  {
+   "text": "If you bought at the top, congratulations.",
+   "pause": 0.12
+  },
+  {
+   "text": "You broke even around the time your kids graduated from university.",
+   "pause": 0.4
+  },
+  {
+   "text": "And then, on March 11, 2011, came the biggest earthquake ever recorded in Japan, magnitude nine, followed by a massive tsunami.",
+   "pause": 0.12
+  },
+  {
+   "text": "About eighteen thousand people died or went missing, and the Fukushima nuclear plant melted down.",
+   "pause": 0.12
+  },
+  {
+   "text": "Whole towns were wiped off the map.",
+   "pause": 0.4
+  },
+  {
+   "text": "And, once again, the country cleared the rubble and rebuilt.",
+   "pause": 0.4
+  },
+  {
+   "text": "So, Japan today.",
+   "pause": 0.12,
+   "ch": "Japan today"
+  },
+  {
+   "text": "Still the fourth or fifth biggest economy in the world, depending on who's counting.",
+   "pause": 0.12
+  },
+  {
+   "text": "About twenty-nine percent of the population is sixty-five or older, one of the highest shares on Earth.",
+   "pause": 0.12
+  },
+  {
+   "text": "And adult diapers have reportedly been outselling baby diapers there for over a decade, which tells you pretty much everything about the next big problem.",
+   "pause": 0.4
+  },
+  {
+   "text": "In 2019, Emperor Akihito stepped down, the first emperor to retire in about two hundred years.",
+   "pause": 0.12
+  },
+  {
+   "text": "His son Naruhito took over.",
+   "pause": 0.12
+  },
+  {
+   "text": "Emperor number one hundred twenty-six.",
+   "pause": 0.4
+  },
+  {
+   "text": "Fifteen hundred years later, the family is still in the building.",
+   "pause": 0.4
+  },
+  {
+   "text": "It's a strange story when you add it all up.",
+   "pause": 0.12
+  },
+  {
+   "text": "A country that copied China, then copied the West, and then for a while out-built both.",
+   "pause": 0.12
+  },
+  {
+   "text": "It spent two hundred years refusing to talk to almost anyone, and today a huge chunk of the planet grows up on its cartoons, its games and its food.",
+   "pause": 0.4
+  },
+  {
+   "text": "It got hit by Mongols, civil wars, black ships, earthquakes, fire, atomic bombs and a tsunami.",
+   "pause": 0.12
+  },
+  {
+   "text": "And every time, it got back up, usually faster than anyone expected.",
+   "pause": 0.4
+  },
+  {
+   "text": "There's a Japanese saying for that: fall down seven times, get up eight.",
+   "pause": 0.4
+  },
+  {
+   "text": "Thanks for watching all the way to the end.",
+   "pause": 0.12
+  },
+  {
+   "text": "I know it was long.",
+   "pause": 0.12
+  },
+  {
+   "text": "I did warn you.",
+   "pause": 0.4
+  },
+  {
+   "text": "If you're from Japan and I butchered your history, I'm sorry, please be gentle in the comments.",
+   "pause": 0.12
+  },
+  {
+   "text": "And if you want a whole video on just one part, like the Sengoku warlords or the forty-seven ronin, tell me which one.",
+   "pause": 0.4
+  },
+  {
+   "text": "Next time we're doing Rome, and I promise that one has even more backstabbing, some of it very literal.",
+   "pause": 0.12
+  },
+  {
+   "text": "Subscribe so you don't miss it.",
+   "pause": 0.4
+  },
+  {
+   "text": "See you next time.",
+   "pause": 0.4
+  }
+ ],
+ "description": "The whole history of Japan in one video: Jomon pottery, Queen Himiko, samurai and shoguns, the Mongol storms, Nobunaga, Hideyoshi and Ieyasu, two hundred years of closed doors, the black ships, the Meiji makeover, World War II, the bullet train and the lost decades.\n\nMade for fun, not for your exam. Spotted a mistake? Tell me in the comments.\nVisuals and narration are AI-generated (synthetic content).\n\nMain sources: Encyclopaedia Britannica; Nihon Shoki; Records of Wei (Wei Zhi); The Tale of the Heike; Murasaki Shikibu's Diary; UNESCO (Mozu-Furuichi Kofun Group); Japan Meteorological Agency; Statistics Bureau of Japan; IMF World Economic Outlook; Reuters; The New York Times; W. Wayne Farris, Population, Disease, and Land in Early Japan.",
+ "tags": [
+  "history of Japan",
+  "Japanese history",
+  "samurai",
+  "shogun",
+  "Nobunaga",
+  "Edo period",
+  "Meiji Restoration",
+  "animated history",
+  "history documentary"
+ ],
+ "playlist": "The Entire History of..."
+}

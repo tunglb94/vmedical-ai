@@ -1,0 +1,79 @@
+{
+"style": "flat 2D cartoon illustration for a kids history video, chibi proportions with big head and small body, thick clean black outlines, simple cute face with small dot eyes, flat pastel colors, no shading, no gradients, no text, no letters",
+"white": "isolated on a pure white background, no shadow, no ground",
+"propStyle": "flat 2D cartoon illustration, thick clean black outlines, flat pastel colors, no shading, no gradients. Only the object: no people, no characters, no faces, no eyes, no arms or legs, no text, no letters, no logos",
+"items": [
+[
+"bear",
+1344,
+768,
+"character sheet: the SAME chibi cute chibi brown bear standing on two legs, round ears shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) covering its nose because of a garlic smell, determined face"
+],
+[
+"tiger",
+1344,
+768,
+"character sheet: the SAME chibi cute chibi orange tiger standing on two legs shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) running away with tears, giving up"
+],
+[
+"hwanung",
+1344,
+768,
+"character sheet: the SAME chibi ancient Korean sky god Hwanung with long black hair, white and gold flowing robe, small gold crown, kind face shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) holding out a bundle of garlic and mugwort"
+],
+[
+"ungnyeo",
+1344,
+768,
+"character sheet: the SAME chibi ancient Korean young woman (the bear-woman of legend) in simple ancient white and brown dress, long black hair, tiny round bear-ear hair buns shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) waving happily"
+],
+[
+"dangun",
+1344,
+768,
+"character sheet: the SAME chibi ancient Korean king Dangun with a long beard, white robe and a simple bronze crown shown twice side by side, full body standing, identical face, hair and clothes in both: 1) calm neutral pose, 2) raising a bronze sword proudly"
+],
+[
+"garlic",
+768,
+768,
+"a bundle of garlic bulbs and green mugwort leaves",
+"prop"
+],
+[
+"seat",
+768,
+768,
+"one airplane middle seat squeezed between two seats",
+"prop"
+],
+[
+"phone",
+768,
+768,
+"one modern smartphone with a blank screen",
+"prop"
+],
+[
+"mic",
+768,
+768,
+"one stage microphone with sparkles",
+"prop"
+],
+[
+"kimchi",
+768,
+768,
+"one bowl of red kimchi",
+"prop"
+],
+[
+"bg_cave",
+1344,
+768,
+"background illustration, empty scene with absolutely no people or animals: inside a cozy stone cave with a round entrance showing a green hill and sky, simple flat cartoon background with little detail",
+"prop"
+]
+]
+}

@@ -1,0 +1,1489 @@
+{
+ "title": "Vì sao sau 30 da xuống cấp, Ultherapy làm gì? | V Medical",
+ "profile": "vmed",
+ "lang": "vi",
+ "voice_ref": "assets/vmed/voice-ref/goc.mp3",
+ "voice_vn": "Ngọc Huyền",
+ "speed": 1.15,
+ "temp": 0.9,
+ "aspect": "9:16",
+ "disclaimer": true,
+ "mascot": "rose",
+ "script": "docs/scripts/vmed-lao-hoa-ultherapy.md",
+ "sources": "docs/scripts/vmed-lao-hoa-ultherapy.md",
+ "beats": [
+  {
+   "text": "Ảnh năm hai mươi lăm tuổi của bạn đâu?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1,
+   "seg": 1,
+   "ch": "Mở đầu",
+   "visual": "Tay cầm điện thoại xem ảnh cũ cạnh gương (`oldphoto`, `mirror`). Chữ to: \"ẢNH NĂM 25\\nCỦA BẠN ĐÂU?\". Rose `phone`.",
+   "pose": "phone",
+   "hook": true,
+   "vo": "vmed02-ultherapy/vo/b0.mp3",
+   "dur": 1.361625,
+   "broll": []
+  },
+  {
+   "text": "Mở ra đi.",
+   "pause": 0.06,
+   "vo": "vmed02-ultherapy/vo/b1.mp3",
+   "dur": 0.564396,
+   "broll": []
+  },
+  {
+   "text": "Rồi soi gương.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b2.mp3",
+   "dur": 0.920833,
+   "broll": []
+  },
+  {
+   "text": "Thấy khác không?",
+   "pause": 0.06,
+   "pitch": -1,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b3.mp3",
+   "dur": 0.590979,
+   "broll": []
+  },
+  {
+   "text": "Mà không phải nếp nhăn đâu nhé.",
+   "pause": 0.06,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b4.mp3",
+   "dur": 1.170667,
+   "broll": []
+  },
+  {
+   "text": "Cả khuôn mặt bạn đang trượt xuống.",
+   "pause": 0.16,
+   "vo": "vmed02-ultherapy/vo/b5.mp3",
+   "dur": 1.184896,
+   "broll": []
+  },
+  {
+   "text": "Trượt, mà bạn vẫn ngủ đủ, vẫn bôi kem đều.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 2,
+   "visual": "Lọ kem trên khối da (`creamjar`), máy quay lia xuống tầng sâu. Thẻ \"Thủ phạm: sâu 4,5 mm\". Rose `sparkle`.",
+   "pose": "sparkle",
+   "source": "U3: Fabi SG, Clin Cosmet Investig Dermatol 2015, PMID 25709486",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Fabi SG, Clin Cosmet Investig Dermatol 2015, PMID 25709486"
+    }
+   ],
+   "vo": "vmed02-ultherapy/vo/b6.mp3",
+   "dur": 2.227729,
+   "broll": []
+  },
+  {
+   "text": "Khổ cái, thủ phạm nằm sâu bốn phẩy năm mi-li-mét dưới da.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed02-ultherapy/vo/b7.mp3",
+   "dur": 2.274208,
+   "broll": []
+  },
+  {
+   "text": "Chỗ đó lọ kem đắt nhất cũng không với tới.",
+   "pause": 0.06,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b8.mp3",
+   "dur": 1.777021,
+   "broll": []
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ.",
+   "pause": 0.16,
+   "speed": 0.9,
+   "sub": "Mình là Rose của V Medical.",
+   "vo": "vmed02-ultherapy/vo/b9.mp3",
+   "dur": 1.594125,
+   "broll": []
+  },
+  {
+   "text": "Nhớ chiếc nệm của tập trước không?",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 3,
+   "ch": "Vì sao sau 30",
+   "visual": "Nệm bổ đôi (`mattress`), khối da có lò xo (`skinsprings`), lò xo đeo kính nghỉ hưu (`springretire`). Rose `arms-crossed`.",
+   "pose": "arms-crossed",
+   "minihook": true,
+   "source": "U7: Shuster S. và cs., Br J Dermatol 1975, DOI 10.1111/j.1365-2133.1975.tb05113.x",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Shuster S. và cs., Br J Dermatol 1975, DOI 10.1111/j.1365-2133.1975.tb05113.x"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed02-ultherapy/vo/b10.mp3",
+   "dur": 1.461229,
+   "broll": []
+  },
+  {
+   "text": "Da bạn là cái nệm đó.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b11.mp3",
+   "dur": 1.338583,
+   "broll": []
+  },
+  {
+   "text": "Bên trong có vô số lò xo cô la gien giữ mọi thứ căng.",
+   "pause": 0.06,
+   "sub": "Bên trong có vô số lò xo collagen giữ mọi thứ căng.",
+   "vo": "vmed02-ultherapy/vo/b12.mp3",
+   "dur": 2.557833,
+   "broll": []
+  },
+  {
+   "text": "Qua ba mươi, lò xo thưa dần.",
+   "pause": 0.16,
+   "pitch": -1,
+   "vo": "vmed02-ultherapy/vo/b13.mp3",
+   "dur": 1.352875,
+   "broll": []
+  },
+  {
+   "text": "Thưa dần, rồi nắng nhảy vào cắt thêm vài cái nữa.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 4,
+   "visual": "Kéo cắt lò xo (`springcut`), rồi số lớn \"30%\" kèm \"5 năm đầu sau mãn kinh (ước tính)\". Rose `cry`.",
+   "pose": "cry",
+   "source": "U8: Stevenson S, Thornton J, Clin Interv Aging 2007, PMID 18044179",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Stevenson S, Thornton J, Clin Interv Aging 2007, PMID 18044179"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed02-ultherapy/vo/b14.mp3",
+   "dur": 2.398063,
+   "broll": []
+  },
+  {
+   "text": "Tới tuổi mãn kinh, các nhà khoa học ước tính da mất tới ba mươi phần trăm cô la gien chỉ trong năm năm đầu.",
+   "pause": 0.16,
+   "pitch": -1,
+   "sub": "Tới tuổi mãn kinh, các nhà khoa học ước tính da mất tới ba mươi phần trăm collagen chỉ trong năm năm đầu.",
+   "vo": "vmed02-ultherapy/vo/b15.mp3",
+   "dur": 4.666042,
+   "broll": []
+  },
+  {
+   "text": "Thế bôi kem thật nhiều có cứu được không?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "seg": 5,
+   "ch": "Kem không với tới",
+   "visual": "Tòa nhà cắt đôi (`building`): tầng một có lọ kem, tầng hầm là lớp màng dai. Rose `magnifier`.",
+   "pose": "magnifier",
+   "minihook": true,
+   "source": "U3: Fabi SG, Clin Cosmet Investig Dermatol 2015, PMID 25709486",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Fabi SG, Clin Cosmet Investig Dermatol 2015, PMID 25709486"
+    }
+   ],
+   "vo": "vmed02-ultherapy/vo/b16.mp3",
+   "dur": 1.489938,
+   "broll": []
+  },
+  {
+   "text": "Không.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed02-ultherapy/vo/b17.mp3",
+   "dur": 0.299521,
+   "broll": []
+  },
+  {
+   "text": "Kem chỉ nằm ở lớp vải bọc.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b18.mp3",
+   "dur": 1.252021,
+   "broll": []
+  },
+  {
+   "text": "Còn chỗ làm mặt bạn chảy xuống là một lớp màng dai, sâu tận bốn phẩy năm mi-li-mét.",
+   "pause": 0.16,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b19.mp3",
+   "dur": 3.908583,
+   "broll": []
+  },
+  {
+   "text": "Đây là lúc un thê ra pi xuất hiện.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "sub": "Đây là lúc Ultherapy xuất hiện.",
+   "seg": 6,
+   "ch": "Ultherapy làm gì",
+   "visual": "Kính lúp đốt lá (`magnifyburn`), đầu phát siêu âm trên khối da (`transducer`), rồi `depth` với 3 mũi tên 1,5 / 3 / 4,5 mm. Rose `megaphone`.",
+   "pose": "megaphone",
+   "minihook": true,
+   "source": "U2: Laubach HJ. và cs., Dermatol Surg 2008, DOI 10.1111/j.1524-4725.2008.34196.x; U3: Fabi SG, Clin Cosmet Investig Dermatol 2015, PMID 25709486",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Laubach HJ. và cs., Dermatol Surg 2008, DOI 10.1111/j.1524-4725.2008.34196.x · Fabi SG, Clin Cosmet Investig Dermatol 2015, PMID 25709486"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed02-ultherapy/vo/b20.mp3",
+   "dur": 1.771208,
+   "broll": []
+  },
+  {
+   "text": "Bạn từng lấy kính lúp gom nắng đốt lá chưa?",
+   "pause": 0.06,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b21.mp3",
+   "dur": 1.815563,
+   "broll": []
+  },
+  {
+   "text": "un thê ra pi làm y hệt, nhưng bằng sóng siêu âm.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "sub": "Ultherapy làm y hệt, nhưng bằng sóng siêu âm.",
+   "vo": "vmed02-ultherapy/vo/b22.mp3",
+   "dur": 2.741583,
+   "broll": []
+  },
+  {
+   "text": "Nó gom năng lượng thành những điểm ấm nhỏ hơn hạt cát, nóng hơn sáu mươi độ.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed02-ultherapy/vo/b23.mp3",
+   "dur": 3.093188,
+   "broll": []
+  },
+  {
+   "text": "Đặt đúng ba tầng: một phẩy năm, ba, và bốn phẩy năm mi-li-mét.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b24.mp3",
+   "dur": 3.361667,
+   "broll": []
+  },
+  {
+   "text": "Còn bề mặt da thì gần như không hề hấn.",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b25.mp3",
+   "dur": 1.723875,
+   "broll": []
+  },
+  {
+   "text": "Mỗi điểm ấm là một tờ phiếu đặt hàng: chỗ này cần lò xo mới.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 7,
+   "visual": "Nhà máy lò xo tí hon (`factory`), phiếu đặt hàng bay vào; rồi lịch lật 3 tháng. Rose `phone`.",
+   "pose": "phone",
+   "source": "U4: MFU-V tái cấu trúc collagen và elastin, PMID 39545626; U5: Tổng quan hệ thống MFU 2023, PMID 37198297",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "MFU-V tái cấu trúc collagen và elastin, PMID 39545626 · Tổng quan hệ thống MFU 2023, PMID 37198297"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed02-ultherapy/vo/b26.mp3",
+   "dur": 2.84825,
+   "broll": []
+  },
+  {
+   "text": "Cơ thể nhận đơn rồi mới bắt tay làm.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed02-ultherapy/vo/b27.mp3",
+   "dur": 1.577042,
+   "broll": []
+  },
+  {
+   "text": "Nên đừng mong soi gương thấy khác ngay.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b28.mp3",
+   "dur": 1.769021,
+   "broll": []
+  },
+  {
+   "text": "Kết quả thường đánh giá sau khoảng ba tháng.",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b29.mp3",
+   "dur": 1.822167,
+   "broll": []
+  },
+  {
+   "text": "Ba tháng đó đổi được bao nhiêu?",
+   "pause": 0.06,
+   "pitch": 1,
+   "seg": 8,
+   "ch": "Hiệu quả tới đâu",
+   "visual": "Số lớn \"9/10\", rồi thước đo chân mày \"≈ 2 mm\" (`browlift`), rồi gương mặt (`jawline`). Rose `celebrate`.",
+   "pose": "celebrate",
+   "minihook": true,
+   "source": "U1: Amiri M. và cs., Aesthetic Surg J 2025, DOI 10.1093/asj/sjae228 (PMC11834976); U6: Alam M. và cs., J Am Acad Dermatol 2010, PMID 20115948",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Amiri M. và cs., Aesthetic Surg J 2025, DOI 10.1093/asj/sjae228 (PMC11834976) · Alam M. và cs., J Am Acad Dermatol 2010, PMID 20115948"
+    }
+   ],
+   "claim": true,
+   "vo": "vmed02-ultherapy/vo/b30.mp3",
+   "dur": 1.231063,
+   "broll": []
+  },
+  {
+   "text": "Một phân tích gộp mới đây cho thấy khoảng chín trên mười người có cải thiện.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b31.mp3",
+   "dur": 3.366,
+   "broll": []
+  },
+  {
+   "text": "Một nghiên cứu khác đo được: chỉ một lần làm vùng trán, chân mày nâng gần hai mi-li-mét.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b32.mp3",
+   "dur": 4.072188,
+   "broll": []
+  },
+  {
+   "text": "Nghe nhỏ, mà đủ để người quen hỏi dạo này ngủ ngon hả.",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b33.mp3",
+   "dur": 2.492979,
+   "broll": []
+  },
+  {
+   "text": "Nói thật nè: un thê ra pi không phải phép thuật.",
+   "pause": 0.06,
+   "pitch": -1,
+   "sub": "Nói thật nè: Ultherapy không phải phép thuật.",
+   "seg": 9,
+   "ch": "Nói thật",
+   "visual": "Hai cột đối chiếu `compare`: Hợp (chùng nhẹ, chùng vừa) và Hỏi bác sĩ (chùng nhiều, muốn thay phẫu thuật). Rose `skeptical`.",
+   "pose": "skeptical",
+   "source": "U3: Fabi SG, Clin Cosmet Investig Dermatol 2015, PMID 25709486; U1: Amiri M. và cs., Aesthetic Surg J 2025, DOI 10.1093/asj/sjae228 (PMC11834976)",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Fabi SG, Clin Cosmet Investig Dermatol 2015, PMID 25709486 · Amiri M. và cs., Aesthetic Surg J 2025, DOI 10.1093/asj/sjae228 (PMC11834976)"
+    }
+   ],
+   "vo": "vmed02-ultherapy/vo/b34.mp3",
+   "dur": 2.032875,
+   "broll": []
+  },
+  {
+   "text": "Nó không thay được phẫu thuật căng da.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b35.mp3",
+   "dur": 1.509896,
+   "broll": []
+  },
+  {
+   "text": "Hợp nhất với da chùng nhẹ tới vừa.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b36.mp3",
+   "dur": 1.639313,
+   "broll": []
+  },
+  {
+   "text": "Chùng nhiều thì bác sĩ sẽ nói thẳng với bạn.",
+   "pause": 0.16,
+   "vo": "vmed02-ultherapy/vo/b37.mp3",
+   "dur": 1.848979,
+   "broll": []
+  },
+  {
+   "text": "Mà khoan, không phải ai cũng làm được đâu.",
+   "pause": 0.06,
+   "speed": 1.08,
+   "seg": 10,
+   "ch": "Ai không nên làm",
+   "visual": "Hai cột `compare`: Làm được (da lành lặn, đã khám) và Chờ đã (vết thương hở, mụn bọc nặng, mang thai). Rồi bác sĩ soi siêu âm (`doctorultra`). Rose `arms-crossed`.",
+   "pose": "arms-crossed",
+   "minihook": true,
+   "source": "U11: Ulthera/Merz, Instructions for Use (tài liệu nhà sản xuất)",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Ulthera/Merz, Instructions for Use (tài liệu nhà sản xuất)"
+    }
+   ],
+   "vo": "vmed02-ultherapy/vo/b38.mp3",
+   "dur": 1.437625,
+   "broll": []
+  },
+  {
+   "text": "Nhà sản xuất ghi rõ: vùng định làm đang có vết thương hở hay mụn bọc nặng thì phải chờ da lành.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "vo": "vmed02-ultherapy/vo/b39.mp3",
+   "dur": 4.759813,
+   "broll": []
+  },
+  {
+   "text": "Đang mang thai hay cho con bú cũng để dịp khác.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed02-ultherapy/vo/b40.mp3",
+   "dur": 1.896979,
+   "broll": []
+  },
+  {
+   "text": "Nên bước một là đi khám, không phải đi đặt lịch.",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b41.mp3",
+   "dur": 1.917979,
+   "broll": []
+  },
+  {
+   "text": "Làm xong thì da có thể hơi đỏ, hơi sưng, sờ vào thấy ê vài ngày.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 11,
+   "visual": "Danh sách `promise`: Hơi đỏ / Hơi sưng / Ê vài ngày; rồi thẻ nhỏ \"Hiếm: bầm, tê\". Rose `cry` chuyển `magnifier`.",
+   "pose": "cry",
+   "source": "U10: Hitchcock TM, Dobke MC, J Cosmet Dermatol 2014, PMID 25399626",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Hitchcock TM, Dobke MC, J Cosmet Dermatol 2014, PMID 25399626"
+    }
+   ],
+   "vo": "vmed02-ultherapy/vo/b42.mp3",
+   "dur": 3.388188,
+   "broll": []
+  },
+  {
+   "text": "Hiếm hơn thì bầm nhẹ hoặc tê một vùng nhỏ.",
+   "pause": 0.06,
+   "pitch": -1,
+   "vo": "vmed02-ultherapy/vo/b43.mp3",
+   "dur": 1.928604,
+   "broll": []
+  },
+  {
+   "text": "Phần lớn thoáng qua rồi tự hết.",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b44.mp3",
+   "dur": 1.224979,
+   "broll": []
+  },
+  {
+   "text": "Mà muốn lò xo mới ở lại lâu thì nhớ bài tập trước: chống nắng mỗi ngày.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 12,
+   "visual": "Kem chống nắng (`sunscreen`) chắn trước nệm; kéo bị chặn (`springcut`). Rose `thumbs-up`.",
+   "pose": "thumbs-up",
+   "vo": "vmed02-ultherapy/vo/b45.mp3",
+   "dur": 3.344333,
+   "broll": []
+  },
+  {
+   "text": "Không thì vừa sửa nệm xong, nắng lại mang kéo tới!",
+   "pause": 0.16,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b46.mp3",
+   "dur": 2.1775,
+   "broll": []
+  },
+  {
+   "text": "Nhắc lại cho dễ nhớ.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "seg": 13,
+   "ch": "Chốt lại",
+   "visual": "2 thẻ chốt, rồi 3 nút \"Má / Cằm / Chân mày\". Rose `peace`.",
+   "pose": "peace",
+   "source": "U7: Shuster S. và cs., Br J Dermatol 1975, DOI 10.1111/j.1365-2133.1975.tb05113.x; U4: MFU-V tái cấu trúc collagen và elastin, PMID 39545626",
+   "shots": [
+    {
+     "type": "cite",
+     "text": "Shuster S. và cs., Br J Dermatol 1975, DOI 10.1111/j.1365-2133.1975.tb05113.x · MFU-V tái cấu trúc collagen và elastin, PMID 39545626"
+    }
+   ],
+   "vo": "vmed02-ultherapy/vo/b47.mp3",
+   "dur": 1.0225,
+   "broll": []
+  },
+  {
+   "text": "Sau ba mươi, lò xo cô la gien thưa dần.",
+   "pause": 0.06,
+   "sub": "Sau ba mươi, lò xo collagen thưa dần.",
+   "vo": "vmed02-ultherapy/vo/b48.mp3",
+   "dur": 1.992979,
+   "broll": []
+  },
+  {
+   "text": "un thê ra pi gửi đơn đặt hàng xuống tầng hầm, để cơ thể làm lò xo mới.",
+   "pause": 0.06,
+   "speed": 0.9,
+   "sub": "Ultherapy gửi đơn đặt hàng xuống tầng hầm, để cơ thể làm lò xo mới.",
+   "vo": "vmed02-ultherapy/vo/b49.mp3",
+   "dur": 3.705792,
+   "broll": []
+  },
+  {
+   "text": "Mặt bạn bắt đầu trượt ở đâu trước: má, cằm hay chân mày?",
+   "pause": 0.06,
+   "speed": 1.08,
+   "pitch": 1,
+   "vo": "vmed02-ultherapy/vo/b50.mp3",
+   "dur": 2.208979,
+   "broll": []
+  },
+  {
+   "text": "Gõ xuống cho Rô dơ!",
+   "pause": 0.16,
+   "sub": "Gõ xuống cho Rose!",
+   "vo": "vmed02-ultherapy/vo/b51.mp3",
+   "dur": 1.019646,
+   "broll": []
+  },
+  {
+   "text": "Nội dung này mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.",
+   "pause": 0.06,
+   "seg": 14,
+   "visual": "Thẻ disclaimer, thẻ kết. Rose `peace`.",
+   "pose": "peace",
+   "vo": "vmed02-ultherapy/vo/b52.mp3",
+   "dur": 3.722813,
+   "broll": []
+  },
+  {
+   "text": "Mình là Rô dơ của Vi Mé đi cồ, hẹn bạn ở tập sau.",
+   "pause": 0.16,
+   "sub": "Mình là Rose của V Medical, hẹn bạn ở tập sau.",
+   "vo": "vmed02-ultherapy/vo/b53.mp3",
+   "dur": 2.48925,
+   "broll": []
+  }
+ ],
+ "scenes": [
+  {
+   "beat": 0,
+   "img": "oldphoto",
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.04
+    ],
+    [
+     0.5,
+     0.5,
+     1.16
+    ]
+   ],
+   "headline": "ẢNH NĂM 25\nCỦA BẠN ĐÂU?"
+  },
+  {
+   "beat": 2,
+   "img": "mirror",
+   "move": [
+    [
+     0.55,
+     0.45,
+     1.06
+    ],
+    [
+     0.6,
+     0.42,
+     1.26
+    ]
+   ]
+  },
+  {
+   "beat": 4,
+   "img": "jawline",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.08
+    ],
+    [
+     0.55,
+     0.42,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Không phải nếp nhăn",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 5,
+   "img": "jawline",
+   "move": [
+    [
+     0.55,
+     0.42,
+     1.3
+    ],
+    [
+     0.58,
+     0.4,
+     1.52
+    ]
+   ],
+   "tag": {
+    "text": "Cả khuôn mặt đang trượt xuống",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 6,
+   "img": "creamjar",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.05
+    ],
+    [
+     0.5,
+     0.52,
+     1.2
+    ]
+   ]
+  },
+  {
+   "beat": 7,
+   "img": "creamjar",
+   "move": [
+    [
+     0.5,
+     0.52,
+     1.2
+    ],
+    [
+     0.5,
+     0.68,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Thủ phạm: sâu 4,5 mm"
+   }
+  },
+  {
+   "beat": 8,
+   "depth": true,
+   "depthArrows": [
+    {
+     "label": "Kem",
+     "len": 150,
+     "at": 0
+    },
+    {
+     "label": "4,5 mm",
+     "len": 620,
+     "at": 0.5,
+     "color": "#C8203A"
+    }
+   ],
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.04
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "tag": {
+    "text": "Lọ kem đắt nhất cũng không với tới",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 9,
+   "mascot": true
+  },
+  {
+   "beat": 10,
+   "img": "mattress",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.04
+    ],
+    [
+     0.48,
+     0.48,
+     1.22
+    ]
+   ],
+   "headline": "DA LÀ MỘT CHIẾC NỆM"
+  },
+  {
+   "beat": 11,
+   "img": "skinsprings",
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.06
+    ],
+    [
+     0.5,
+     0.5,
+     1.24
+    ]
+   ]
+  },
+  {
+   "beat": 12,
+   "img": "skinsprings",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.24
+    ],
+    [
+     0.52,
+     0.46,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Lò xo collagen giữ mọi thứ căng"
+   }
+  },
+  {
+   "beat": 13,
+   "img": "springretire",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.06
+    ],
+    [
+     0.52,
+     0.48,
+     1.28
+    ]
+   ],
+   "tag": {
+    "text": "Qua 30: lò xo thưa dần",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 14,
+   "img": "springcut",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.06
+    ],
+    [
+     0.46,
+     0.5,
+     1.3
+    ]
+   ]
+  },
+  {
+   "beat": 15,
+   "stat": {
+    "value": 30,
+    "unit": "%",
+    "line": "collagen mất đi trong 5 năm đầu sau mãn kinh (ước tính)"
+   }
+  },
+  {
+   "beat": 15,
+   "at": 0.55,
+   "img": "sagging",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.08
+    ],
+    [
+     0.54,
+     0.42,
+     1.34
+    ]
+   ]
+  },
+  {
+   "beat": 16,
+   "mascot": true,
+   "headline": "BÔI KEM CÓ CỨU ĐƯỢC?"
+  },
+  {
+   "beat": 18,
+   "img": "building",
+   "move": [
+    [
+     0.5,
+     0.3,
+     1.06
+    ],
+    [
+     0.5,
+     0.38,
+     1.2
+    ]
+   ],
+   "tag": {
+    "text": "Kem nằm ở tầng một"
+   }
+  },
+  {
+   "beat": 19,
+   "img": "building",
+   "move": [
+    [
+     0.5,
+     0.38,
+     1.2
+    ],
+    [
+     0.5,
+     0.72,
+     1.5
+    ]
+   ]
+  },
+  {
+   "beat": 19,
+   "at": 0.55,
+   "img": "building",
+   "move": [
+    [
+     0.5,
+     0.72,
+     1.5
+    ],
+    [
+     0.5,
+     0.8,
+     1.72
+    ]
+   ],
+   "tag": {
+    "text": "Tầng hầm: lớp màng dai 4,5 mm",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 20,
+   "img": "transducer",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.46,
+     1.2
+    ]
+   ],
+   "headline": "ULTHERAPY"
+  },
+  {
+   "beat": 21,
+   "img": "magnifyburn",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.06
+    ],
+    [
+     0.48,
+     0.52,
+     1.28
+    ]
+   ]
+  },
+  {
+   "beat": 22,
+   "img": "magnifyburn",
+   "move": [
+    [
+     0.48,
+     0.52,
+     1.28
+    ],
+    [
+     0.5,
+     0.56,
+     1.55
+    ]
+   ],
+   "tag": {
+    "text": "Gom năng lượng bằng sóng siêu âm"
+   }
+  },
+  {
+   "beat": 23,
+   "img": "ultrascreen",
+   "move": [
+    [
+     0.5,
+     0.48,
+     1.06
+    ],
+    [
+     0.52,
+     0.45,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Điểm ấm nhỏ hơn hạt cát, hơn 60 °C"
+   }
+  },
+  {
+   "beat": 24,
+   "depth": true,
+   "depthArrows": [
+    {
+     "label": "1,5 mm",
+     "len": 250,
+     "at": 0
+    },
+    {
+     "label": "3 mm",
+     "len": 430,
+     "at": 0.35
+    },
+    {
+     "label": "4,5 mm",
+     "len": 620,
+     "at": 0.7,
+     "color": "#C8203A"
+    }
+   ],
+   "img": "skin",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.04
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "beat": 25,
+   "img": "transducer",
+   "move": [
+    [
+     0.5,
+     0.46,
+     1.3
+    ],
+    [
+     0.5,
+     0.42,
+     1.55
+    ]
+   ],
+   "tag": {
+    "text": "Bề mặt da gần như không hề hấn",
+    "tone": "ok"
+   }
+  },
+  {
+   "beat": 26,
+   "img": "factory",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.46,
+     0.48,
+     1.24
+    ]
+   ],
+   "headline": "CƠ THỂ NHẬN ĐƠN"
+  },
+  {
+   "beat": 27,
+   "img": "factory",
+   "move": [
+    [
+     0.46,
+     0.48,
+     1.24
+    ],
+    [
+     0.54,
+     0.46,
+     1.5
+    ]
+   ],
+   "tag": {
+    "text": "Phiếu đặt hàng: chỗ này cần lò xo mới"
+   }
+  },
+  {
+   "beat": 28,
+   "mascot": true
+  },
+  {
+   "beat": 29,
+   "img": "skinsprings",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.08
+    ],
+    [
+     0.5,
+     0.48,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Đánh giá sau khoảng 3 tháng"
+   }
+  },
+  {
+   "beat": 30,
+   "mascot": true,
+   "headline": "3 THÁNG ĐỔI ĐƯỢC GÌ?"
+  },
+  {
+   "beat": 31,
+   "stat": {
+    "value": 90,
+    "unit": "%",
+    "line": "khoảng 9/10 người có cải thiện · phân tích gộp"
+   }
+  },
+  {
+   "beat": 31,
+   "at": 0.6,
+   "img": "browlift",
+   "move": [
+    [
+     0.5,
+     0.4,
+     1.06
+    ],
+    [
+     0.5,
+     0.36,
+     1.22
+    ]
+   ]
+  },
+  {
+   "beat": 32,
+   "stat": {
+    "value": 2,
+    "unit": "mm",
+    "line": "chân mày nâng gần 2 mm sau một lần làm vùng trán"
+   }
+  },
+  {
+   "beat": 32,
+   "at": 0.6,
+   "img": "browlift",
+   "move": [
+    [
+     0.5,
+     0.36,
+     1.22
+    ],
+    [
+     0.52,
+     0.34,
+     1.46
+    ]
+   ]
+  },
+  {
+   "beat": 33,
+   "img": "jawline",
+   "move": [
+    [
+     0.52,
+     0.42,
+     1.1
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Dạo này ngủ ngon hả?",
+    "tone": "ok"
+   }
+  },
+  {
+   "beat": 34,
+   "mascot": true,
+   "headline": "KHÔNG PHẢI PHÉP THUẬT"
+  },
+  {
+   "beat": 36,
+   "compare": {
+    "yes": {
+     "title": "Hợp",
+     "items": [
+      "Da chùng nhẹ",
+      "Da chùng vừa"
+     ]
+    },
+    "no": {
+     "title": "Hỏi bác sĩ",
+     "items": [
+      "Chùng nhiều",
+      "Muốn thay phẫu thuật"
+     ]
+    }
+   }
+  },
+  {
+   "beat": 37,
+   "img": "doctorultra",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.06
+    ],
+    [
+     0.52,
+     0.42,
+     1.28
+    ]
+   ]
+  },
+  {
+   "beat": 38,
+   "mascot": true,
+   "headline": "KHÔNG PHẢI AI CŨNG LÀM ĐƯỢC"
+  },
+  {
+   "beat": 39,
+   "compare": {
+    "yes": {
+     "title": "Làm được",
+     "items": [
+      "Da lành lặn",
+      "Đã đi khám"
+     ]
+    },
+    "no": {
+     "title": "Chờ đã",
+     "items": [
+      "Vết thương hở",
+      "Mụn bọc nặng"
+     ]
+    }
+   }
+  },
+  {
+   "beat": 39,
+   "at": 0.55,
+   "img": "doctorultra",
+   "move": [
+    [
+     0.52,
+     0.42,
+     1.28
+    ],
+    [
+     0.48,
+     0.4,
+     1.5
+    ]
+   ]
+  },
+  {
+   "beat": 40,
+   "img": "mirror",
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.06
+    ],
+    [
+     0.54,
+     0.42,
+     1.26
+    ]
+   ],
+   "tag": {
+    "text": "Mang thai, cho con bú: để dịp khác",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 41,
+   "img": "doctorultra",
+   "move": [
+    [
+     0.48,
+     0.48,
+     1.1
+    ],
+    [
+     0.5,
+     0.45,
+     1.32
+    ]
+   ],
+   "tag": {
+    "text": "Bước 1 là đi khám",
+    "tone": "ok"
+   }
+  },
+  {
+   "beat": 42,
+   "promise": [
+    {
+     "text": "Hơi đỏ",
+     "at": 0,
+     "icon": "clock"
+    },
+    {
+     "text": "Hơi sưng",
+     "at": 0.35,
+     "icon": "clock"
+    },
+    {
+     "text": "Ê vài ngày",
+     "at": 0.7,
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "beat": 43,
+   "img": "jawline",
+   "move": [
+    [
+     0.5,
+     0.42,
+     1.1
+    ],
+    [
+     0.48,
+     0.4,
+     1.3
+    ]
+   ],
+   "tag": {
+    "text": "Hiếm: bầm nhẹ, tê một vùng nhỏ",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 44,
+   "mascot": true
+  },
+  {
+   "beat": 45,
+   "img": "sunscreen",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.48,
+     0.48,
+     1.24
+    ]
+   ],
+   "headline": "GIỮ LÒ XO MỚI"
+  },
+  {
+   "beat": 45,
+   "at": 0.55,
+   "img": "sunscreen",
+   "move": [
+    [
+     0.48,
+     0.48,
+     1.24
+    ],
+    [
+     0.52,
+     0.46,
+     1.48
+    ]
+   ]
+  },
+  {
+   "beat": 46,
+   "img": "springcut",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.08
+    ],
+    [
+     0.54,
+     0.5,
+     1.34
+    ]
+   ],
+   "tag": {
+    "text": "Không chống nắng là kéo lại tới",
+    "tone": "warn"
+   }
+  },
+  {
+   "beat": 47,
+   "mascot": true,
+   "headline": "NHẮC LẠI"
+  },
+  {
+   "beat": 48,
+   "img": "springretire",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.06
+    ],
+    [
+     0.5,
+     0.48,
+     1.26
+    ]
+   ],
+   "tag": {
+    "text": "Sau 30: lò xo collagen thưa dần"
+   }
+  },
+  {
+   "beat": 49,
+   "img": "factory",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.06
+    ],
+    [
+     0.48,
+     0.5,
+     1.28
+    ]
+   ],
+   "tag": {
+    "text": "Ultherapy gửi đơn xuống tầng hầm"
+   }
+  },
+  {
+   "beat": 49,
+   "at": 0.55,
+   "img": "skinsprings",
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.46,
+     1.34
+    ]
+   ],
+   "tag": {
+    "text": "Cơ thể tự làm lò xo mới",
+    "tone": "ok"
+   }
+  },
+  {
+   "beat": 50,
+   "mascot": true,
+   "headline": "MÁ · CẰM · CHÂN MÀY?"
+  },
+  {
+   "beat": 51,
+   "mascot": true
+  },
+  {
+   "beat": 52,
+   "disclaimer": true
+  },
+  {
+   "beat": 53,
+   "mascot": true
+  }
+ ],
+ "description": "Sau tuổi 30, cả khuôn mặt bắt đầu trượt xuống. Vì sao?\n\nKem dưỡng nằm ở lớp ngoài, còn thứ làm mặt chảy xuống nằm sâu 4,5 mm. Đó là chỗ Ultherapy nhắm tới.\n\nRose của V Medical giải thích bằng hình ảnh dễ hiểu: da như một chiếc nệm, collagen là những chiếc lò xo bên trong. Video nói cả phần hiệu quả lẫn phần giới hạn: ai hợp, ai nên chờ, sau khi làm thì thế nào.\n\nNội dung mang tính giáo dục sức khoẻ, không thay thế thăm khám và tư vấn y khoa.\nHình ảnh và giọng đọc tạo bằng AI (nội dung tổng hợp).\n\nNguồn chính:\n- Amiri M. và cs., Aesthetic Surg J 2025 (DOI 10.1093/asj/sjae228)\n- Laubach HJ. và cs., Dermatol Surg 2008 (DOI 10.1111/j.1524-4725.2008.34196.x)\n- Fabi SG, Clin Cosmet Investig Dermatol 2015 (PMID 25709486)\n- Alam M. và cs., J Am Acad Dermatol 2010 (PMID 20115948)\n- Shuster S. và cs., Br J Dermatol 1975 (DOI 10.1111/j.1365-2133.1975.tb05113.x)\n- Stevenson S, Thornton J, Clin Interv Aging 2007 (PMID 18044179)\n- Hitchcock TM, Dobke MC, J Cosmet Dermatol 2014 (PMID 25399626)",
+ "title_alt": "Kem dưỡng gõ cửa tầng một, thủ phạm ở tầng hầm. Ultherapy làm gì ở 4,5 mm?",
+ "tags": [
+  "da liễu",
+  "lão hoá da",
+  "ultherapy",
+  "collagen",
+  "chăm sóc da",
+  "v medical",
+  "chống nắng",
+  "da chùng",
+  "sau tuổi 30"
+ ],
+ "playlist": "V Medical giải thích da liễu",
+ "caption_vi": "Mở ảnh năm hai mươi lăm tuổi của bạn ra, rồi soi gương.\n\nKhác thật, mà không phải ở nếp nhăn. Cả khuôn mặt đang trượt xuống.\n\nThủ phạm nằm sâu bốn phẩy năm mi-li-mét. Chỗ đó lọ kem đắt nhất cũng không với tới.\n\nRose giải thích Ultherapy gom sóng siêu âm kiểu kính lúp đốt lá, đặt điểm ấm đúng ba tầng dưới da, để cơ thể tự làm lò xo collagen mới. Kèm số thật: khoảng chín trên mười người có cải thiện, chân mày nâng gần hai mi-li-mét chỉ sau một lần làm.\n\nVà cả phần ít ai nói: ai nên chờ, ai nên đi khám trước khi đặt lịch.",
+ "caption_en": "Open a photo of yourself at twenty-five, then look in the mirror.\n\nSomething is different, and it is not the wrinkles. Your whole face is sliding down.\n\nThe cause sits four and a half millimetres deep. Not even the most expensive cream reaches that layer.\n\nRose explains how Ultherapy focuses ultrasound the way a magnifying glass focuses sunlight, placing tiny heat points at three depths so your body builds new collagen springs itself. With real numbers: around nine in ten people improve, and the brow lifts close to two millimetres after a single session.\n\nPlus the part nobody mentions: who should wait, and who should see a doctor before booking."
+}

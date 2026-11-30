@@ -3,7 +3,7 @@
 // Ví dụ: npx tsx scripts/render-chunks.ts ep01-full Ep01Full final/ep01-efishery-full.mp4
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { bundle } from '@remotion/bundler';
 import { renderMedia, selectComposition } from '@remotion/renderer';
@@ -20,10 +20,12 @@ const gap = Number(spec.gap ?? 0.1);
 const f = (s: number) => Math.round(s * FPS);
 
 // Mốc khung hình của từng đoạn, cùng công thức với remotion/Case1.tsx.
+// Kênh 4 (VMed.tsx) đặt khoảng nghỉ riêng từng câu ("pause") và không có LEAD; các kênh khác dùng "gap" chung.
+const perBeatPause = plan.beats.some((b: any) => typeof b.pause === 'number');
 const starts: number[] = [];
-let t = LEAD;
-for (const b of plan.beats) { starts.push(t); t += b.dur + gap; }
-const total = f(t + TAIL);
+let t = perBeatPause ? 0 : LEAD;
+for (const b of plan.beats) { starts.push(t); t += b.dur + (perBeatPause ? b.pause : gap); }
+const total = f(t + (perBeatPause ? 0.5 : TAIL));  // VMed.tsx cộng 0,5 giây cuối, không phải TAIL
 
 // Chương = các đoạn có "ch". Mỗi chương là một khúc render.
 const heads = plan.beats.map((b: any, i: number) => (b.ch || i === 0 ? i : -1)).filter((i: number) => i >= 0);
@@ -60,4 +62,12 @@ const list = path.resolve(dir, 'list.txt');
 writeFileSync(list, parts.map((p) => `file '${p.split('\\').join('/')}'`).join('\n'));
 execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
   '-af', 'loudnorm=I=-14:TP=-1:LRA=11', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', out], { stdio: 'inherit' });
+// Bundle chứa bản sao cả thư mục assets (nhiều GB) trong %TEMP% trên ổ C và Remotion không tự xoá:
+// vài lần render là đầy ổ C, render sau chết vì ENOSPC. Dọn ngay sau khi ghép xong.
+try {
+  const dir = serveUrl.startsWith('file:') ? new URL(serveUrl).pathname.replace(/^\/([A-Za-z]:)/, '$1') : serveUrl;
+  if (existsSync(dir)) rmSync(dir, { recursive: true, force: true });
+} catch (e) {
+  console.warn('không dọn được bundle tạm:', e);
+}
 console.log('xong', out);

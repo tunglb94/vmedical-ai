@@ -1,0 +1,208 @@
+[
+ {
+  "id": "face",
+  "seed": 11,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "split-face concept portrait of a friendly 69-year-old male delivery truck driver, front view, head and shoulders, wearing a cap, the right half of the image shows his face side heavily sun-damaged with deep wrinkles, thick leathery skin and brown sun spots, the left half of the image shows smooth healthy skin, clear vertical contrast between the two halves, plain soft peach backdrop"
+ },
+ {
+  "id": "beach",
+  "seed": 21,
+  "w": 1024,
+  "h": 1024,
+  "cutout": true,
+  "prompt": "small beach umbrella planted in a mound of sand with a tiny wave, cute miniature diorama"
+ },
+ {
+  "id": "field",
+  "seed": 22,
+  "w": 1024,
+  "h": 1024,
+  "cutout": true,
+  "prompt": "small square of green rice paddy with a vietnamese conical hat resting on it, cute miniature diorama"
+ },
+ {
+  "id": "truck",
+  "seed": 31,
+  "w": 1344,
+  "h": 768,
+  "cutout": true,
+  "prompt": "small white delivery box truck, exact side view facing right, cute rounded toy proportions"
+ },
+ {
+  "id": "road",
+  "seed": 32,
+  "w": 1344,
+  "h": 768,
+  "prompt": "empty sunny countryside road seen exactly from the side, rolling green hills, bright sun high in the sky, wide panoramic, no vehicles, no people"
+ },
+ {
+  "id": "cabin",
+  "seed": 41,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "inside a delivery truck cabin, over-the-shoulder view from behind the passenger seat of an elderly driver holding the steering wheel, bright sunlight streaming through the driver side window onto the side of his face, visible volumetric light beams and floating dust"
+ },
+ {
+  "id": "skin",
+  "seed": 51,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "educational cross-section of a block of human skin, smooth top surface layer, thicker pink lower layer filled with wavy elastic fibers, tiny hair follicle, bright light rays coming down from the top and entering the skin, clean scientific illustration look"
+ },
+ {
+  "id": "window",
+  "seed": 63,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "first-person POV shot seen through the viewer own eyes, no person visible, only the viewer two hands resting on a laptop keyboard at the bottom of the frame, desk pushed right against a large glass window on the left, a phone and a coffee cup on the desk, strong warm sunlight streaming through the window glass onto the hands and desk, visible light beams"
+ },
+ {
+  "id": "woman",
+  "seed": 64,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "close-up portrait of a young Vietnamese woman in her late twenties sitting right next to a window, three-quarter view, a strong beam of warm sunlight through the window glass hits the right side of her face brightly while the left side stays in shade, high contrast side lighting, calm thoughtful expression"
+ },
+ {
+  "id": "sunsky",
+  "seed": 71,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "looking up from a quiet city street at a bright sun in a clear blue sky, soft visible light rays spreading down, a few rooftops at the bottom"
+ },
+ {
+  "id": "photon",
+  "seed": 72,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a single glowing particle of light flying through dark blue space leaving a bright wavy trail behind it"
+ },
+ {
+  "id": "cell",
+  "seed": 73,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "cross-section of one human skin cell, soft translucent membrane, a large glowing round nucleus in the middle, a few small organelles"
+ },
+ {
+  "id": "dna",
+  "seed": 74,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a glossy DNA double helix floating diagonally, colorful rungs, soft glow, dark rose backdrop"
+ },
+ {
+  "id": "dimer",
+  "seed": 75,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "close-up of a DNA ladder where two neighboring rungs are fused together into one glowing red knot, damage concept, the other rungs intact"
+ },
+ {
+  "id": "collagen",
+  "seed": 76,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "close-up inside skin of thick wavy collagen fibers like soft pink ropes woven into a springy mesh"
+ },
+ {
+  "id": "scissors",
+  "seed": 77,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "tiny molecular scissors cutting soft pink collagen rope fibers, several fibers snapped and frayed"
+ },
+ {
+  "id": "night",
+  "seed": 78,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "cozy bedroom at night seen from the bed, a window with moonlight, lights off, deep blue tones, quiet mood"
+ },
+ {
+  "id": "trial",
+  "seed": 79,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "two small groups of cheerful adult figures standing on a sunny seaside town street, the left group holding sunscreen bottles"
+ },
+ {
+  "id": "doctor",
+  "seed": 80,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "friendly female dermatologist in a white coat examining a patient forearm with a handheld magnifying lens in a bright clean clinic"
+ },
+ {
+  "id": "sunscreen",
+  "seed": 81,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a sunscreen bottle, a wide-brim sun hat and sunglasses on a bathroom counter in soft morning light"
+ },
+ {
+  "id": "glassab",
+  "seed": 91,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a clear glass window pane standing upright in sunlight, warm orange light rays bouncing off the glass on one side, violet light rays passing straight through the glass onto a smiling woman cheek on the other side, educational diorama"
+ },
+ {
+  "id": "mattress",
+  "seed": 92,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a mattress cut in half showing many shiny coiled springs inside, soft fabric cover on top, cute educational cutaway"
+ },
+ {
+  "id": "skinsprings",
+  "seed": 93,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a block of human skin cut in half, thin smooth top layer like a fabric cover, the thick lower layer filled with neat pink coiled springs, educational cutaway"
+ },
+ {
+  "id": "springcut",
+  "seed": 94,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "tiny cute scissors snipping pink coiled springs inside a cutaway block of skin, a few springs snapped and loose"
+ },
+ {
+  "id": "sagging",
+  "seed": 95,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "an old mattress sagging in the middle with broken bent springs poking out, cutaway view"
+ },
+ {
+  "id": "book",
+  "seed": 96,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "an open instruction book with neat rows of colorful letter blocks, two neighboring letter blocks stuck together glowing red like a printing error"
+ },
+ {
+  "id": "embers",
+  "seed": 97,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "glowing orange embers in a dark fireplace after the flames are out, thin wisps of smoke, quiet night"
+ },
+ {
+  "id": "mirror",
+  "seed": 98,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a young woman leaning close to a bathroom mirror examining both of her cheeks, soft evening light, seen from behind her shoulder with her face in the mirror"
+ },
+ {
+  "id": "broad",
+  "seed": 99,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a sunscreen tube with a big blank label next to a toothbrush in a cup on a bathroom shelf, morning light"
+ }
+]

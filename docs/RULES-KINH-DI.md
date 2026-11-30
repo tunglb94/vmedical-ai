@@ -100,6 +100,40 @@ tổng hợp 2 tới 3 tiếng, gần như không tốn công dựng thêm.
 3. **Báo cáo lạnh lùng lật ngược người kể:** hồ sơ ghi người kể đã chết, "a replacement for his position is currently being evaluated".
 4. **Bi kịch trọn vẹn:** mọi người đều đã mất, bóng đen đứng ở cửa chờ.
 
+## 9. Đóng gói: title, thumbnail, description (thêm 23/11/2026)
+
+Ba thứ này viewer thấy cùng lúc trên feed. Chúng phải bổ sung nhau, không lặp nhau.
+
+### Title
+
+1. Mở bằng bối cảnh ngôi thứ nhất ("I drive the last train", "I work the night shift at...").
+2. Câu thứ hai là **twist hoặc hook chưa giải thích**: một sự thật gây sốc hoặc một câu hỏi mở. Không dùng "5 STRANGE RULES" hay bất kỳ cụm nào chỉ miêu tả nội dung mà không tạo tò mò.
+3. Độ dài: dưới 80 ký tự nếu được, tối đa 100.
+
+Ví dụ tốt: "I Drive the Last Train at Night. The Man Who Trained Me Died the Morning He Gave Me the Rules."
+Ví dụ xấu: "I Drive the Last Train at Night. We Have 5 STRANGE Rules." (không có twist, không có câu hỏi mở)
+
+### Thumbnail
+
+1. **Chữ trên thumb không được lặp title.** Viewer đã thấy title rồi; thumb phải bổ sung hook thứ hai.
+2. Chữ ngắn: 2-5 từ, viết hoa, gợi hành động cấm hoặc sự thật rùng rợn ("DON'T OPEN CAR 7", "HE WAS ALREADY DEAD", "THEY WERE WAITING").
+3. Hình phải có focal point rõ: một chi tiết sai (đèn sáng ở ga bỏ hoang, bóng người trong toa tối, cửa mở vào bóng đen).
+4. Luôn render 2 bản (A/B) để dùng Test & Compare của YouTube.
+
+### Description
+
+1. **3-4 dòng đầu là hook** (hiện trước nút "Show more"): viết như tagline phim, không tóm tắt cốt truyện. Gợi một luật cụ thể rồi phá nó ("Rule 4: do not open the door. I opened it.").
+2. Chapters bắt buộc (YouTube tự tạo mục lục).
+3. Dòng cuối: "This is an original work of fiction."
+4. Không nhồi keyword vào description; đã có trường tags riêng.
+
+### Tự soát trước khi upload
+
+- [ ] Title có twist/hook chưa?
+- [ ] Chữ trên thumb có lặp title không? (phải khác)
+- [ ] 3 dòng đầu description có tạo tò mò không?
+- [ ] Có 2 bản thumb A/B không?
+
 **Luật cho kênh mình:** tên kênh là "Logs", nên **mở bằng tiêu đề nhật ký** (Log #N, tên người gửi, ngày giờ) và **kết bằng một văn bản
 chính thức** (báo cáo sự cố, thông báo của công ty, ghi chú người thay thế). Đây là khung có sẵn để đặt twist ở cuối.
 

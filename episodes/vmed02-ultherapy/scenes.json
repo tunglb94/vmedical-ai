@@ -1,0 +1,882 @@
+[
+ {
+  "beat": 0,
+  "img": "oldphoto",
+  "move": [
+   [
+    0.5,
+    0.55,
+    1.04
+   ],
+   [
+    0.5,
+    0.5,
+    1.16
+   ]
+  ],
+  "headline": "ẢNH NĂM 25\nCỦA BẠN ĐÂU?"
+ },
+ {
+  "beat": 2,
+  "img": "mirror",
+  "move": [
+   [
+    0.55,
+    0.45,
+    1.06
+   ],
+   [
+    0.6,
+    0.42,
+    1.26
+   ]
+  ]
+ },
+ {
+  "beat": 4,
+  "img": "jawline",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.08
+   ],
+   [
+    0.55,
+    0.42,
+    1.3
+   ]
+  ],
+  "tag": {
+   "text": "Không phải nếp nhăn",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 5,
+  "img": "jawline",
+  "move": [
+   [
+    0.55,
+    0.42,
+    1.3
+   ],
+   [
+    0.58,
+    0.4,
+    1.52
+   ]
+  ],
+  "tag": {
+   "text": "Cả khuôn mặt đang trượt xuống",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 6,
+  "img": "creamjar",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.05
+   ],
+   [
+    0.5,
+    0.52,
+    1.2
+   ]
+  ]
+ },
+ {
+  "beat": 7,
+  "img": "creamjar",
+  "move": [
+   [
+    0.5,
+    0.52,
+    1.2
+   ],
+   [
+    0.5,
+    0.68,
+    1.5
+   ]
+  ],
+  "tag": {
+   "text": "Thủ phạm: sâu 4,5 mm"
+  }
+ },
+ {
+  "beat": 8,
+  "depth": true,
+  "depthArrows": [
+   {
+    "label": "Kem",
+    "len": 150,
+    "at": 0.0
+   },
+   {
+    "label": "4,5 mm",
+    "len": 620,
+    "at": 0.5,
+    "color": "#C8203A"
+   }
+  ],
+  "img": "skin",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.04
+   ],
+   [
+    0.5,
+    0.5,
+    1.12
+   ]
+  ],
+  "tag": {
+   "text": "Lọ kem đắt nhất cũng không với tới",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 9,
+  "mascot": true
+ },
+ {
+  "beat": 10,
+  "img": "mattress",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.04
+   ],
+   [
+    0.48,
+    0.48,
+    1.22
+   ]
+  ],
+  "headline": "DA LÀ MỘT CHIẾC NỆM"
+ },
+ {
+  "beat": 11,
+  "img": "skinsprings",
+  "move": [
+   [
+    0.5,
+    0.55,
+    1.06
+   ],
+   [
+    0.5,
+    0.5,
+    1.24
+   ]
+  ]
+ },
+ {
+  "beat": 12,
+  "img": "skinsprings",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.24
+   ],
+   [
+    0.52,
+    0.46,
+    1.5
+   ]
+  ],
+  "tag": {
+   "text": "Lò xo collagen giữ mọi thứ căng"
+  }
+ },
+ {
+  "beat": 13,
+  "img": "springretire",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.06
+   ],
+   [
+    0.52,
+    0.48,
+    1.28
+   ]
+  ],
+  "tag": {
+   "text": "Qua 30: lò xo thưa dần",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 14,
+  "img": "springcut",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.06
+   ],
+   [
+    0.46,
+    0.5,
+    1.3
+   ]
+  ]
+ },
+ {
+  "beat": 15,
+  "stat": {
+   "value": 30,
+   "unit": "%",
+   "line": "collagen mất đi trong 5 năm đầu sau mãn kinh (ước tính)"
+  }
+ },
+ {
+  "beat": 15,
+  "at": 0.55,
+  "img": "sagging",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.08
+   ],
+   [
+    0.54,
+    0.42,
+    1.34
+   ]
+  ]
+ },
+ {
+  "beat": 16,
+  "mascot": true,
+  "headline": "BÔI KEM CÓ CỨU ĐƯỢC?"
+ },
+ {
+  "beat": 18,
+  "img": "building",
+  "move": [
+   [
+    0.5,
+    0.3,
+    1.06
+   ],
+   [
+    0.5,
+    0.38,
+    1.2
+   ]
+  ],
+  "tag": {
+   "text": "Kem nằm ở tầng một"
+  }
+ },
+ {
+  "beat": 19,
+  "img": "building",
+  "move": [
+   [
+    0.5,
+    0.38,
+    1.2
+   ],
+   [
+    0.5,
+    0.72,
+    1.5
+   ]
+  ]
+ },
+ {
+  "beat": 19,
+  "at": 0.55,
+  "img": "building",
+  "move": [
+   [
+    0.5,
+    0.72,
+    1.5
+   ],
+   [
+    0.5,
+    0.8,
+    1.72
+   ]
+  ],
+  "tag": {
+   "text": "Tầng hầm: lớp màng dai 4,5 mm",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 20,
+  "img": "transducer",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.5,
+    0.46,
+    1.2
+   ]
+  ],
+  "headline": "ULTHERAPY"
+ },
+ {
+  "beat": 21,
+  "img": "magnifyburn",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.06
+   ],
+   [
+    0.48,
+    0.52,
+    1.28
+   ]
+  ]
+ },
+ {
+  "beat": 22,
+  "img": "magnifyburn",
+  "move": [
+   [
+    0.48,
+    0.52,
+    1.28
+   ],
+   [
+    0.5,
+    0.56,
+    1.55
+   ]
+  ],
+  "tag": {
+   "text": "Gom năng lượng bằng sóng siêu âm"
+  }
+ },
+ {
+  "beat": 23,
+  "img": "ultrascreen",
+  "move": [
+   [
+    0.5,
+    0.48,
+    1.06
+   ],
+   [
+    0.52,
+    0.45,
+    1.3
+   ]
+  ],
+  "tag": {
+   "text": "Điểm ấm nhỏ hơn hạt cát, hơn 60 °C"
+  }
+ },
+ {
+  "beat": 24,
+  "depth": true,
+  "depthArrows": [
+   {
+    "label": "1,5 mm",
+    "len": 250,
+    "at": 0.0
+   },
+   {
+    "label": "3 mm",
+    "len": 430,
+    "at": 0.35
+   },
+   {
+    "label": "4,5 mm",
+    "len": 620,
+    "at": 0.7,
+    "color": "#C8203A"
+   }
+  ],
+  "img": "skin",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.04
+   ],
+   [
+    0.5,
+    0.5,
+    1.12
+   ]
+  ]
+ },
+ {
+  "beat": 25,
+  "img": "transducer",
+  "move": [
+   [
+    0.5,
+    0.46,
+    1.3
+   ],
+   [
+    0.5,
+    0.42,
+    1.55
+   ]
+  ],
+  "tag": {
+   "text": "Bề mặt da gần như không hề hấn",
+   "tone": "ok"
+  }
+ },
+ {
+  "beat": 26,
+  "img": "factory",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.46,
+    0.48,
+    1.24
+   ]
+  ],
+  "headline": "CƠ THỂ NHẬN ĐƠN"
+ },
+ {
+  "beat": 27,
+  "img": "factory",
+  "move": [
+   [
+    0.46,
+    0.48,
+    1.24
+   ],
+   [
+    0.54,
+    0.46,
+    1.5
+   ]
+  ],
+  "tag": {
+   "text": "Phiếu đặt hàng: chỗ này cần lò xo mới"
+  }
+ },
+ {
+  "beat": 28,
+  "mascot": true
+ },
+ {
+  "beat": 29,
+  "img": "skinsprings",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.08
+   ],
+   [
+    0.5,
+    0.48,
+    1.3
+   ]
+  ],
+  "tag": {
+   "text": "Đánh giá sau khoảng 3 tháng"
+  }
+ },
+ {
+  "beat": 30,
+  "mascot": true,
+  "headline": "3 THÁNG ĐỔI ĐƯỢC GÌ?"
+ },
+ {
+  "beat": 31,
+  "stat": {
+   "value": 90,
+   "unit": "%",
+   "line": "khoảng 9/10 người có cải thiện · phân tích gộp"
+  }
+ },
+ {
+  "beat": 31,
+  "at": 0.6,
+  "img": "browlift",
+  "move": [
+   [
+    0.5,
+    0.4,
+    1.06
+   ],
+   [
+    0.5,
+    0.36,
+    1.22
+   ]
+  ]
+ },
+ {
+  "beat": 32,
+  "stat": {
+   "value": 2,
+   "unit": "mm",
+   "line": "chân mày nâng gần 2 mm sau một lần làm vùng trán"
+  }
+ },
+ {
+  "beat": 32,
+  "at": 0.6,
+  "img": "browlift",
+  "move": [
+   [
+    0.5,
+    0.36,
+    1.22
+   ],
+   [
+    0.52,
+    0.34,
+    1.46
+   ]
+  ]
+ },
+ {
+  "beat": 33,
+  "img": "jawline",
+  "move": [
+   [
+    0.52,
+    0.42,
+    1.1
+   ],
+   [
+    0.5,
+    0.4,
+    1.3
+   ]
+  ],
+  "tag": {
+   "text": "Dạo này ngủ ngon hả?",
+   "tone": "ok"
+  }
+ },
+ {
+  "beat": 34,
+  "mascot": true,
+  "headline": "KHÔNG PHẢI PHÉP THUẬT"
+ },
+ {
+  "beat": 36,
+  "compare": {
+   "yes": {
+    "title": "Hợp",
+    "items": [
+     "Da chùng nhẹ",
+     "Da chùng vừa"
+    ]
+   },
+   "no": {
+    "title": "Hỏi bác sĩ",
+    "items": [
+     "Chùng nhiều",
+     "Muốn thay phẫu thuật"
+    ]
+   }
+  }
+ },
+ {
+  "beat": 37,
+  "img": "doctorultra",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.06
+   ],
+   [
+    0.52,
+    0.42,
+    1.28
+   ]
+  ]
+ },
+ {
+  "beat": 38,
+  "mascot": true,
+  "headline": "KHÔNG PHẢI AI CŨNG LÀM ĐƯỢC"
+ },
+ {
+  "beat": 39,
+  "compare": {
+   "yes": {
+    "title": "Làm được",
+    "items": [
+     "Da lành lặn",
+     "Đã đi khám"
+    ]
+   },
+   "no": {
+    "title": "Chờ đã",
+    "items": [
+     "Vết thương hở",
+     "Mụn bọc nặng"
+    ]
+   }
+  }
+ },
+ {
+  "beat": 39,
+  "at": 0.55,
+  "img": "doctorultra",
+  "move": [
+   [
+    0.52,
+    0.42,
+    1.28
+   ],
+   [
+    0.48,
+    0.4,
+    1.5
+   ]
+  ]
+ },
+ {
+  "beat": 40,
+  "img": "mirror",
+  "move": [
+   [
+    0.5,
+    0.45,
+    1.06
+   ],
+   [
+    0.54,
+    0.42,
+    1.26
+   ]
+  ],
+  "tag": {
+   "text": "Mang thai, cho con bú: để dịp khác",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 41,
+  "img": "doctorultra",
+  "move": [
+   [
+    0.48,
+    0.48,
+    1.1
+   ],
+   [
+    0.5,
+    0.45,
+    1.32
+   ]
+  ],
+  "tag": {
+   "text": "Bước 1 là đi khám",
+   "tone": "ok"
+  }
+ },
+ {
+  "beat": 42,
+  "promise": [
+   {
+    "text": "Hơi đỏ",
+    "at": 0.0,
+    "icon": "clock"
+   },
+   {
+    "text": "Hơi sưng",
+    "at": 0.35,
+    "icon": "clock"
+   },
+   {
+    "text": "Ê vài ngày",
+    "at": 0.7,
+    "icon": "clock"
+   }
+  ]
+ },
+ {
+  "beat": 43,
+  "img": "jawline",
+  "move": [
+   [
+    0.5,
+    0.42,
+    1.1
+   ],
+   [
+    0.48,
+    0.4,
+    1.3
+   ]
+  ],
+  "tag": {
+   "text": "Hiếm: bầm nhẹ, tê một vùng nhỏ",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 44,
+  "mascot": true
+ },
+ {
+  "beat": 45,
+  "img": "sunscreen",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.48,
+    0.48,
+    1.24
+   ]
+  ],
+  "headline": "GIỮ LÒ XO MỚI"
+ },
+ {
+  "beat": 45,
+  "at": 0.55,
+  "img": "sunscreen",
+  "move": [
+   [
+    0.48,
+    0.48,
+    1.24
+   ],
+   [
+    0.52,
+    0.46,
+    1.48
+   ]
+  ]
+ },
+ {
+  "beat": 46,
+  "img": "springcut",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.08
+   ],
+   [
+    0.54,
+    0.5,
+    1.34
+   ]
+  ],
+  "tag": {
+   "text": "Không chống nắng là kéo lại tới",
+   "tone": "warn"
+  }
+ },
+ {
+  "beat": 47,
+  "mascot": true,
+  "headline": "NHẮC LẠI"
+ },
+ {
+  "beat": 48,
+  "img": "springretire",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.06
+   ],
+   [
+    0.5,
+    0.48,
+    1.26
+   ]
+  ],
+  "tag": {
+   "text": "Sau 30: lò xo collagen thưa dần"
+  }
+ },
+ {
+  "beat": 49,
+  "img": "factory",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.06
+   ],
+   [
+    0.48,
+    0.5,
+    1.28
+   ]
+  ],
+  "tag": {
+   "text": "Ultherapy gửi đơn xuống tầng hầm"
+  }
+ },
+ {
+  "beat": 49,
+  "at": 0.55,
+  "img": "skinsprings",
+  "move": [
+   [
+    0.5,
+    0.5,
+    1.1
+   ],
+   [
+    0.5,
+    0.46,
+    1.34
+   ]
+  ],
+  "tag": {
+   "text": "Cơ thể tự làm lò xo mới",
+   "tone": "ok"
+  }
+ },
+ {
+  "beat": 50,
+  "mascot": true,
+  "headline": "MÁ · CẰM · CHÂN MÀY?"
+ },
+ {
+  "beat": 51,
+  "mascot": true
+ },
+ {
+  "beat": 52,
+  "disclaimer": true
+ },
+ {
+  "beat": 53,
+  "mascot": true
+ }
+]

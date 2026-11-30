@@ -1,0 +1,44 @@
+[
+ {
+  "id": "bluetube",
+  "seed": 401,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "a sleek blank white cosmetic tube standing alone on a dark bathroom shelf, cold blue light glowing from the side and casting a blue rim on the tube, moody dark background, no labels"
+ },
+ {
+  "id": "bedphone",
+  "seed": 402,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "young woman lying in a dark bedroom at night holding a glowing smartphone above her face, her face lit only by cold blue screen light, blanket up to her chest, curtains closed, quiet gloomy mood"
+ },
+ {
+  "id": "neck",
+  "seed": 407,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "side view of a young woman sitting on a chair, head bowed deeply down toward her chest while looking at a glowing smartphone, chin near the collarbone, skin of the neck stretched in visible horizontal fold lines, warm room light, educational illustration"
+ },
+ {
+  "id": "repair",
+  "seed": 404,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "cutaway block of skin at night, tiny warm golden glowing dots working across the surface repairing small cracks, deep blue dark background, educational diorama"
+ },
+ {
+  "id": "eyelevel",
+  "seed": 405,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "young woman sitting upright at a desk holding a smartphone up at eye level, straight neck and shoulders, small glowing alarm clock on the table, warm evening lamp light"
+ },
+ {
+  "id": "phonehand",
+  "seed": 406,
+  "w": 1024,
+  "h": 1280,
+  "prompt": "close-up of a hand holding a glowing smartphone in the dark, cold blue light spilling across the fingers, deep shadows, cinematic"
+ }
+]

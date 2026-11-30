@@ -10,6 +10,19 @@ out/
 final/
 secrets/
 .venv-cb/
+.venv-vn/
+Mascot.zip
+__pycache__/
+
+# media sinh tự động: sinh lại bằng scripts/gen-*.py, tts-*.py (ComfyUI / VieNeu)
+assets/*/img/
+assets/*/vo/
+assets/*/vo_tiktok/
+assets/*/chunks/
+assets/*/raw/
+assets/*/raw.mp4
+assets/tiktok/src.mp4
+assets/tiktok/src_k.mp4
 
 # graphify: chỉ giữ graph và báo cáo trong git
 graphify-out/*
