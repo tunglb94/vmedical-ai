@@ -1,7 +1,11 @@
 # Youtube Studio
 
 Repo độc lập, không phụ thuộc repo nào khác. Dựng video cho 3 kênh YouTube tiếng Anh
-(xem `docs/00-ket-luan.md` để nắm toàn bộ kế hoạch).
+(xem `docs/00-ket-luan.md` để nắm toàn bộ kế hoạch), cộng kênh 4 **V Medical** — video dọc
+1080×1920 tiếng Việt, mascot Rose, kịch bản y khoa có nguồn (`docs/PROMPT-LAM-VIDEO-VMED.md`).
+
+**Cài trên máy khác: đọc `docs/SETUP-MAY-MOI.md` trước** — repo không kèm model
+(ComfyUI Qwen-Image ~19 GB, VieNeu-TTS tự tải), không kèm ảnh/VO đã sinh.
 
 ## Cài
 
